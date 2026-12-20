@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Technology Intelligence | SCL</title>
 
 <style>
+
+/* GENERAL */
+
 * {
   box-sizing: border-box;
 }
@@ -31,7 +36,7 @@ body {
   font-size: 14px;
 }
 
-/* ANIMATED HEADER */
+/* TECHNOLOGY INTELLIGENCE HEADER */
 
 .hero {
   position: relative;
@@ -40,37 +45,134 @@ body {
   padding: 21px;
   border-radius: 14px;
   color: white;
+
   background: linear-gradient(
-    110deg, #050a13, #123b62, #050a13
+    110deg,
+    #050a13,
+    #123b62,
+    #050a13
   );
+
   background-size: 220% 220%;
   animation: glow 12s ease-in-out infinite;
 }
 
-.hero h1 {
+.hero h1,
+.hero p {
   position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
   margin: 0 0 7px;
   font-size: 28px;
 }
 
 .hero p {
-  position: relative;
   margin: 0;
   color: #d4ecff;
   font-size: 14px;
 }
 
+/* MOVING DIGITAL GRID */
+
 .hero::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: -100%;
   z-index: -1;
-  background: repeating-linear-gradient(
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 46px,
+      #53c5ff25 47px 48px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 46px,
+      #53c5ff12 47px 48px
+    );
+
+  transform: rotate(-12deg);
+  animation: techgrid 18s linear infinite;
+}
+
+/* MOVING LIGHT BEAM */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -35%;
+  top: 55%;
+  width: 32%;
+  height: 3px;
+
+  background: linear-gradient(
     90deg,
-    transparent 0 38px,
-    #55bfff16 39px 40px
+    transparent,
+    #6dd7ff,
+    transparent
   );
-  animation: gridmove 15s linear infinite;
+
+  box-shadow: 0 0 18px #6dd7ff;
+  animation: techbeam 8s linear infinite;
+}
+
+/* ROTATING TECHNOLOGY RING */
+
+.orbit {
+  position: absolute;
+  right: 7%;
+  top: -45px;
+  width: 170px;
+  height: 170px;
+
+  border: 1px solid #8bdbff6e;
+  border-radius: 50%;
+
+  animation: orbitspin 14s linear infinite;
+  pointer-events: none;
+}
+
+.orbit::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+  background: #7de0ff;
+  box-shadow: 0 0 15px #7de0ff;
+}
+
+.orbit::after {
+  content: "";
+  position: absolute;
+  inset: 22px;
+  border: 1px dashed #79d4ff85;
+  border-radius: 50%;
+}
+
+.pulse {
+  position: absolute;
+  right: 20%;
+  top: 55%;
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+  background: #8be7ff;
+
+  box-shadow:
+    0 0 0 5px #8be7ff30,
+    0 0 20px #8be7ff;
+
+  animation: pulse 3s ease-in-out infinite;
+  pointer-events: none;
 }
 
 @keyframes glow {
@@ -79,9 +181,28 @@ body {
   }
 }
 
-@keyframes gridmove {
+@keyframes techgrid {
   to {
-    transform: translateX(40px);
+    background-position: 192px 192px;
+  }
+}
+
+@keyframes techbeam {
+  to {
+    left: 110%;
+  }
+}
+
+@keyframes orbitspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.6);
+    opacity: .45;
   }
 }
 
@@ -93,6 +214,7 @@ body {
   gap: 12px;
   margin: 11px 0;
   padding: 11px;
+
   background: #e7f3ff;
   border-radius: 9px;
   overflow: hidden;
@@ -115,10 +237,11 @@ body {
 
 .marquee {
   display: flex;
-  gap: 40px;
+  align-items: center;
   width: max-content;
-  animation: tickerMove var(--ticker-duration, 65s)
-             linear infinite;
+
+  animation: move var(--ticker-duration, 70s)
+    linear infinite;
 }
 
 .marquee:hover,
@@ -138,7 +261,15 @@ body {
   text-decoration: underline;
 }
 
-@keyframes tickerMove {
+/* SEPARATOR BETWEEN HEADLINES */
+
+.sep {
+  margin: 0 28px;
+  color: #2587bc;
+  font-size: 18px;
+}
+
+@keyframes move {
   to {
     transform: translateX(-50%);
   }
@@ -149,17 +280,16 @@ body {
 .ai {
   padding: 10px 13px;
   border: 1px solid #c9e1f5;
-  background: linear-gradient(
-    120deg, #dcefff, #f1f8ff
-  );
+  background: #e7f3ff;
   border-radius: 12px;
 }
 
-.ai-heading {
+.ai-top {
   display: flex;
+  align-items: baseline;
   justify-content: space-between;
-  align-items: center;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 .ai h2 {
@@ -169,9 +299,9 @@ body {
 }
 
 .ai-note {
-  margin: 5px 0 0;
   font-size: 11px;
   color: #58758e;
+  margin: 0;
 }
 
 .ai-grid {
@@ -186,12 +316,7 @@ body {
   border-radius: 9px;
   padding: 9px 11px;
   border: 1px solid #c9e0f1;
-  display: flex;
-  flex-direction: column;
-}
-
-.ai-box:nth-child(1) {
-  background: #ffffff;
+  background: white;
 }
 
 .ai-box:nth-child(2) {
@@ -203,22 +328,19 @@ body {
 }
 
 .ai-box h3 {
-  margin: 0 0 5px;
   font-size: 14px;
   color: #14598f;
+  margin: 0 0 5px;
 }
 
 .ai-text {
-  margin: 0;
   font-size: 13px;
   line-height: 1.45;
+  margin: 0;
   overflow-wrap: anywhere;
 }
 
-/*
-  Collapsed AI cards show a short executive preview.
-  Full analysis remains available through Read more.
-*/
+/* SHOW THREE LINES INITIALLY */
 
 .ai-box:not(.expanded) .ai-text {
   display: -webkit-box;
@@ -228,37 +350,53 @@ body {
   overflow: hidden;
 }
 
-.ai-toggle {
-  align-self: flex-start;
-  margin-top: 5px;
-  padding: 3px 0;
+.toggle {
   border: 0;
-  background: transparent;
+  background: none;
   color: #1264a1;
-  font-size: 12px;
   font-weight: bold;
+  padding: 5px 0;
   cursor: pointer;
-}
-
-.ai-toggle:hover {
-  text-decoration: underline;
-}
-
-/* SECTION TITLE */
-
-.section-title {
-  font-size: 20px;
-  color: #14598f;
-  margin: 15px 0 8px;
-}
-
-.status {
-  color: #58758e;
   font-size: 12px;
-  margin: 7px 0 10px;
 }
 
-/* SIX COMPACT NEWS PANELS */
+/* EXPLORE INTELLIGENCE HEADING */
+
+.bar {
+  margin: 12px 0 10px;
+
+  background: linear-gradient(
+    110deg,
+    #050a13,
+    #123b62,
+    #050a13
+  );
+
+  background-size: 220% 220%;
+  animation: glow 12s ease-in-out infinite;
+
+  border: 1px solid #235a86;
+  border-radius: 9px;
+  min-height: 40px;
+  padding: 9px 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bar strong {
+  font-size: 15px;
+  color: white;
+}
+
+.bar small {
+  font-size: 11px;
+  color: #d4ecff;
+}
+
+/* SIX NEWS PANELS */
 
 .grid {
   display: grid;
@@ -267,217 +405,233 @@ body {
 }
 
 .panel {
-  height: 230px;
-  min-width: 0;
+  height: 174px;
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid #d5e5f1;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 3px 10px #2f679115;
+  border: 1px solid #d5e5f1;
 }
 
-.panel-header {
+.panel-head {
   flex-shrink: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
   padding: 10px 12px;
-  border-bottom: 1px solid #ffffffa8;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
-.panel-header h3 {
+.panel-head h3 {
+  font-size: 14px;
   margin: 0;
-  font-size: 17px;
   color: #174d78;
 }
 
-.pause-btn {
+.panel button {
   border: 1px solid #9cbfd8;
-  background: #ffffffdd;
-  color: #14598f;
-  border-radius: 6px;
-  padding: 5px 9px;
-  font-size: 12px;
-  cursor: pointer;
-  white-space: nowrap;
-}
-
-.pause-btn:hover {
+  border-radius: 5px;
   background: white;
+  color: #14598f;
+  padding: 4px 8px;
+  font-size: 11px;
+  cursor: pointer;
 }
 
-.panel-body {
-  position: relative;
-  flex: 1;
+.panel button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.body {
   overflow: hidden;
+  flex: 1;
   padding: 6px 9px;
 }
 
-.news-track {
-  display: flex;
-  flex-direction: column;
-  animation: scrollUp var(--duration, 55s)
-             linear infinite;
+.track {
+  animation: up var(--duration, 45s)
+    linear infinite;
 }
 
-.panel:hover .news-track,
-.panel:focus-within .news-track,
-.news-track.paused {
+.panel:hover .track,
+.panel:focus-within .track,
+.track.paused {
   animation-play-state: paused;
 }
 
-@keyframes scrollUp {
+@keyframes up {
   to {
     transform: translateY(-50%);
   }
 }
 
-/* CLEARLY SEPARATED NEWS ITEMS */
-
-.news-group {
+.group {
   display: flex;
   flex-direction: column;
 }
 
-.news-item {
+/* INDIVIDUAL NEWS ITEMS */
+
+.item {
   display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 10px;
-  margin: 5px 0;
-  border-radius: 8px;
-  border-left: 4px solid #6aa9d7;
-  background: #ffffff;
-  box-shadow: 0 1px 4px #326b9420;
-  line-height: 1.4;
-}
+  gap: 7px;
+  margin: 4px 0;
+  padding: 8px;
 
-.news-item:nth-child(even) {
-  background: #dcefff;
-}
-
-.news-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  flex-shrink: 0;
+  border-left: 4px solid #3986bd;
   border-radius: 7px;
-  background: #ffffffd9;
-  font-size: 19px;
+  background: white;
+
+  box-shadow: 0 1px 4px #326b9420;
 }
 
-.news-content {
+.item:nth-child(even) {
+  background: #edf7ff;
+}
+
+.icon {
+  font-size: 16px;
+  background: #ffffffc9;
+  border-radius: 6px;
+  padding: 3px;
+  align-self: flex-start;
+}
+
+.content {
   min-width: 0;
 }
 
-.news-item a {
+.item a {
+  font-size: 13px;
+  font-weight: 600;
   color: #164f80;
   text-decoration: none;
-  font-size: 16px;
-  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
-.news-item a:hover {
+.item a:hover {
   text-decoration: underline;
 }
 
-.news-item small {
+.item small {
   display: block;
-  margin-top: 5px;
+  font-size: 10px;
   color: #56718a;
-  font-size: 11px;
+  margin-top: 4px;
 }
 
-.new-badge {
-  display: inline-block;
-  margin-left: 6px;
-  padding: 2px 6px;
-  border-radius: 4px;
+.new {
   background: #1876b8;
   color: white;
+  border-radius: 3px;
   font-size: 10px;
-  font-weight: bold;
+  padding: 2px 5px;
+  margin-left: 5px;
 }
 
 /* CATEGORY COLOURS */
 
+/* CYBERSECURITY */
+
 .c1 {
   background: #e6f3ff;
 }
-.c1 .panel-header {
+
+.c1 .panel-head {
   background: #b8ddfa;
 }
-.c1 .news-item {
-  border-left-color: #3986bd;
-}
+
+/* ARTIFICIAL INTELLIGENCE */
 
 .c2 {
   background: #e7f9f0;
 }
-.c2 .panel-header {
+
+.c2 .panel-head {
   background: #b9ead5;
 }
-.c2 .news-item {
+
+.c2 .item {
   border-left-color: #3aab83;
 }
-.c2 .news-item:nth-child(even) {
-  background: #d4f3e5;
+
+.c2 .item:nth-child(even) {
+  background: #effbf5;
 }
+
+/* DIGITAL TECHNOLOGY */
 
 .c3 {
   background: #f1edff;
 }
-.c3 .panel-header {
+
+.c3 .panel-head {
   background: #d6caff;
 }
-.c3 .news-item {
+
+.c3 .item {
   border-left-color: #9276d5;
 }
-.c3 .news-item:nth-child(even) {
-  background: #e5ddff;
+
+.c3 .item:nth-child(even) {
+  background: #f6f2ff;
 }
+
+/* SMART MANUFACTURING */
 
 .c4 {
   background: #fff4e5;
 }
-.c4 .panel-header {
+
+.c4 .panel-head {
   background: #ffe0b3;
 }
-.c4 .news-item {
+
+.c4 .item {
   border-left-color: #d5a15a;
 }
-.c4 .news-item:nth-child(even) {
-  background: #ffead0;
+
+.c4 .item:nth-child(even) {
+  background: #fff8ec;
 }
+
+/* BUSINESS & TECHNOLOGY */
 
 .c5 {
   background: #e8f7fc;
 }
-.c5 .panel-header {
+
+.c5 .panel-head {
   background: #bfe8f4;
 }
-.c5 .news-item {
+
+.c5 .item {
   border-left-color: #4baac5;
 }
-.c5 .news-item:nth-child(even) {
-  background: #d7f0f8;
+
+.c5 .item:nth-child(even) {
+  background: #f0fbfe;
 }
+
+/* DIE CASTING INDUSTRY */
 
 .c6 {
   background: #f0f8e7;
 }
-.c6 .panel-header {
+
+.c6 .panel-head {
   background: #d3e9b8;
 }
-.c6 .news-item {
+
+.c6 .item {
   border-left-color: #83b34f;
 }
-.c6 .news-item:nth-child(even) {
-  background: #e4f3d1;
+
+.c6 .item:nth-child(even) {
+  background: #f6fbea;
 }
 
 /* RESPONSIVE */
@@ -489,6 +643,7 @@ body {
 }
 
 @media (max-width: 600px) {
+
   body {
     padding: 10px;
   }
@@ -498,23 +653,47 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .bar {
+    flex-wrap: wrap;
+  }
+
   .hero h1 {
     font-size: 23px;
+  }
+
+  .marquee {
+    animation-duration: 100s;
   }
 
   .marquee a {
     font-size: 16px;
   }
+
+  .item a {
+    font-size: 14px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
+  .marquee,
+  .track,
   .hero,
   .hero::before,
-  .marquee,
-  .news-track {
+  .hero::after,
+  .orbit,
+  .pulse,
+  .bar {
     animation: none;
   }
 }
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #1976b9;
+  outline-offset: 2px;
+}
+
 </style>
 </head>
 
@@ -522,84 +701,128 @@ body {
 
 <main class="wrap">
 
-<a class="back" href="/">← Main Website</a>
+<a class="back" href="/">
+  ← Main Website
+</a>
 
 <header class="hero">
+
+  <span class="orbit" aria-hidden="true"></span>
+  <span class="pulse" aria-hidden="true"></span>
+
   <h1>Technology Intelligence ✦</h1>
+
   <p>
     Discover what matters. Understand the impact.
     Act with intelligence.
   </p>
+
 </header>
 
-<section class="ticker">
-  <span class="tag">● LATEST NEWS</span>
+<!-- LATEST NEWS -->
+
+<section class="ticker" aria-label="Latest news ticker">
+
+  <span class="tag">
+    ● LATEST NEWS
+  </span>
 
   <div class="window">
+
     <div class="marquee" id="ticker">
-      Loading latest headlines...
+      Loading headlines...
     </div>
+
   </div>
+
 </section>
+
+<!-- GEMINI AI -->
 
 <section class="ai">
 
-  <div class="ai-heading">
-    <h2>✦ AI Intelligence & Analysis</h2>
-  </div>
+  <div class="ai-top">
 
-  <p class="ai-note" id="aiStatus">
-    Loading Gemini AI analysis...
-  </p>
+    <h2>✦ AI Intelligence &amp; Analysis</h2>
+
+    <p class="ai-note" id="aiStatus">
+      Loading Gemini AI analysis...
+    </p>
+
+  </div>
 
   <div class="ai-grid">
 
     <article class="ai-box">
+
       <h3>🔎 What Happened?</h3>
+
       <p class="ai-text" id="what">
         Loading AI summary...
       </p>
-      <button class="ai-toggle"
-              type="button"
-              aria-expanded="false">
+
+      <button
+        class="toggle"
+        type="button"
+        aria-expanded="false">
         Read more
       </button>
+
     </article>
 
     <article class="ai-box">
+
       <h3>📈 Why It Matters to SCL</h3>
+
       <p class="ai-text" id="why">
         Loading business implications...
       </p>
-      <button class="ai-toggle"
-              type="button"
-              aria-expanded="false">
+
+      <button
+        class="toggle"
+        type="button"
+        aria-expanded="false">
         Read more
       </button>
+
     </article>
 
     <article class="ai-box">
+
       <h3>💡 What Next?</h3>
+
       <p class="ai-text" id="next">
-        Loading recommended actions...
+        Loading recommendations...
       </p>
-      <button class="ai-toggle"
-              type="button"
-              aria-expanded="false">
+
+      <button
+        class="toggle"
+        type="button"
+        aria-expanded="false">
         Read more
       </button>
+
     </article>
 
   </div>
+
 </section>
 
-<h2 class="section-title">
-  Explore Intelligence Categories
-</h2>
+<!-- EXPLORE INTELLIGENCE -->
 
-<p class="status" id="status">
-  Loading technology news...
-</p>
+<div class="bar">
+
+  <strong>
+    Explore Intelligence Categories
+  </strong>
+
+  <small id="status">
+    Loading technology news...
+  </small>
+
+</div>
+
+<!-- SIX NEWS PANELS -->
 
 <section class="grid" id="grid"></section>
 
@@ -607,15 +830,46 @@ body {
 
 <script>
 
-/* CATEGORY CONFIGURATION */
+/* CATEGORY ORDER */
 
 const categories = [
-  ["Cybersecurity", "🛡️"],
-  ["Artificial Intelligence", "🤖"],
-  ["Digital Technology", "☁️"],
-  ["Smart Manufacturing", "🏭"],
-  ["Business & Technology", "📊"],
-  ["Die Casting Industry", "⚙️"]
+
+  {
+    name: "Die Casting Industry",
+    icon: "⚙️",
+    color: 6
+  },
+
+  {
+    name: "Artificial Intelligence",
+    icon: "🤖",
+    color: 2
+  },
+
+  {
+    name: "Digital Technology",
+    icon: "☁️",
+    color: 3
+  },
+
+  {
+    name: "Smart Manufacturing",
+    icon: "🏭",
+    color: 4
+  },
+
+  {
+    name: "Business & Technology",
+    icon: "📊",
+    color: 5
+  },
+
+  {
+    name: "Cybersecurity",
+    icon: "🛡️",
+    color: 1
+  }
+
 ];
 
 const grid = document.getElementById("grid");
@@ -626,7 +880,9 @@ function safeText(value) {
 }
 
 function validUrl(value) {
+
   try {
+
     const url = new URL(value);
 
     return ["https:", "http:"].includes(url.protocol)
@@ -634,51 +890,55 @@ function validUrl(value) {
       : null;
 
   } catch {
+
     return null;
-  }
-}
 
-function isNewArticle(dateString) {
-  const timestamp = Date.parse(dateString);
-
-  if (!Number.isFinite(timestamp)) {
-    return false;
   }
 
-  const age = Date.now() - timestamp;
-
-  return age >= 0 && age <= 86400000;
 }
 
-/* CREATE A NEWS ITEM */
+function recent(date) {
 
-function createNewsItem(article, icon) {
+  const timestamp = Date.parse(date);
+
+  return Number.isFinite(timestamp) &&
+    Date.now() - timestamp >= 0 &&
+    Date.now() - timestamp <= 86400000;
+
+}
+
+/* CREATE NEWS ITEM */
+
+function newsItem(article, icon) {
 
   const item = document.createElement("div");
-  item.className = "news-item";
+  item.className = "item";
 
   const symbol = document.createElement("span");
-  symbol.className = "news-icon";
+  symbol.className = "icon";
   symbol.textContent = icon;
 
   const content = document.createElement("div");
-  content.className = "news-content";
+  content.className = "content";
 
   const link = document.createElement("a");
+
   link.href = validUrl(article.url);
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   link.textContent = article.title;
 
-  content.appendChild(link);
+  content.append(link);
 
-  if (isNewArticle(article.date)) {
+  if (recent(article.date)) {
 
     const badge = document.createElement("span");
-    badge.className = "new-badge";
+
+    badge.className = "new";
     badge.textContent = "NEW";
 
-    content.appendChild(badge);
+    content.append(badge);
+
   }
 
   const meta = document.createElement("small");
@@ -688,11 +948,12 @@ function createNewsItem(article, icon) {
     safeText(article.date).slice(0, 10)
   ].filter(Boolean).join(" · ");
 
-  content.appendChild(meta);
+  content.append(meta);
 
   item.append(symbol, content);
 
   return item;
+
 }
 
 /* LOAD TECHNOLOGY NEWS */
@@ -700,24 +961,26 @@ function createNewsItem(article, icon) {
 fetch("./news.json?v=" + Date.now(), {
   cache: "no-store"
 })
+
 .then(response => {
 
   if (!response.ok) {
-    throw new Error("Unable to retrieve news.json");
+    throw Error("news.json unavailable");
   }
 
   return response.json();
 
 })
+
 .then(data => {
 
   const articles = Array.isArray(data.articles)
     ? data.articles.filter(
-        a =>
-          a &&
-          typeof a === "object" &&
-          validUrl(a.url) &&
-          safeText(a.title)
+        article =>
+          article &&
+          typeof article === "object" &&
+          safeText(article.title) &&
+          validUrl(article.url)
       )
     : [];
 
@@ -727,153 +990,199 @@ fetch("./news.json?v=" + Date.now(), {
 
   grid.replaceChildren();
 
-  categories.forEach(([name, icon], index) => {
+  /* BUILD SIX PANELS */
+
+  categories.forEach(category => {
 
     const panel = document.createElement("section");
-    panel.className = "panel c" + (index + 1);
 
-    const header = document.createElement("div");
-    header.className = "panel-header";
+    panel.className =
+      "panel c" + category.color;
+
+    const head = document.createElement("div");
+    head.className = "panel-head";
 
     const heading = document.createElement("h3");
-    heading.textContent = icon + " " + name;
 
-    const pause = document.createElement("button");
-    pause.type = "button";
-    pause.className = "pause-btn";
-    pause.textContent = "Pause";
+    heading.textContent =
+      category.icon + " " + category.name;
 
-    header.append(heading, pause);
+    const button = document.createElement("button");
+
+    button.type = "button";
+    button.textContent = "Pause";
+
+    head.append(heading, button);
 
     const body = document.createElement("div");
-    body.className = "panel-body";
+    body.className = "body";
 
     const track = document.createElement("div");
-    track.className = "news-track";
+    track.className = "track";
 
     const items = articles
-      .filter(article => article.category === name)
+      .filter(article =>
+        article.category === category.name
+      )
       .slice(0, 8);
 
     if (!items.length) {
 
-      track.textContent = "No headlines available yet.";
+      track.textContent =
+        "No headlines available yet.";
+
       track.style.animation = "none";
-      pause.disabled = true;
+      button.disabled = true;
 
     } else {
 
-      /*
-        Duplicate the same group for continuous
-        vertical scrolling.
-      */
+      /* DUPLICATE NEWS FOR CONTINUOUS SCROLLING */
 
       for (let copy = 0; copy < 2; copy++) {
 
         const group = document.createElement("div");
-        group.className = "news-group";
+
+        group.className = "group";
 
         items.forEach(article => {
-          group.appendChild(
-            createNewsItem(article, icon)
+
+          group.append(
+            newsItem(article, category.icon)
           );
+
         });
 
-        track.appendChild(group);
+        track.append(group);
+
       }
 
       track.style.setProperty(
         "--duration",
-        Math.max(40, items.length * 8) + "s"
+        Math.max(35, items.length * 7) + "s"
       );
+
     }
 
-    pause.addEventListener("click", () => {
+    /* PAUSE / PLAY */
 
-      const paused = track.classList.toggle("paused");
+    button.addEventListener("click", () => {
 
-      pause.textContent = paused ? "Play" : "Pause";
-      pause.setAttribute(
+      const paused =
+        track.classList.toggle("paused");
+
+      button.textContent =
+        paused ? "Play" : "Pause";
+
+      button.setAttribute(
         "aria-pressed",
         String(paused)
       );
 
     });
 
-    body.appendChild(track);
-    panel.append(header, body);
-    grid.appendChild(panel);
+    body.append(track);
+
+    panel.append(head, body);
+
+    grid.append(panel);
 
   });
 
-  const updated = data.updated_at
-    ? new Date(data.updated_at).toLocaleString()
-    : "Not available";
+  /* UPDATE STATUS */
+
+  const updateTime = data.updated_at
+    ? new Date(data.updated_at)
+    : null;
+
+  const displayTime =
+    updateTime &&
+    !Number.isNaN(updateTime.getTime())
+      ? updateTime.toLocaleString()
+      : "Unavailable";
 
   status.textContent =
     articles.length +
-    " articles available | Last news update: " +
-    updated;
+    " articles · Updated: " +
+    displayTime;
 
   /* LATEST NEWS TICKER */
 
-  const ticker = document.getElementById("ticker");
+  const ticker =
+    document.getElementById("ticker");
+
   ticker.replaceChildren();
 
   const headlines = articles.slice(0, 12);
 
   if (!headlines.length) {
 
-    ticker.textContent = "Waiting for news updates.";
+    ticker.textContent =
+      "Waiting for news updates";
 
-  } else {
+    return;
 
-    for (let copy = 0; copy < 2; copy++) {
-
-      headlines.forEach(article => {
-
-        const link = document.createElement("a");
-        link.href = validUrl(article.url);
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.textContent = article.title;
-
-        ticker.appendChild(link);
-
-      });
-
-    }
-
-    ticker.style.setProperty(
-      "--ticker-duration",
-      Math.max(55, headlines.length * 6) + "s"
-    );
   }
 
+  for (let copy = 0; copy < 2; copy++) {
+
+    headlines.forEach(article => {
+
+      const link = document.createElement("a");
+
+      link.href = validUrl(article.url);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = article.title;
+
+      /* VISIBLE NEWS SEPARATOR */
+
+      const separator =
+        document.createElement("span");
+
+      separator.className = "sep";
+      separator.textContent = "◆";
+
+      separator.setAttribute(
+        "aria-hidden",
+        "true"
+      );
+
+      ticker.append(link, separator);
+
+    });
+
+  }
+
+  ticker.style.setProperty(
+    "--ticker-duration",
+    Math.max(65, headlines.length * 6) + "s"
+  );
+
 })
+
 .catch(error => {
 
   status.textContent =
-    "Technology news unavailable: " + error.message;
+    "News unavailable: " + error.message;
 
   document.getElementById("ticker").textContent =
-    "News temporarily unavailable.";
+    "News temporarily unavailable";
 
 });
 
-/* AI EXPAND / COLLAPSE */
+/* AI READ MORE / SHOW LESS */
 
 document.querySelectorAll(".ai-box").forEach(box => {
 
-  const button = box.querySelector(".ai-toggle");
+  const button = box.querySelector(".toggle");
 
   button.addEventListener("click", () => {
 
-    const expanded = box.classList.toggle("expanded");
+    const expanded =
+      box.classList.toggle("expanded");
 
-    button.textContent = expanded
-      ? "Show less"
-      : "Read more";
+    button.textContent =
+      expanded ? "Show less" : "Read more";
 
     button.setAttribute(
       "aria-expanded",
@@ -889,52 +1198,69 @@ document.querySelectorAll(".ai-box").forEach(box => {
 fetch("./ai_analysis.json?v=" + Date.now(), {
   cache: "no-store"
 })
+
 .then(response => {
 
   if (!response.ok) {
-    throw new Error("AI analysis unavailable");
+    throw Error("AI analysis unavailable");
   }
 
   return response.json();
 
 })
+
 .then(ai => {
 
-  if (
-    typeof ai.what !== "string" ||
-    typeof ai.why !== "string" ||
-    typeof ai.next !== "string" ||
-    !ai.what.trim() ||
-    !ai.why.trim() ||
-    !ai.next.trim()
-  ) {
-    throw new Error("Incomplete AI analysis");
+  const requiredFields = [
+    "what",
+    "why",
+    "next"
+  ];
+
+  const invalid = requiredFields.some(
+    key =>
+      typeof ai[key] !== "string" ||
+      !ai[key].trim()
+  );
+
+  if (invalid) {
+    throw Error("Incomplete AI analysis");
   }
 
-  document.getElementById("what").textContent = ai.what;
-  document.getElementById("why").textContent = ai.why;
-  document.getElementById("next").textContent = ai.next;
+  requiredFields.forEach(key => {
 
-  const updated = ai.updated_at
-    ? new Date(ai.updated_at).toLocaleString()
-    : "Unknown";
+    document.getElementById(key).textContent =
+      ai[key];
+
+  });
+
+  const updateTime = ai.updated_at
+    ? new Date(ai.updated_at)
+    : null;
+
+  const displayTime =
+    updateTime &&
+    !Number.isNaN(updateTime.getTime())
+      ? updateTime.toLocaleString()
+      : "Unknown";
 
   document.getElementById("aiStatus").textContent =
-    "Gemini AI-generated analysis | Updated: " +
-    updated +
-    " | Based on public news headlines";
+    "Gemini AI · Updated: " +
+    displayTime +
+    " · Based on public headlines";
 
 })
+
 .catch(error => {
 
   document.getElementById("aiStatus").textContent =
-    "Gemini AI analysis temporarily unavailable.";
+    "Gemini analysis temporarily unavailable";
 
   document.getElementById("what").textContent =
-    "AI summary is not available yet.";
+    "AI summary unavailable.";
 
   document.getElementById("why").textContent =
-    "Business impact analysis is awaiting an AI update.";
+    "Business implications awaiting an AI update.";
 
   document.getElementById("next").textContent =
     "Check the GitHub Actions workflow.";
