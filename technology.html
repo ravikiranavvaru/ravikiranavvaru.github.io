@@ -269,3 +269,324 @@ footer a {
 
 </header>
 
+<main>
+
+<section class="container">
+
+  <h2 class="section-title">Latest Technology News</h2>
+
+  <p class="section-desc">
+    Explore important developments in Artificial Intelligence,
+    Cybersecurity, Digital Transformation, Industry 4.0
+    and Emerging Technologies.
+  </p>
+
+  <div class="controls">
+
+    <input
+      type="search"
+      id="search"
+      placeholder="Search technology news..."
+      aria-label="Search technology news"
+    >
+
+    <select id="category" aria-label="Filter news category">
+
+      <option value="">All Categories</option>
+      <option value="Artificial Intelligence">Artificial Intelligence</option>
+      <option value="Cybersecurity">Cybersecurity</option>
+      <option value="Digital Transformation">Digital Transformation</option>
+      <option value="Industry 4.0">Industry 4.0</option>
+      <option value="Emerging Technology">Emerging Technology</option>
+
+    </select>
+
+  </div>
+
+  <div id="news-grid" class="grid" aria-live="polite"></div>
+
+  <div id="news-status" class="status" role="status">
+    The dashboard is ready.
+    Automatic technology news integration will be enabled next.
+  </div>
+
+</section>
+
+
+<section class="domain-section">
+
+<div class="container">
+
+  <h2 class="section-title">Explore Technology Domains</h2>
+
+  <p class="section-desc">
+    Five technology areas shaping the future of business
+    and manufacturing.
+  </p>
+
+  <div class="grid">
+
+    <article class="domain-card">
+
+      <div class="tag">Artificial Intelligence</div>
+
+      <h3>AI & Intelligent Automation</h3>
+
+      <p>
+        Generative AI, AI agents, enterprise automation,
+        machine learning and intelligent decision-making.
+      </p>
+
+    </article>
+
+
+    <article class="domain-card">
+
+      <div class="tag">Cybersecurity</div>
+
+      <h3>Cybersecurity & Digital Trust</h3>
+
+      <p>
+        Ransomware, emerging threats, zero-trust security,
+        OT cybersecurity and information protection.
+      </p>
+
+    </article>
+
+
+    <article class="domain-card">
+
+      <div class="tag">Industry 4.0</div>
+
+      <h3>Smart Manufacturing</h3>
+
+      <p>
+        Industrial IoT, robotics, connected factories,
+        digital twins, predictive maintenance and Private 5G.
+      </p>
+
+    </article>
+
+
+    <article class="domain-card">
+
+      <div class="tag">Digital Transformation</div>
+
+      <h3>Enterprise Digital Transformation</h3>
+
+      <p>
+        ERP modernisation, business process automation,
+        data analytics, cloud platforms and digital strategy.
+      </p>
+
+    </article>
+
+
+    <article class="domain-card">
+
+      <div class="tag">Emerging Technology</div>
+
+      <h3>Technology Radar</h3>
+
+      <p>
+        Quantum computing, edge computing, 6G,
+        advanced connectivity and emerging digital platforms.
+      </p>
+
+    </article>
+
+  </div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+  © Dr. RaviKiran S. Avvaru |
+  Technology Intelligence
+
+  <br>
+
+  <a href="index.html">Return to Home</a>
+
+  <p>
+    Views expressed are personal and do not represent
+    the views of any employer.
+  </p>
+
+</footer>
+
+
+<script>
+
+const newsGrid = document.getElementById("news-grid");
+const newsStatus = document.getElementById("news-status");
+const searchInput = document.getElementById("search");
+const categorySelect = document.getElementById("category");
+
+let articles = [];
+
+function displayNews() {
+
+  const searchText = searchInput.value.toLowerCase().trim();
+  const selectedCategory = categorySelect.value;
+
+  const filtered = articles.filter(article => {
+
+    const matchesCategory =
+      !selectedCategory ||
+      article.category === selectedCategory;
+
+    const searchableText = [
+      article.title,
+      article.summary,
+      article.source
+    ].join(" ").toLowerCase();
+
+    const matchesSearch =
+      searchableText.includes(searchText);
+
+    return matchesCategory && matchesSearch;
+
+  });
+
+  newsGrid.replaceChildren();
+
+  filtered.forEach(article => {
+
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const image = document.createElement("div");
+    image.className = "card-image";
+
+    if (article.image &&
+        /^https:\/\//.test(article.image)) {
+
+      const img = document.createElement("img");
+      img.src = article.image;
+      img.alt = "";
+      img.loading = "lazy";
+
+      img.onerror = function() {
+        image.textContent = article.category;
+      };
+
+      image.appendChild(img);
+
+    } else {
+      image.textContent = article.category;
+    }
+
+    const body = document.createElement("div");
+    body.className = "card-body";
+
+    const tag = document.createElement("div");
+    tag.className = "tag";
+    tag.textContent = article.category;
+
+    const title = document.createElement("h3");
+    title.textContent = article.title;
+
+    const summary = document.createElement("p");
+    summary.textContent = article.summary || "";
+
+    const meta = document.createElement("div");
+    meta.className = "meta";
+
+    meta.textContent = [
+      article.source,
+      article.date
+    ].filter(Boolean).join(" | ");
+
+    const link = document.createElement("a");
+    link.href = article.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Read Original Article →";
+
+    body.append(tag, title, summary, meta, link);
+    card.append(image, body);
+
+    newsGrid.appendChild(card);
+
+  });
+
+  if (articles.length === 0) {
+
+    newsStatus.textContent =
+      "Automatic news integration is not enabled yet.";
+
+  } else if (filtered.length === 0) {
+
+    newsStatus.textContent =
+      "No articles match your search.";
+
+  } else {
+
+    newsStatus.textContent =
+      "Showing " + filtered.length +
+      " of " + articles.length + " articles.";
+
+  }
+
+}
+
+searchInput.addEventListener("input", displayNews);
+categorySelect.addEventListener("change", displayNews);
+
+
+// Load technology news from news.json
+
+fetch("news.json", { cache: "no-store" })
+
+.then(response => {
+
+  if (!response.ok) {
+    throw new Error("News feed unavailable");
+  }
+
+  return response.json();
+
+})
+
+.then(data => {
+
+  const raw = Array.isArray(data)
+    ? data
+    : data.articles;
+
+  if (!Array.isArray(raw)) {
+    throw new Error("Invalid news format");
+  }
+
+  articles = raw.filter(article =>
+
+    article &&
+    typeof article.title === "string" &&
+    typeof article.url === "string" &&
+    /^https:\/\//.test(article.url) &&
+    typeof article.category === "string"
+
+  ).slice(0, 60);
+
+  displayNews();
+
+})
+
+.catch(error => {
+
+  console.log("News integration pending:", error.message);
+
+  displayNews();
+
+});
+
+</script>
+
+</body>
+</html>
