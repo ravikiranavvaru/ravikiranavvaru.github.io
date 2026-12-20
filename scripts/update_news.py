@@ -1,171 +1,97 @@
-import feedparser
+#!/usr/bin/env python3
+
 import json
-import re
-import html
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import quote
 
-OUTPUT_FILE = Path("news.json")
-
-CATEGORIES = {
-    "Artificial Intelligence": [
-        "artificial intelligence OR generative AI OR AI agents",
-        "AI India OR artificial intelligence India"
-    ],
-    "Cybersecurity": [
-        "cybersecurity OR ransomware OR cyber attack",
-        "cyber attack India OR CERT-In OR data breach India"
-    ],
-    "Digital Transformation": [
-        "enterprise digital transformation OR ERP OR cloud computing",
-        "digital transformation India OR enterprise technology India"
-    ],
-    "Industry 4.0": [
-        "smart manufacturing OR industrial IoT OR digital twin",
-        "smart factory India OR manufacturing automation India"
-    ],
-    "Emerging Technology": [
-        "quantum computing OR private 5G OR edge computing",
-        "quantum technology India OR private 5G India"
-    ]
+# Technology Intelligence: Six news categories
+QUERIES = {
+    "Cybersecurity": "cybersecurity ransomware vulnerability",
+    "Artificial Intelligence": "artificial intelligence enterprise AI",
+    "Digital Technology": "cloud ERP digital transformation",
+    "Smart Manufacturing": "smart manufacturing industry 4.0 industrial IoT",
+    "Business & Technology": "technology investment manufacturing business",
+    "Die Casting Industry": "aluminium die casting automotive components"
 }
 
-MAX_PER_FEED = 8
-MAX_PER_CATEGORY = 8
+articles = []
 
+for category, query in QUERIES.items():
 
-def clean_text(text):
-    text = re.sub(r"<[^>]+>", " ", text or "")
-    text = html.unescape(text)
-    return " ".join(text.split())
+    params = urllib.parse.urlencode({
+        "q": query,
+        "hl": "en-IN",
+        "gl": "IN",
+        "ceid": "IN:en"
+    })
 
+    url = "https://news.google.com/rss/search?" + params
 
-def fetch_feed(query, category, region):
+    try:
+        request = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
 
-    url = (
-        "https://news.google.com/rss/search?"
-        f"q={quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
-    )
+        with urllib.request.urlopen(request, timeout=25) as response:
+            root = ET.fromstring(response.read())
 
-    feed = feedparser.parse(url)
-    results = []
+        for entry in root.findall("./channel/item")[:12]:
 
-    for entry in feed.entries[:MAX_PER_FEED]:
+            title = (entry.findtext("title") or "").strip()
+            link = (entry.findtext("link") or "").strip()
 
-        title = clean_text(entry.get("title", ""))
-        link = entry.get("link", "")
+            if not title or not link.startswith("https://"):
+                continue
 
-        if not title or not link.startswith("https://"):
-            continue
+            source = entry.find("source")
+            source_name = (
+                source.text.strip()
+                if source is not None and source.text
+                else "Google News"
+            )
 
-        source = "Google News"
-
-        if entry.get("source"):
-            source = entry.source.get("title", source)
-
-        published = entry.get("published_parsed")
-
-        if published:
-            date = datetime(
-                *published[:6],
-                tzinfo=timezone.utc
-            ).strftime("%Y-%m-%d")
-        else:
-            date = ""
-
-        summary = clean_text(entry.get("summary", ""))
-
-        if title.lower() in summary.lower():
-            summary = ""
-
-        results.append({
-            "title": title,
-            "summary": summary[:250],
-            "category": category,
-            "region": region,
-            "source": source,
-            "date": date,
-            "url": link,
-            "image": ""
-        })
-
-    return results
-
-
-def normalize_title(title):
-    title = title.lower()
-    title = re.sub(r"[^a-z0-9 ]", "", title)
-    return " ".join(title.split())
-
-
-def main():
-
-    all_articles = []
-    seen_titles = set()
-    seen_links = set()
-
-    for category, queries in CATEGORIES.items():
-
-        category_articles = []
-
-        global_query = queries[0]
-        india_query = queries[1]
-
-        for region, query in [
-            ("India", india_query),
-            ("Global", global_query)
-        ]:
-
-            print(f"Fetching {category} - {region}")
+            raw_date = entry.findtext("pubDate") or ""
 
             try:
-                articles = fetch_feed(query, category, region)
+                date = parsedate_to_datetime(
+                    raw_date
+                ).astimezone(timezone.utc).isoformat()
+            except (TypeError, ValueError):
+                date = ""
 
-                for article in articles:
+            articles.append({
+                "category": category,
+                "title": title,
+                "url": link,
+                "source": source_name,
+                "date": date
+            })
 
-                    title_key = normalize_title(article["title"])
+        print(category, "collected")
 
-                    if (
-                        title_key not in seen_titles
-                        and article["url"] not in seen_links
-                    ):
+    except Exception as error:
+        print("Warning:", category, error)
 
-                        seen_titles.add(title_key)
-                        seen_links.add(article["url"])
-
-                        category_articles.append(article)
-
-            except Exception as error:
-                print("Feed error:", error)
-
-        # Limit articles per category
-        category_articles = category_articles[:MAX_PER_CATEGORY]
-
-        all_articles.extend(category_articles)
-
-    # Sort newest first
-    all_articles.sort(
-        key=lambda article: article["date"],
-        reverse=True
+if not articles:
+    raise SystemExit(
+        "No news collected. Existing news.json remains unchanged."
     )
 
-    if not all_articles:
-        print("No news retrieved. Existing news preserved.")
-        return
+output = {
+    "updated_at": datetime.now(timezone.utc).isoformat(),
+    "articles": articles
+}
 
-    output = {
-        "updated": datetime.now(timezone.utc).isoformat(),
-        "articles": all_articles
-    }
+# Save news.json in the repository root
+Path("news.json").write_text(
+    json.dumps(output, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8"
+)
 
-    OUTPUT_FILE.write_text(
-        json.dumps(output, indent=2, ensure_ascii=False),
-        encoding="utf-8"
-    )
-
-    print(f"Saved {len(all_articles)} articles.")
-
-
-if __name__ == "__main__":
-    main()
+print("Saved", len(articles), "articles")
