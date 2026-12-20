@@ -1,28 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Technology Intelligence | Dr. RaviKiran S. Avvaru</title>
-
-<meta name="description"
-content="Technology Intelligence covering AI, Cybersecurity, Digital Transformation, Industry 4.0 and Emerging Technologies.">
+<meta name="description" content="India and global technology intelligence covering AI, cybersecurity, digital transformation, Industry 4.0 and emerging technologies.">
 
 <style>
-
 :root {
   --navy: #0D1B2A;
   --teal: #1D9E75;
   --light: #F8F9FA;
   --white: #FFFFFF;
   --text: #495057;
+  --border: #DEE2E6;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -42,24 +36,20 @@ nav {
   flex-wrap: wrap;
 }
 
-nav strong {
-  color: white;
-}
+nav strong { color: white; }
 
 nav a {
   color: white;
   text-decoration: none;
 }
 
-nav a:hover {
-  color: var(--teal);
-}
+nav a:hover { color: var(--teal); }
 
 .hero {
   background: var(--navy);
   color: white;
-  padding: 70px 20px;
   text-align: center;
+  padding: 65px 20px;
 }
 
 .hero h1 {
@@ -67,37 +57,93 @@ nav a:hover {
   margin: 0 0 15px;
 }
 
-.hero h1 span {
-  color: var(--teal);
-}
+.hero h1 span { color: var(--teal); }
 
 .hero p {
-  color: #CBD5E1;
-  max-width: 750px;
+  max-width: 760px;
   margin: auto;
+  color: #CBD5E1;
 }
 
 .container {
   max-width: 1100px;
   margin: auto;
-  padding: 50px 24px;
+  padding: 45px 24px;
 }
 
 .section-title {
-  font-size: 28px;
-  margin-bottom: 10px;
+  font-size: 26px;
+  margin: 0 0 8px;
 }
 
 .section-desc {
   color: var(--text);
-  margin-bottom: 25px;
+  margin: 0 0 25px;
+}
+
+.ticker {
+  background: #E1F5EE;
+  border-bottom: 1px solid #B7E6D5;
+}
+
+.ticker-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ticker-label {
+  background: var(--navy);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.ticker-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.ticker-category {
+  font-size: 11px;
+  color: #117655;
+  font-weight: bold;
+}
+
+.ticker-link {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: none;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticker-link:hover {
+  color: #117655;
+  text-decoration: underline;
+}
+
+.ticker button {
+  background: white;
+  border: 1px solid #B7D8CD;
+  border-radius: 6px;
+  padding: 7px 10px;
+  cursor: pointer;
 }
 
 .controls {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 25px;
+  margin-bottom: 24px;
 }
 
 .controls input,
@@ -106,8 +152,8 @@ nav a:hover {
   border: 1px solid #CBD5E1;
   border-radius: 8px;
   background: white;
-  font-size: 14px;
   color: var(--navy);
+  font: inherit;
 }
 
 .controls input {
@@ -117,32 +163,28 @@ nav a:hover {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
 .card {
   background: white;
-  border: 1px solid #DEE2E6;
+  border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
-  transition: 0.2s;
-}
-
-.card:hover {
-  border-color: var(--teal);
-  transform: translateY(-3px);
+  display: flex;
+  flex-direction: column;
 }
 
 .card-image {
-  height: 140px;
+  height: 125px;
   background: linear-gradient(135deg, #0D1B2A, #1D9E75);
+  color: white;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
-  font-weight: 600;
   text-align: center;
+  font-weight: 600;
   padding: 15px;
 }
 
@@ -153,20 +195,23 @@ nav a:hover {
 }
 
 .card-body {
-  padding: 22px;
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .tag {
-  font-size: 12px;
-  font-weight: 700;
-  color: #117655;
+  font-size: 11px;
+  font-weight: bold;
   text-transform: uppercase;
+  color: #117655;
 }
 
 .card h3 {
-  font-size: 19px;
-  margin: 12px 0;
+  font-size: 17px;
   line-height: 1.4;
+  margin: 10px 0;
 }
 
 .card p {
@@ -174,48 +219,63 @@ nav a:hover {
   color: var(--text);
 }
 
-.card a {
-  color: #117655;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 14px;
-}
-
-.card a:hover {
-  text-decoration: underline;
-}
-
 .meta {
   font-size: 12px;
   color: #667085;
-  margin: 12px 0;
+  margin-top: auto;
+}
+
+.card a {
+  color: #117655;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.card a:hover { text-decoration: underline; }
+
+.news-section {
+  border-bottom: 1px solid var(--border);
+}
+
+.news-section:nth-of-type(even) {
+  background: #F1F3F5;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.view-more {
+  border: 1px solid var(--teal);
+  color: #117655;
+  background: white;
+  padding: 9px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.view-more:hover {
+  background: #E1F5EE;
 }
 
 .status {
   background: #E1F5EE;
-  padding: 20px;
-  border-radius: 8px;
-  margin-top: 25px;
   color: #164B3B;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 20px 0;
 }
 
-.domain-section {
-  background: #F1F3F5;
-}
-
-.domain-card {
-  background: white;
-  border: 1px solid #DEE2E6;
-  border-radius: 12px;
-  padding: 24px;
-}
-
-.domain-card h3 {
-  margin: 10px 0;
-}
-
-.domain-card p {
-  color: var(--text);
+.empty {
+  color: #667085;
   font-size: 14px;
 }
 
@@ -227,26 +287,22 @@ footer {
   font-size: 13px;
 }
 
-footer a {
-  color: #7ED9B6;
-}
+footer a { color: #7ED9B6; }
 
 @media (max-width: 850px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 600px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-
-  .container {
-    padding: 35px 20px;
-  }
+  .grid { grid-template-columns: 1fr; }
+  .container { padding: 35px 20px; }
+  .ticker-inner { flex-wrap: wrap; }
+  .ticker-content { flex-basis: 100%; order: 2; }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+}
 </style>
 </head>
 
@@ -258,334 +314,456 @@ footer a {
 </nav>
 
 <header class="hero">
-
   <h1>Technology <span>Intelligence</span></h1>
-
   <p>
-    Tracking emerging technologies, understanding their
-    business implications and exploring practical applications
-    in manufacturing and enterprise transformation.
+    Important technology developments from India and around the world,
+    with a focus on business value, manufacturing transformation,
+    cybersecurity and emerging technologies.
   </p>
-
 </header>
+
+<section class="ticker" aria-label="Top technology news">
+  <div class="ticker-inner">
+    <span class="ticker-label">TOP NEWS</span>
+
+    <div class="ticker-content">
+      <div id="ticker-category" class="ticker-category">
+        Technology Intelligence
+      </div>
+      <a id="ticker-link" class="ticker-link" href="#india-news">
+        Loading latest headlines...
+      </a>
+    </div>
+
+    <button id="ticker-prev" type="button" aria-label="Previous headline">
+      ◀
+    </button>
+    <button id="ticker-pause" type="button">
+      Pause
+    </button>
+    <button id="ticker-next" type="button" aria-label="Next headline">
+      ▶
+    </button>
+  </div>
+</section>
 
 <main>
 
 <section class="container">
-
-  <h2 class="section-title">Latest Technology News</h2>
-
+  <h2 class="section-title">Technology News Briefing</h2>
   <p class="section-desc">
-    Explore important developments in Artificial Intelligence,
-    Cybersecurity, Digital Transformation, Industry 4.0
-    and Emerging Technologies.
+    Browse Indian and global technology developments.
+    Select a category or search for a specific topic.
   </p>
 
   <div class="controls">
-
-    <input
-      type="search"
-      id="search"
+    <input id="search" type="search"
       placeholder="Search technology news..."
-      aria-label="Search technology news"
-    >
+      aria-label="Search technology news">
 
     <select id="category" aria-label="Filter news category">
-
       <option value="">All Categories</option>
-      <option value="Artificial Intelligence">Artificial Intelligence</option>
-      <option value="Cybersecurity">Cybersecurity</option>
-      <option value="Digital Transformation">Digital Transformation</option>
-      <option value="Industry 4.0">Industry 4.0</option>
-      <option value="Emerging Technology">Emerging Technology</option>
-
+      <option>Artificial Intelligence</option>
+      <option>Cybersecurity</option>
+      <option>Digital Transformation</option>
+      <option>Industry 4.0</option>
+      <option>Emerging Technology</option>
     </select>
-
   </div>
 
-  <div id="news-grid" class="grid" aria-live="polite"></div>
-
-  <div id="news-status" class="status" role="status">
-    The dashboard is ready.
-    Automatic technology news integration will be enabled next.
+  <div id="status" class="status" role="status">
+    Loading technology news...
   </div>
-
 </section>
 
-
-<section class="domain-section">
-
-<div class="container">
-
-  <h2 class="section-title">Explore Technology Domains</h2>
-
-  <p class="section-desc">
-    Five technology areas shaping the future of business
-    and manufacturing.
-  </p>
-
-  <div class="grid">
-
-    <article class="domain-card">
-
-      <div class="tag">Artificial Intelligence</div>
-
-      <h3>AI & Intelligent Automation</h3>
-
-      <p>
-        Generative AI, AI agents, enterprise automation,
-        machine learning and intelligent decision-making.
-      </p>
-
-    </article>
-
-
-    <article class="domain-card">
-
-      <div class="tag">Cybersecurity</div>
-
-      <h3>Cybersecurity & Digital Trust</h3>
-
-      <p>
-        Ransomware, emerging threats, zero-trust security,
-        OT cybersecurity and information protection.
-      </p>
-
-    </article>
-
-
-    <article class="domain-card">
-
-      <div class="tag">Industry 4.0</div>
-
-      <h3>Smart Manufacturing</h3>
-
-      <p>
-        Industrial IoT, robotics, connected factories,
-        digital twins, predictive maintenance and Private 5G.
-      </p>
-
-    </article>
-
-
-    <article class="domain-card">
-
-      <div class="tag">Digital Transformation</div>
-
-      <h3>Enterprise Digital Transformation</h3>
-
-      <p>
-        ERP modernisation, business process automation,
-        data analytics, cloud platforms and digital strategy.
-      </p>
-
-    </article>
-
-
-    <article class="domain-card">
-
-      <div class="tag">Emerging Technology</div>
-
-      <h3>Technology Radar</h3>
-
-      <p>
-        Quantum computing, edge computing, 6G,
-        advanced connectivity and emerging digital platforms.
-      </p>
-
-    </article>
-
+<section id="india-news" class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">India Technology News</h2>
+      <button class="view-more" data-section="india">
+        View More
+      </button>
+    </div>
+    <div id="india-grid" class="grid"></div>
   </div>
+</section>
 
-</div>
+<section id="global-news" class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Global Technology News</h2>
+      <button class="view-more" data-section="global">
+        View More
+      </button>
+    </div>
+    <div id="global-grid" class="grid"></div>
+  </div>
+</section>
 
+<section class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Artificial Intelligence</h2>
+      <button class="view-more" data-section="ai">
+        View More
+      </button>
+    </div>
+    <div id="ai-grid" class="grid"></div>
+  </div>
+</section>
+
+<section class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Cybersecurity</h2>
+      <button class="view-more" data-section="cyber">
+        View More
+      </button>
+    </div>
+    <div id="cyber-grid" class="grid"></div>
+  </div>
+</section>
+
+<section class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Digital Transformation</h2>
+      <button class="view-more" data-section="digital">
+        View More
+      </button>
+    </div>
+    <div id="digital-grid" class="grid"></div>
+  </div>
+</section>
+
+<section class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Industry 4.0 & Smart Manufacturing</h2>
+      <button class="view-more" data-section="industry">
+        View More
+      </button>
+    </div>
+    <div id="industry-grid" class="grid"></div>
+  </div>
+</section>
+
+<section class="news-section">
+  <div class="container">
+    <div class="section-heading">
+      <h2 class="section-title">Emerging Technologies</h2>
+      <button class="view-more" data-section="emerging">
+        View More
+      </button>
+    </div>
+    <div id="emerging-grid" class="grid"></div>
+  </div>
 </section>
 
 </main>
 
-
 <footer>
-
-  © Dr. RaviKiran S. Avvaru |
-  Technology Intelligence
-
+  © Dr. RaviKiran S. Avvaru | Technology Intelligence
   <br>
-
   <a href="index.html">Return to Home</a>
-
   <p>
     Views expressed are personal and do not represent
     the views of any employer.
   </p>
-
 </footer>
 
-
 <script>
+const CATEGORY_NAMES = [
+  "Artificial Intelligence",
+  "Cybersecurity",
+  "Digital Transformation",
+  "Industry 4.0",
+  "Emerging Technology"
+];
 
-const newsGrid = document.getElementById("news-grid");
-const newsStatus = document.getElementById("news-status");
-const searchInput = document.getElementById("search");
-const categorySelect = document.getElementById("category");
+const SECTION_CONFIG = {
+  india: {
+    grid: "india-grid",
+    filter: a => a.region === "India"
+  },
+  global: {
+    grid: "global-grid",
+    filter: a => a.region === "Global"
+  },
+  ai: {
+    grid: "ai-grid",
+    filter: a => a.category === "Artificial Intelligence"
+  },
+  cyber: {
+    grid: "cyber-grid",
+    filter: a => a.category === "Cybersecurity"
+  },
+  digital: {
+    grid: "digital-grid",
+    filter: a => a.category === "Digital Transformation"
+  },
+  industry: {
+    grid: "industry-grid",
+    filter: a => a.category === "Industry 4.0"
+  },
+  emerging: {
+    grid: "emerging-grid",
+    filter: a => a.category === "Emerging Technology"
+  }
+};
 
 let articles = [];
+let expanded = {};
+let tickerItems = [];
+let tickerIndex = 0;
+let tickerPaused = false;
 
-function displayNews() {
+const searchInput = document.getElementById("search");
+const categorySelect = document.getElementById("category");
+const statusBox = document.getElementById("status");
 
-  const searchText = searchInput.value.toLowerCase().trim();
-  const selectedCategory = categorySelect.value;
+function makeCard(article) {
+  const card = document.createElement("article");
+  card.className = "card";
 
-  const filtered = articles.filter(article => {
+  const image = document.createElement("div");
+  image.className = "card-image";
 
-    const matchesCategory =
-      !selectedCategory ||
-      article.category === selectedCategory;
-
-    const searchableText = [
-      article.title,
-      article.summary,
-      article.source
-    ].join(" ").toLowerCase();
-
-    const matchesSearch =
-      searchableText.includes(searchText);
-
-    return matchesCategory && matchesSearch;
-
-  });
-
-  newsGrid.replaceChildren();
-
-  filtered.forEach(article => {
-
-    const card = document.createElement("article");
-    card.className = "card";
-
-    const image = document.createElement("div");
-    image.className = "card-image";
-
-    if (article.image &&
-        /^https:\/\//.test(article.image)) {
-
-      const img = document.createElement("img");
-      img.src = article.image;
-      img.alt = "";
-      img.loading = "lazy";
-
-      img.onerror = function() {
-        image.textContent = article.category;
-      };
-
-      image.appendChild(img);
-
-    } else {
-      image.textContent = article.category;
-    }
-
-    const body = document.createElement("div");
-    body.className = "card-body";
-
-    const tag = document.createElement("div");
-    tag.className = "tag";
-    tag.textContent = article.category;
-
-    const title = document.createElement("h3");
-    title.textContent = article.title;
-
-    const summary = document.createElement("p");
-    summary.textContent = article.summary || "";
-
-    const meta = document.createElement("div");
-    meta.className = "meta";
-
-    meta.textContent = [
-      article.source,
-      article.date
-    ].filter(Boolean).join(" | ");
-
-    const link = document.createElement("a");
-    link.href = article.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "Read Original Article →";
-
-    body.append(tag, title, summary, meta, link);
-    card.append(image, body);
-
-    newsGrid.appendChild(card);
-
-  });
-
-  if (articles.length === 0) {
-
-    newsStatus.textContent =
-      "Automatic news integration is not enabled yet.";
-
-  } else if (filtered.length === 0) {
-
-    newsStatus.textContent =
-      "No articles match your search.";
-
+  if (article.image &&
+      /^https:\/\//.test(article.image)) {
+    const img = document.createElement("img");
+    img.src = article.image;
+    img.alt = "";
+    img.loading = "lazy";
+    img.onerror = () => {
+      image.replaceChildren(
+        document.createTextNode(article.category)
+      );
+    };
+    image.appendChild(img);
   } else {
-
-    newsStatus.textContent =
-      "Showing " + filtered.length +
-      " of " + articles.length + " articles.";
-
+    image.textContent = article.category;
   }
 
+  const body = document.createElement("div");
+  body.className = "card-body";
+
+  const tag = document.createElement("div");
+  tag.className = "tag";
+  tag.textContent =
+    article.category + " | " + (article.region || "News");
+
+  const title = document.createElement("h3");
+  title.textContent = article.title;
+
+  const summary = document.createElement("p");
+  summary.textContent = article.summary || "";
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  meta.textContent = [
+    article.source,
+    article.date
+  ].filter(Boolean).join(" | ");
+
+  const link = document.createElement("a");
+  link.href = article.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "Read Original Article →";
+
+  body.append(tag, title, summary, meta, link);
+  card.append(image, body);
+
+  return card;
 }
 
-searchInput.addEventListener("input", displayNews);
-categorySelect.addEventListener("change", displayNews);
+function matchesSearch(article) {
+  const term = searchInput.value.toLowerCase().trim();
+  const category = categorySelect.value;
 
+  const text = [
+    article.title,
+    article.summary,
+    article.source
+  ].join(" ").toLowerCase();
 
-// Load technology news from news.json
+  return (
+    (!category || article.category === category) &&
+    (!term || text.includes(term))
+  );
+}
 
-fetch("news.json", { cache: "no-store" })
+function renderSections() {
+  let totalVisible = 0;
 
-.then(response => {
+  Object.entries(SECTION_CONFIG).forEach(([key, config]) => {
+    const grid = document.getElementById(config.grid);
+    const button = document.querySelector(
+      '[data-section="' + key + '"]'
+    );
 
-  if (!response.ok) {
-    throw new Error("News feed unavailable");
-  }
+    const filtered = articles
+      .filter(config.filter)
+      .filter(matchesSearch);
 
-  return response.json();
+    const limit = expanded[key] ? filtered.length : 4;
+    const visible = filtered.slice(0, limit);
 
-})
+    grid.replaceChildren();
 
-.then(data => {
+    visible.forEach(article => {
+      grid.appendChild(makeCard(article));
+    });
 
-  const raw = Array.isArray(data)
-    ? data
-    : data.articles;
+    if (visible.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "empty";
+      empty.textContent = "No matching articles available.";
+      grid.appendChild(empty);
+    }
 
-  if (!Array.isArray(raw)) {
-    throw new Error("Invalid news format");
-  }
+    totalVisible += visible.length;
 
-  articles = raw.filter(article =>
+    button.hidden = filtered.length <= 4;
+    button.textContent = expanded[key]
+      ? "Show Less"
+      : "View More";
+  });
 
-    article &&
-    typeof article.title === "string" &&
-    typeof article.url === "string" &&
-    /^https:\/\//.test(article.url) &&
-    typeof article.category === "string"
+  statusBox.textContent = articles.length
+    ? "News feed loaded. Showing " +
+      totalVisible + " article cards across the sections."
+    : "No news articles are currently available.";
+}
 
-  ).slice(0, 60);
-
-  displayNews();
-
-})
-
-.catch(error => {
-
-  console.log("News integration pending:", error.message);
-
-  displayNews();
-
+document.querySelectorAll(".view-more").forEach(button => {
+  button.addEventListener("click", () => {
+    const key = button.dataset.section;
+    expanded[key] = !expanded[key];
+    renderSections();
+  });
 });
 
+searchInput.addEventListener("input", renderSections);
+categorySelect.addEventListener("change", renderSections);
+
+function buildTicker() {
+  tickerItems = [];
+
+  // Select one recent article from each category and region.
+  ["India", "Global"].forEach(region => {
+    CATEGORY_NAMES.forEach(category => {
+      const article = articles.find(a =>
+        a.region === region &&
+        a.category === category
+      );
+
+      if (article) tickerItems.push(article);
+    });
+  });
+
+  // Fill remaining slots with recent unique articles.
+  for (const article of articles) {
+    if (tickerItems.length >= 10) break;
+
+    if (!tickerItems.includes(article)) {
+      tickerItems.push(article);
+    }
+  }
+
+  tickerItems = tickerItems.slice(0, 10);
+  tickerIndex = 0;
+  showTicker();
+}
+
+function showTicker() {
+  const categoryEl = document.getElementById("ticker-category");
+  const linkEl = document.getElementById("ticker-link");
+
+  if (!tickerItems.length) {
+    categoryEl.textContent = "Technology Intelligence";
+    linkEl.textContent = "News headlines are not available yet.";
+    linkEl.removeAttribute("href");
+    return;
+  }
+
+  const article = tickerItems[tickerIndex];
+
+  categoryEl.textContent =
+    (article.region || "News") + " | " + article.category;
+
+  linkEl.textContent = article.title;
+  linkEl.href = article.url;
+  linkEl.target = "_blank";
+  linkEl.rel = "noopener noreferrer";
+}
+
+function moveTicker(direction) {
+  if (!tickerItems.length) return;
+
+  tickerIndex =
+    (tickerIndex + direction + tickerItems.length) %
+    tickerItems.length;
+
+  showTicker();
+}
+
+document.getElementById("ticker-prev")
+  .addEventListener("click", () => moveTicker(-1));
+
+document.getElementById("ticker-next")
+  .addEventListener("click", () => moveTicker(1));
+
+document.getElementById("ticker-pause")
+  .addEventListener("click", function() {
+    tickerPaused = !tickerPaused;
+    this.textContent = tickerPaused ? "Resume" : "Pause";
+  });
+
+setInterval(() => {
+  if (!tickerPaused && tickerItems.length > 1) {
+    moveTicker(1);
+  }
+}, 5000);
+
+fetch("news.json", { cache: "no-store" })
+  .then(response => {
+    if (!response.ok) {
+      throw new Error("News feed unavailable");
+    }
+    return response.json();
+  })
+  .then(data => {
+    const raw = Array.isArray(data)
+      ? data
+      : data.articles;
+
+    if (!Array.isArray(raw)) {
+      throw new Error("Invalid news format");
+    }
+
+    articles = raw.filter(article =>
+      article &&
+      typeof article.title === "string" &&
+      typeof article.url === "string" &&
+      /^https:\/\//.test(article.url) &&
+      CATEGORY_NAMES.includes(article.category)
+    );
+
+    articles.sort((a, b) =>
+      (b.date || "").localeCompare(a.date || "")
+    );
+
+    buildTicker();
+    renderSections();
+  })
+  .catch(error => {
+    statusBox.textContent =
+      "Unable to load the news feed. Please try again later.";
+    console.error(error);
+    renderSections();
+  });
 </script>
 
 </body>
