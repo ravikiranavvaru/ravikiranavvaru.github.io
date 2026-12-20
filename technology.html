@@ -1,24 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Technology Intelligence by Dr. RaviKiran S. Avvaru">
+
 <title>Technology Intelligence | Dr. RaviKiran S. Avvaru</title>
 
+<meta name="description"
+content="Technology Intelligence covering AI, Cybersecurity, Digital Transformation, Industry 4.0 and Emerging Technologies.">
+
 <style>
+
 :root {
   --navy: #0D1B2A;
   --teal: #1D9E75;
   --light: #F8F9FA;
+  --white: #FFFFFF;
   --text: #495057;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
   background: var(--light);
   color: var(--navy);
   line-height: 1.6;
@@ -29,35 +37,44 @@ nav {
   padding: 18px 7%;
   display: flex;
   justify-content: space-between;
-  gap: 16px;
+  align-items: center;
+  gap: 15px;
   flex-wrap: wrap;
 }
 
-nav a, nav strong {
+nav strong {
+  color: white;
+}
+
+nav a {
   color: white;
   text-decoration: none;
 }
 
-nav a:hover { color: var(--teal); }
+nav a:hover {
+  color: var(--teal);
+}
 
-header {
+.hero {
   background: var(--navy);
   color: white;
-  text-align: center;
   padding: 70px 20px;
+  text-align: center;
 }
 
-header h1 {
+.hero h1 {
   font-size: clamp(30px, 5vw, 48px);
-  margin: 0;
+  margin: 0 0 15px;
 }
 
-header h1 span { color: var(--teal); }
+.hero h1 span {
+  color: var(--teal);
+}
 
-header p {
+.hero p {
   color: #CBD5E1;
-  max-width: 720px;
-  margin: 14px auto 0;
+  max-width: 750px;
+  margin: auto;
 }
 
 .container {
@@ -66,17 +83,189 @@ header p {
   padding: 50px 24px;
 }
 
-h2 { margin: 0 0 8px; }
-.muted { color: var(--text); }
+.section-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section-desc {
+  color: var(--text);
+  margin-bottom: 25px;
+}
 
 .controls {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  margin: 26px 0;
+  margin-bottom: 25px;
 }
 
-.controls input, .controls select {
+.controls input,
+.controls select {
   padding: 12px;
   border: 1px solid #CBD5E1;
-  
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.controls input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #DEE2E6;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: var(--teal);
+  transform: translateY(-3px);
+}
+
+.card-image {
+  height: 140px;
+  background: linear-gradient(135deg, #0D1B2A, #1D9E75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 15px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 22px;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #117655;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin: 12px 0;
+  line-height: 1.4;
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.card a {
+  color: #117655;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.meta {
+  font-size: 12px;
+  color: #667085;
+  margin: 12px 0;
+}
+
+.status {
+  background: #E1F5EE;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 25px;
+  color: #164B3B;
+}
+
+.domain-section {
+  background: #F1F3F5;
+}
+
+.domain-card {
+  background: white;
+  border: 1px solid #DEE2E6;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.domain-card h3 {
+  margin: 10px 0;
+}
+
+.domain-card p {
+  color: var(--text);
+  font-size: 14px;
+}
+
+footer {
+  background: #080F18;
+  color: #AAB4BE;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 13px;
+}
+
+footer a {
+  color: #7ED9B6;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 35px 20px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <strong>Dr. RaviKiran S. Avvaru</strong>
+  <a href="index.html">← Back to Home</a>
+</nav>
+
+<header class="hero">
+
+  <h1>Technology <span>Intelligence</span></h1>
+
+  <p>
+    Tracking emerging technologies, understanding their
+    business implications and exploring practical applications
+    in manufacturing and enterprise transformation.
+  </p>
+
+</header>
+
