@@ -27,12 +27,21 @@ jobs:
       - name: Fetch technology news
         run: python scripts/update_news.py
 
-      - name: Commit updated news
+      - name: Generate Gemini AI analysis
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/analyze_news.py
+
+      - name: Commit updated news and AI analysis
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news.json
+          if [ -f ai_analysis.json ]; then
+            git add ai_analysis.json
+          fi
           if ! git diff --cached --quiet; then
-            git commit -m "Automatically update technology news"
+            git commit -m "Automatically update technology news and AI analysis"
             git push
           fi
