@@ -2,207 +2,548 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Technology Intelligence | SCL</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;padding:18px;background:#f7fbff;color:#24435f;font:14px Arial,sans-serif}
-.wrap{max-width:1320px;margin:auto}
-.back{display:inline-block;margin-bottom:12px;color:#17629a}
-.hero{position:relative;overflow:hidden;padding:23px;border-radius:14px;color:white;background:linear-gradient(110deg,#050a13,#123b62,#050a13);background-size:220% 220%;animation:glow 12s ease-in-out infinite}
-.hero h1{position:relative;margin:0 0 7px;font-size:27px}
-.hero p{position:relative;margin:0;color:#d4ecff}
-.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,#55bfff16 39px 40px);animation:grid 15s linear infinite}
-@keyframes glow{50%{background-position:100% 100%}}
-@keyframes grid{to{transform:translateX(40px)}}
-.ticker{display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px;background:#e7f3ff;border-radius:9px;overflow:hidden}
-.tag{background:#1466a4;color:white;padding:8px;border-radius:5px;white-space:nowrap;font-size:11px;font-weight:bold}
-.window{overflow:hidden;flex:1}
-.marquee{display:flex;gap:32px;width:max-content;animation:move 45s linear infinite}
-.marquee:hover{animation-play-state:paused}
-.marquee a{white-space:nowrap;color:#15588e;text-decoration:none}
-@keyframes move{to{transform:translateX(-50%)}}
-h2{font-size:20px;color:#14598f;margin:18px 0 12px}
-.ai{padding:16px;border:1px solid #c9e1f5;background:#e8f4ff;border-radius:12px}
-.ai h2{margin:0 0 8px}
-.ai-note{font-size:12px;color:#58758e}
-.ai-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
-.ai-box{background:white;border-radius:9px;padding:13px;line-height:1.5}
-.ai-box h3{font-size:15px;color:#14598f;margin:0 0 7px}
-.ai-box p{margin:0;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
-.panel{padding:14px;border-radius:13px;min-width:0;border:1px solid #ffffffa8}
-.panel h3{margin:0 0 9px;font-size:17px;color:#174d78}
-.panel ul{list-style:none;margin:0;padding:0}
-.panel li{padding:8px 0;border-bottom:1px solid #557b9a25;line-height:1.35}
-.panel li:last-child{border-bottom:0}
-.panel a{color:#164f80;text-decoration:none;font-size:13px;font-weight:600}
-.panel a:hover{text-decoration:underline}
-.panel small{display:block;margin-top:3px;color:#56718a;font-size:11px}
-.c1{background:#d7edff}.c2{background:#d8f5e9}.c3{background:#e6ddff}
-.c4{background:#ffebd0}.c5{background:#d6f0f8}.c6{background:#e4f3d5}
-.status{color:#58758e;font-size:12px;margin:10px 0}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){body{padding:11px}.grid,.ai-grid{grid-template-columns:1fr}.hero h1{font-size:23px}}
-@media(prefers-reduced-motion:reduce){.hero,.hero:before,.marquee{animation:none}}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  background: #f7fbff;
+  color: #24435f;
+  font: 14px Arial, sans-serif;
+}
+
+.wrap {
+  max-width: 1320px;
+  margin: auto;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #17629a;
+  text-decoration: none;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 24px;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(110deg, #050a13, #123b62, #050a13);
+  background-size: 220% 220%;
+  animation: glow 12s ease-in-out infinite;
+}
+
+.hero h1 {
+  position: relative;
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.hero p {
+  position: relative;
+  margin: 0;
+  color: #d4ecff;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 38px,
+    #55bfff16 39px 40px
+  );
+  animation: gridmove 15s linear infinite;
+}
+
+@keyframes glow {
+  50% {
+    background-position: 100% 100%;
+  }
+}
+
+@keyframes gridmove {
+  to {
+    transform: translateX(40px);
+  }
+}
+
+.ticker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+  padding: 11px;
+  background: #e7f3ff;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.tag {
+  background: #1466a4;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.window {
+  overflow: hidden;
+  flex: 1;
+}
+
+.marquee {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+  animation: move 45s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee a {
+  white-space: nowrap;
+  color: #15588e;
+  text-decoration: none;
+}
+
+@keyframes move {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+h2 {
+  font-size: 20px;
+  color: #14598f;
+  margin: 18px 0 12px;
+}
+
+.ai {
+  padding: 18px;
+  border: 1px solid #c9e1f5;
+  background: linear-gradient(120deg, #dcefff, #f1f8ff);
+  border-radius: 12px;
+}
+
+.ai h2 {
+  margin: 0 0 8px;
+}
+
+.ai-note {
+  font-size: 12px;
+  color: #58758e;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ai-box {
+  background: white;
+  border-radius: 9px;
+  padding: 15px;
+  line-height: 1.55;
+}
+
+.ai-box h3 {
+  font-size: 16px;
+  color: #14598f;
+  margin: 0 0 8px;
+}
+
+.ai-box p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.panel {
+  padding: 15px;
+  border-radius: 13px;
+  min-width: 0;
+  border: 1px solid #ffffffa8;
+}
+
+.panel h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #174d78;
+}
+
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.panel li {
+  padding: 8px 0;
+  border-bottom: 1px solid #557b9a25;
+  line-height: 1.4;
+}
+
+.panel li:last-child {
+  border-bottom: 0;
+}
+
+.panel a {
+  color: #164f80;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.panel a:hover {
+  text-decoration: underline;
+}
+
+.panel small {
+  display: block;
+  margin-top: 4px;
+  color: #56718a;
+  font-size: 11px;
+}
+
+.c1 { background: #d7edff; }
+.c2 { background: #d8f5e9; }
+.c3 { background: #e6ddff; }
+.c4 { background: #ffebd0; }
+.c5 { background: #d6f0f8; }
+.c6 { background: #e4f3d5; }
+
+.status {
+  color: #58758e;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 11px;
+  }
+
+  .grid,
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero,
+  .hero::before,
+  .marquee {
+    animation: none;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <main class="wrap">
+
 <a class="back" href="/">← Main Website</a>
 
 <header class="hero">
-<h1>Technology Intelligence ✦</h1>
-<p>Discover what matters. Understand the impact. Act with intelligence.</p>
+  <h1>Technology Intelligence ✦</h1>
+  <p>Discover what matters. Understand the impact. Act with intelligence.</p>
 </header>
 
 <section class="ticker">
-<span class="tag">● LATEST NEWS</span>
-<div class="window"><div class="marquee" id="ticker">Loading headlines...</div></div>
+  <span class="tag">● LATEST NEWS</span>
+
+  <div class="window">
+    <div class="marquee" id="ticker">
+      Loading latest headlines...
+    </div>
+  </div>
 </section>
 
 <section class="ai">
-<h2>✦ Intelligence & Business Analysis</h2>
-<p class="ai-note">Headline-based observations and suggested areas to evaluate. Automated AI-generated analysis is not yet connected.</p>
-<div class="ai-grid">
-<div class="ai-box">
-<h3>🔎 What happened?</h3>
-<p id="what">Loading latest developments...</p>
-</div>
-<div class="ai-box">
-<h3>📈 Why it matters to SCL</h3>
-<p id="why">Identifying relevant business themes...</p>
-</div>
-<div class="ai-box">
-<h3>💡 What next?</h3>
-<p id="next">Preparing suggested areas for evaluation...</p>
-</div>
-</div>
+
+  <h2>✦ AI Intelligence & Analysis</h2>
+
+  <p class="ai-note" id="aiStatus">
+    Loading Gemini AI analysis...
+  </p>
+
+  <div class="ai-grid">
+
+    <div class="ai-box">
+      <h3>🔎 What Happened?</h3>
+      <p id="what">Loading AI-generated summary...</p>
+    </div>
+
+    <div class="ai-box">
+      <h3>📈 Why It Matters to SCL</h3>
+      <p id="why">Loading business implications...</p>
+    </div>
+
+    <div class="ai-box">
+      <h3>💡 What Next?</h3>
+      <p id="next">Loading recommended actions...</p>
+    </div>
+
+  </div>
 </section>
 
 <h2>Explore Intelligence Categories</h2>
-<p class="status" id="status">Loading articles...</p>
+
+<p class="status" id="status">
+  Loading technology news...
+</p>
+
 <section class="grid" id="grid"></section>
+
 </main>
 
 <script>
-const categories=[
-["Cybersecurity","🛡️","Review cyber exposure, vulnerabilities and operational resilience.","Prioritise relevant security advisories and verify exposure."],
-["Artificial Intelligence","🤖","Evaluate AI opportunities across R&D, quality and business processes.","Shortlist practical AI use cases with measurable benefits."],
-["Digital Technology","☁️","Assess implications for enterprise platforms, data and integration.","Review applicability to SCL's digital roadmap."],
-["Smart Manufacturing","🏭","Monitor automation, connected operations and manufacturing technology.","Evaluate use cases against plant requirements and ROI."],
-["Business & Technology","📊","Track technology investment and competitive developments.","Assess potential business opportunities and risks."],
-["Die Casting Industry","⚙️","Monitor casting technology, industry orders and market developments.","Identify relevant manufacturing and business trends."]
+
+const categories = [
+  ["Cybersecurity", "🛡️"],
+  ["Artificial Intelligence", "🤖"],
+  ["Digital Technology", "☁️"],
+  ["Smart Manufacturing", "🏭"],
+  ["Business & Technology", "📊"],
+  ["Die Casting Industry", "⚙️"]
 ];
 
-const grid=document.getElementById("grid");
-const status=document.getElementById("status");
+const grid = document.getElementById("grid");
+const status = document.getElementById("status");
 
-function safeText(value){
- return typeof value==="string"?value:"";
+function safeText(value) {
+  return typeof value === "string" ? value : "";
 }
 
-function validUrl(value){
- try{
-  const u=new URL(value);
-  return ["https:","http:"].includes(u.protocol)?u.href:null;
- }catch{return null;}
-}
-
-function render(data){
- const articles=Array.isArray(data.articles)?data.articles.filter(
-  a=>a&&typeof a==="object"&&validUrl(a.url)&&safeText(a.title)
- ):[];
- articles.sort((a,b)=>safeText(b.date).localeCompare(safeText(a.date)));
- grid.replaceChildren();
-
- categories.forEach(([name,icon],index)=>{
-  const panel=document.createElement("section");
-  panel.className="panel c"+(index+1);
-  const heading=document.createElement("h3");
-  heading.textContent=icon+" "+name;
-  panel.appendChild(heading);
-  const ul=document.createElement("ul");
-  const items=articles.filter(a=>a.category===name).slice(0,5);
-
-  if(!items.length){
-   const li=document.createElement("li");
-   li.textContent="No headlines available yet.";
-   ul.appendChild(li);
+function validUrl(value) {
+  try {
+    const url = new URL(value);
+    return ["https:", "http:"].includes(url.protocol)
+      ? url.href
+      : null;
+  } catch {
+    return null;
   }
-
-  items.forEach(a=>{
-   const li=document.createElement("li");
-   const link=document.createElement("a");
-   link.href=validUrl(a.url);
-   link.target="_blank";
-   link.rel="noopener noreferrer";
-   link.textContent=a.title;
-   const meta=document.createElement("small");
-   meta.textContent=[safeText(a.source),safeText(a.date).slice(0,10)]
-    .filter(Boolean).join(" · ");
-   li.append(link,meta);
-   ul.appendChild(li);
-  });
-  panel.appendChild(ul);
-  grid.appendChild(panel);
- });
-
- status.textContent=articles.length+
-  " articles available · Last feed update: "+
-  (data.updated_at?new Date(data.updated_at).toLocaleString():"Not available");
-
- const ticker=document.getElementById("ticker");
- ticker.replaceChildren();
- const headlines=articles.slice(0,12);
-
- if(!headlines.length){
-  ticker.textContent="Waiting for the next news update.";
- }else{
-  for(let i=0;i<2;i++){
-   headlines.forEach(a=>{
-    const link=document.createElement("a");
-    link.href=validUrl(a.url);
-    link.target="_blank";
-    link.rel="noopener noreferrer";
-    link.textContent=a.title;
-    ticker.appendChild(link);
-   });
-  }
- }
-
- const active=categories.filter(([name])=>
-  articles.some(a=>a.category===name)
- );
- const latest=articles[0];
-
- document.getElementById("what").textContent=latest
-  ?"Latest headline: "+latest.title+
-   ". Active topics include "+active.slice(0,3).map(x=>x[0]).join(", ")+"."
-  :"No current headlines available for analysis.";
-
- document.getElementById("why").textContent=active.length
-  ?active.slice(0,3).map(x=>x[2]).join(" ")
-  :"Business relevance will appear after news collection.";
-
- document.getElementById("next").textContent=active.length
-  ?active.slice(0,3).map(x=>x[3]).join(" ")
-  :"Run the news update workflow to populate the feed.";
 }
 
-fetch("./news.json?v="+Date.now(),{cache:"no-store"})
-.then(r=>{
- if(!r.ok)throw Error("Unable to retrieve news.json");
- return r.json();
+// -----------------------------
+// LOAD TECHNOLOGY NEWS
+// -----------------------------
+
+fetch("./news.json?v=" + Date.now(), {
+  cache: "no-store"
 })
-.then(render)
-.catch(err=>{
- status.textContent="News could not be loaded: "+err.message;
- document.getElementById("ticker").textContent="News temporarily unavailable";
- document.getElementById("what").textContent="News feed unavailable.";
- document.getElementById("why").textContent="Waiting for news data.";
- document.getElementById("next").textContent="Check news.json and the GitHub Actions workflow.";
+.then(response => {
+  if (!response.ok) {
+    throw new Error("Unable to retrieve news.json");
+  }
+  return response.json();
+})
+.then(data => {
+
+  const articles = Array.isArray(data.articles)
+    ? data.articles.filter(
+        a => a &&
+        typeof a === "object" &&
+        validUrl(a.url) &&
+        safeText(a.title)
+      )
+    : [];
+
+  articles.sort((a, b) =>
+    safeText(b.date).localeCompare(safeText(a.date))
+  );
+
+  grid.replaceChildren();
+
+  categories.forEach(([name, icon], index) => {
+
+    const panel = document.createElement("section");
+    panel.className = "panel c" + (index + 1);
+
+    const heading = document.createElement("h3");
+    heading.textContent = icon + " " + name;
+
+    panel.appendChild(heading);
+
+    const list = document.createElement("ul");
+
+    const items = articles
+      .filter(article => article.category === name)
+      .slice(0, 5);
+
+    if (!items.length) {
+      const li = document.createElement("li");
+      li.textContent = "No headlines available yet.";
+      list.appendChild(li);
+    }
+
+    items.forEach(article => {
+
+      const li = document.createElement("li");
+
+      const link = document.createElement("a");
+      link.href = validUrl(article.url);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = article.title;
+
+      const meta = document.createElement("small");
+      meta.textContent = [
+        safeText(article.source),
+        safeText(article.date).slice(0, 10)
+      ].filter(Boolean).join(" · ");
+
+      li.append(link, meta);
+      list.appendChild(li);
+
+    });
+
+    panel.appendChild(list);
+    grid.appendChild(panel);
+
+  });
+
+  const updated = data.updated_at
+    ? new Date(data.updated_at).toLocaleString()
+    : "Not available";
+
+  status.textContent =
+    articles.length +
+    " articles available | Last news update: " +
+    updated;
+
+  const ticker = document.getElementById("ticker");
+  ticker.replaceChildren();
+
+  const headlines = articles.slice(0, 12);
+
+  if (!headlines.length) {
+    ticker.textContent = "Waiting for news updates.";
+  } else {
+
+    for (let i = 0; i < 2; i++) {
+
+      headlines.forEach(article => {
+
+        const link = document.createElement("a");
+        link.href = validUrl(article.url);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = article.title;
+
+        ticker.appendChild(link);
+
+      });
+
+    }
+
+  }
+
+})
+.catch(error => {
+  status.textContent =
+    "Technology news unavailable: " + error.message;
+
+  document.getElementById("ticker").textContent =
+    "News temporarily unavailable.";
 });
+
+
+// -----------------------------
+// LOAD GEMINI AI ANALYSIS
+// -----------------------------
+
+fetch("./ai_analysis.json?v=" + Date.now(), {
+  cache: "no-store"
+})
+.then(response => {
+
+  if (!response.ok) {
+    throw new Error("AI analysis file unavailable");
+  }
+
+  return response.json();
+
+})
+.then(ai => {
+
+  if (
+    typeof ai.what !== "string" ||
+    typeof ai.why !== "string" ||
+    typeof ai.next !== "string" ||
+    !ai.what.trim() ||
+    !ai.why.trim() ||
+    !ai.next.trim()
+  ) {
+    throw new Error("Incomplete AI analysis");
+  }
+
+  document.getElementById("what").textContent = ai.what;
+  document.getElementById("why").textContent = ai.why;
+  document.getElementById("next").textContent = ai.next;
+
+  const updated = ai.updated_at
+    ? new Date(ai.updated_at).toLocaleString()
+    : "Unknown";
+
+  document.getElementById("aiStatus").textContent =
+    "Gemini AI-generated analysis | Updated: " +
+    updated +
+    " | Based on public news headlines";
+
+})
+.catch(error => {
+
+  document.getElementById("aiStatus").textContent =
+    "Gemini AI analysis is temporarily unavailable.";
+
+  document.getElementById("what").textContent =
+    "AI summary is not available yet.";
+
+  document.getElementById("why").textContent =
+    "Business impact analysis is awaiting the next successful AI update.";
+
+  document.getElementById("next").textContent =
+    "Check the GitHub Actions workflow for the latest AI update.";
+
+  console.warn("Gemini analysis unavailable:", error.message);
+
+});
+
 </script>
+
 </body>
 </html>
