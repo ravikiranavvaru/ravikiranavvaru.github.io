@@ -2,347 +2,207 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Technology Intelligence | SCL</title>
-
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  padding: 20px;
-  background: #f7fbff;
-  color: #24435f;
-  font-family: Arial, sans-serif;
-}
-
-.container {
-  max-width: 1320px;
-  margin: auto;
-}
-
-header {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(110deg,#050a13,#123b62,#050a13);
-  background-size: 220% 220%;
-  animation: glow 12s ease-in-out infinite;
-  color: white;
-  padding: 30px;
-  border-radius: 15px;
-}
-
-header h1 { margin: 0 0 10px; font-size: 30px; }
-header p { color: #d4ecff; margin: 0; }
-
-@keyframes glow {
-  50% { background-position: 100% 100%; }
-}
-
-.ticker {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: #e7f3ff;
-  padding: 13px;
-  border-radius: 10px;
-  margin: 15px 0;
-  overflow: hidden;
-}
-
-.ticker-label {
-  background: #1269a8;
-  color: white;
-  padding: 9px;
-  border-radius: 6px;
-  white-space: nowrap;
-  font-size: 12px;
-}
-
-.ticker-window { overflow: hidden; flex: 1; }
-
-.ticker-content {
-  display: flex;
-  gap: 35px;
-  width: max-content;
-  animation: move 40s linear infinite;
-}
-
-.ticker-content a {
-  color: #15588e;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-@keyframes move {
-  to { transform: translateX(-50%); }
-}
-
-.ai-section {
-  background: linear-gradient(120deg,#dcefff,#f1f8ff);
-  padding: 22px;
-  border-radius: 15px;
-  margin-bottom: 20px;
-}
-
-.ai-section h2 { color: #14598f; margin-top: 0; }
-
-.ai-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-}
-
-.ai-box {
-  background: white;
-  border-radius: 12px;
-  padding: 18px;
-}
-
-.ai-box h3 { color: #135b92; }
-
-.categories {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-}
-
-.category {
-  border: none;
-  border-radius: 15px;
-  padding: 24px;
-  text-align: left;
-  cursor: pointer;
-  min-height: 135px;
-  transition: transform .2s;
-  color: #174d78;
-}
-
-.category:hover { transform: translateY(-4px); }
-.category.active { outline: 3px solid #186cac; }
-.category strong { display: block; font-size: 19px; margin-bottom: 12px; }
-.category span { font-size: 14px; }
-
-.c1 { background: #d7edff; }
-.c2 { background: #d8f5e9; }
-.c3 { background: #e6ddff; }
-.c4 { background: #ffebd0; }
-.c5 { background: #d6f0f8; }
-.c6 { background: #e4f3d5; }
-
-.articles {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 14px;
-}
-
-.article {
-  background: white;
-  border: 1px solid #d6e7f3;
-  padding: 18px;
-  border-radius: 12px;
-}
-
-.article a {
-  color: #15588e;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.article p { color: #607b91; font-size: 12px; }
-
-.status { color: #56728a; font-size: 13px; }
-
-.back {
-  display: inline-block;
-  margin-bottom: 15px;
-  color: #135b92;
-}
-
-@media(max-width:700px) {
-  .ai-grid,.categories,.articles {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  header,.ticker-content { animation: none; }
-}
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:#f7fbff;color:#24435f;font:14px Arial,sans-serif}
+.wrap{max-width:1320px;margin:auto}
+.back{display:inline-block;margin-bottom:12px;color:#17629a}
+.hero{position:relative;overflow:hidden;padding:23px;border-radius:14px;color:white;background:linear-gradient(110deg,#050a13,#123b62,#050a13);background-size:220% 220%;animation:glow 12s ease-in-out infinite}
+.hero h1{position:relative;margin:0 0 7px;font-size:27px}
+.hero p{position:relative;margin:0;color:#d4ecff}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,#55bfff16 39px 40px);animation:grid 15s linear infinite}
+@keyframes glow{50%{background-position:100% 100%}}
+@keyframes grid{to{transform:translateX(40px)}}
+.ticker{display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px;background:#e7f3ff;border-radius:9px;overflow:hidden}
+.tag{background:#1466a4;color:white;padding:8px;border-radius:5px;white-space:nowrap;font-size:11px;font-weight:bold}
+.window{overflow:hidden;flex:1}
+.marquee{display:flex;gap:32px;width:max-content;animation:move 45s linear infinite}
+.marquee:hover{animation-play-state:paused}
+.marquee a{white-space:nowrap;color:#15588e;text-decoration:none}
+@keyframes move{to{transform:translateX(-50%)}}
+h2{font-size:20px;color:#14598f;margin:18px 0 12px}
+.ai{padding:16px;border:1px solid #c9e1f5;background:#e8f4ff;border-radius:12px}
+.ai h2{margin:0 0 8px}
+.ai-note{font-size:12px;color:#58758e}
+.ai-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.ai-box{background:white;border-radius:9px;padding:13px;line-height:1.5}
+.ai-box h3{font-size:15px;color:#14598f;margin:0 0 7px}
+.ai-box p{margin:0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.panel{padding:14px;border-radius:13px;min-width:0;border:1px solid #ffffffa8}
+.panel h3{margin:0 0 9px;font-size:17px;color:#174d78}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{padding:8px 0;border-bottom:1px solid #557b9a25;line-height:1.35}
+.panel li:last-child{border-bottom:0}
+.panel a{color:#164f80;text-decoration:none;font-size:13px;font-weight:600}
+.panel a:hover{text-decoration:underline}
+.panel small{display:block;margin-top:3px;color:#56718a;font-size:11px}
+.c1{background:#d7edff}.c2{background:#d8f5e9}.c3{background:#e6ddff}
+.c4{background:#ffebd0}.c5{background:#d6f0f8}.c6{background:#e4f3d5}
+.status{color:#58758e;font-size:12px;margin:10px 0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){body{padding:11px}.grid,.ai-grid{grid-template-columns:1fr}.hero h1{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.hero,.hero:before,.marquee{animation:none}}
 </style>
 </head>
-
 <body>
-<div class="container">
-
+<main class="wrap">
 <a class="back" href="/">← Main Website</a>
 
-<header>
-  <h1>Technology Intelligence ✦</h1>
-  <p>Discover what matters. Understand the impact. Act with intelligence.</p>
+<header class="hero">
+<h1>Technology Intelligence ✦</h1>
+<p>Discover what matters. Understand the impact. Act with intelligence.</p>
 </header>
 
-<div class="ticker">
-  <div class="ticker-label">● LATEST NEWS</div>
-  <div class="ticker-window">
-    <div class="ticker-content" id="ticker">
-      Loading latest headlines...
-    </div>
-  </div>
+<section class="ticker">
+<span class="tag">● LATEST NEWS</span>
+<div class="window"><div class="marquee" id="ticker">Loading headlines...</div></div>
+</section>
+
+<section class="ai">
+<h2>✦ Intelligence & Business Analysis</h2>
+<p class="ai-note">Headline-based observations and suggested areas to evaluate. Automated AI-generated analysis is not yet connected.</p>
+<div class="ai-grid">
+<div class="ai-box">
+<h3>🔎 What happened?</h3>
+<p id="what">Loading latest developments...</p>
 </div>
-
-<section class="ai-section">
-  <h2>✦ AI Intelligence & Analysis</h2>
-  <p>Technology developments, business implications and opportunities for SCL.</p>
-
-  <div class="ai-grid">
-    <div class="ai-box">
-      <h3>🔎 What Happened?</h3>
-      <p>Important developments in technology and manufacturing.</p>
-    </div>
-
-    <div class="ai-box">
-      <h3>📈 Why It Matters to SCL</h3>
-      <p>Potential business impact, risks and opportunities.</p>
-    </div>
-
-    <div class="ai-box">
-      <h3>💡 What Next?</h3>
-      <p>Areas to evaluate, monitor and act upon.</p>
-    </div>
-  </div>
-  <p class="status">AI analysis requires a separate AI service. This section is not yet generating live analysis.</p>
+<div class="ai-box">
+<h3>📈 Why it matters to SCL</h3>
+<p id="why">Identifying relevant business themes...</p>
+</div>
+<div class="ai-box">
+<h3>💡 What next?</h3>
+<p id="next">Preparing suggested areas for evaluation...</p>
+</div>
+</div>
 </section>
 
 <h2>Explore Intelligence Categories</h2>
-
-<div class="categories" id="categories"></div>
-
-<h2 id="articleTitle">Latest Articles</h2>
-<p class="status" id="status">Loading news...</p>
-
-<div class="articles" id="articles"></div>
-
-</div>
+<p class="status" id="status">Loading articles...</p>
+<section class="grid" id="grid"></section>
+</main>
 
 <script>
-const categories = [
-  ["Cybersecurity","🛡️","Cyber threats, incidents and vulnerabilities"],
-  ["Artificial Intelligence","🤖","AI innovations and enterprise applications"],
-  ["Digital Technology","☁️","Cloud, platforms and digital transformation"],
-  ["Smart Manufacturing","🏭","Industry 4.0, automation and IoT"],
-  ["Business & Technology","📊","Investments and business impact"],
-  ["Die Casting Industry","⚙️","Casting innovations, orders and awards"]
+const categories=[
+["Cybersecurity","🛡️","Review cyber exposure, vulnerabilities and operational resilience.","Prioritise relevant security advisories and verify exposure."],
+["Artificial Intelligence","🤖","Evaluate AI opportunities across R&D, quality and business processes.","Shortlist practical AI use cases with measurable benefits."],
+["Digital Technology","☁️","Assess implications for enterprise platforms, data and integration.","Review applicability to SCL's digital roadmap."],
+["Smart Manufacturing","🏭","Monitor automation, connected operations and manufacturing technology.","Evaluate use cases against plant requirements and ROI."],
+["Business & Technology","📊","Track technology investment and competitive developments.","Assess potential business opportunities and risks."],
+["Die Casting Industry","⚙️","Monitor casting technology, industry orders and market developments.","Identify relevant manufacturing and business trends."]
 ];
 
-let allNews = [];
-let selectedCategory = null;
+const grid=document.getElementById("grid");
+const status=document.getElementById("status");
 
-const categoryContainer = document.getElementById("categories");
-const articlesContainer = document.getElementById("articles");
-const statusElement = document.getElementById("status");
-
-categories.forEach((category,index) => {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "category c" + (index+1);
-
-  const title = document.createElement("strong");
-  title.textContent = category[1] + " " + category[0];
-
-  const description = document.createElement("span");
-  description.textContent = category[2];
-
-  button.append(title,description);
-
-  button.onclick = () => {
-    selectedCategory =
-      selectedCategory === category[0] ? null : category[0];
-
-    categoryContainer.querySelectorAll("button").forEach(b => {
-      b.classList.toggle("active", b === button && selectedCategory !== null);
-    });
-
-    displayNews();
-  };
-
-  categoryContainer.appendChild(button);
-});
-
-function displayNews() {
-  const filtered = selectedCategory
-    ? allNews.filter(item => item.category === selectedCategory)
-    : allNews;
-
-  document.getElementById("articleTitle").textContent =
-    selectedCategory ? selectedCategory + " Articles" : "Latest Articles";
-
-  articlesContainer.replaceChildren();
-
-  statusElement.textContent = filtered.length
-    ? filtered.length + " articles available"
-    : "No articles available yet.";
-
-  filtered.slice(0,48).forEach(item => {
-    const box = document.createElement("div");
-    box.className = "article";
-
-    const link = document.createElement("a");
-    link.href = item.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = item.title;
-
-    const source = document.createElement("p");
-    source.textContent =
-      [item.source, item.date ? item.date.slice(0,10) : ""]
-      .filter(Boolean).join(" | ");
-
-    box.append(link,source);
-    articlesContainer.appendChild(box);
-  });
+function safeText(value){
+ return typeof value==="string"?value:"";
 }
 
-fetch("./news.json?v=" + Date.now(), {cache:"no-store"})
-.then(response => {
-  if (!response.ok) throw new Error("News file unavailable");
-  return response.json();
-})
-.then(data => {
-  allNews = Array.isArray(data.articles) ? data.articles : [];
+function validUrl(value){
+ try{
+  const u=new URL(value);
+  return ["https:","http:"].includes(u.protocol)?u.href:null;
+ }catch{return null;}
+}
 
-  allNews.sort((a,b) =>
-    String(b.date || "").localeCompare(String(a.date || ""))
-  );
+function render(data){
+ const articles=Array.isArray(data.articles)?data.articles.filter(
+  a=>a&&typeof a==="object"&&validUrl(a.url)&&safeText(a.title)
+ ):[];
+ articles.sort((a,b)=>safeText(b.date).localeCompare(safeText(a.date)));
+ grid.replaceChildren();
 
-  displayNews();
+ categories.forEach(([name,icon],index)=>{
+  const panel=document.createElement("section");
+  panel.className="panel c"+(index+1);
+  const heading=document.createElement("h3");
+  heading.textContent=icon+" "+name;
+  panel.appendChild(heading);
+  const ul=document.createElement("ul");
+  const items=articles.filter(a=>a.category===name).slice(0,5);
 
-  const ticker = document.getElementById("ticker");
-  ticker.replaceChildren();
-
-  const headlines = allNews.slice(0,12);
-
-  if (!headlines.length) {
-    ticker.textContent = "News feed has not been generated yet.";
-    return;
+  if(!items.length){
+   const li=document.createElement("li");
+   li.textContent="No headlines available yet.";
+   ul.appendChild(li);
   }
 
-  for(let i=0;i<2;i++) {
-    headlines.forEach(item => {
-      const link = document.createElement("a");
-      link.href = item.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = item.title;
-      ticker.appendChild(link);
-    });
+  items.forEach(a=>{
+   const li=document.createElement("li");
+   const link=document.createElement("a");
+   link.href=validUrl(a.url);
+   link.target="_blank";
+   link.rel="noopener noreferrer";
+   link.textContent=a.title;
+   const meta=document.createElement("small");
+   meta.textContent=[safeText(a.source),safeText(a.date).slice(0,10)]
+    .filter(Boolean).join(" · ");
+   li.append(link,meta);
+   ul.appendChild(li);
+  });
+  panel.appendChild(ul);
+  grid.appendChild(panel);
+ });
+
+ status.textContent=articles.length+
+  " articles available · Last feed update: "+
+  (data.updated_at?new Date(data.updated_at).toLocaleString():"Not available");
+
+ const ticker=document.getElementById("ticker");
+ ticker.replaceChildren();
+ const headlines=articles.slice(0,12);
+
+ if(!headlines.length){
+  ticker.textContent="Waiting for the next news update.";
+ }else{
+  for(let i=0;i<2;i++){
+   headlines.forEach(a=>{
+    const link=document.createElement("a");
+    link.href=validUrl(a.url);
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    link.textContent=a.title;
+    ticker.appendChild(link);
+   });
   }
+ }
+
+ const active=categories.filter(([name])=>
+  articles.some(a=>a.category===name)
+ );
+ const latest=articles[0];
+
+ document.getElementById("what").textContent=latest
+  ?"Latest headline: "+latest.title+
+   ". Active topics include "+active.slice(0,3).map(x=>x[0]).join(", ")+"."
+  :"No current headlines available for analysis.";
+
+ document.getElementById("why").textContent=active.length
+  ?active.slice(0,3).map(x=>x[2]).join(" ")
+  :"Business relevance will appear after news collection.";
+
+ document.getElementById("next").textContent=active.length
+  ?active.slice(0,3).map(x=>x[3]).join(" ")
+  :"Run the news update workflow to populate the feed.";
+}
+
+fetch("./news.json?v="+Date.now(),{cache:"no-store"})
+.then(r=>{
+ if(!r.ok)throw Error("Unable to retrieve news.json");
+ return r.json();
 })
-.catch(() => {
-  statusElement.textContent = "Unable to load news.json.";
-  document.getElementById("ticker").textContent =
-    "Waiting for news update.";
+.then(render)
+.catch(err=>{
+ status.textContent="News could not be loaded: "+err.message;
+ document.getElementById("ticker").textContent="News temporarily unavailable";
+ document.getElementById("what").textContent="News feed unavailable.";
+ document.getElementById("why").textContent="Waiting for news data.";
+ document.getElementById("next").textContent="Check news.json and the GitHub Actions workflow.";
 });
 </script>
-
 </body>
 </html>
