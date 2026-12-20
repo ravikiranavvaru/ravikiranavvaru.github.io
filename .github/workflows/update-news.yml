@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: technology-news-update
+  cancel-in-progress: false
+
 jobs:
   update-news:
     runs-on: ubuntu-latest
@@ -15,6 +19,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,14 +40,32 @@ jobs:
         run: python scripts/analyze_news.py
 
       - name: Commit updated news and AI analysis
+        shell: bash
         run: |
+          set -e
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Stage only generated data files
           git add news.json
+
           if [ -f ai_analysis.json ]; then
             git add ai_analysis.json
           fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Automatically update technology news and AI analysis"
-            git push
+
+          # Stop if no generated data changed
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
           fi
+
+          git commit -m "Automatically update technology news and AI analysis"
+
+          # Integrate newer remote commits safely
+          git fetch origin main
+          git rebase origin/main
+
+          # Push without force
+          git push origin HEAD:main
+          
