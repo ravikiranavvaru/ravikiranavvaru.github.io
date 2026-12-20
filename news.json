@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:53:49.679965+00:00",
+  "updated_at": "2026-12-20T15:16:56.595821+00:00",
   "articles": [
     {
       "category": "Cybersecurity",
@@ -73,17 +73,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Flashpoint Patents Ransomware Risk Model, Tying Vulnerabilites to Likelihood of Attack - Campus Technology",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLS1XMjNXMnkzbUNCYnQ0cGRaMjE1d3hnOXIzbldxbkJOZjRhMWpoS25FYzVDYWFVRHpMQUlNakJtbG95R3NaY2lUTGVha3F2X0RHY2tmak5DWWhYM0czRlVLaUhnYWFMWWxCaFBRSTMtb0ZEeFhfcDJoWXhrZjNwV0Y3Y0UyMWtaSFctOHVZVHJOb2NQZ3plODNsb0dJbElZRmFsSzRUZnVmZlNFblp2WkFjdVhtRlN3U1lsLXpvYTQxUm8yQ3FCX3h2X1lNUUI3aEVVZVNB?oc=5",
-      "source": "Campus Technology",
-      "date": "2026-10-09T07:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
       "source": "Cybersecurity Dive",
       "date": "2026-10-20T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
+      "source": "National Cyber Security Centre",
+      "date": "2026-11-03T08:00:00+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -367,13 +367,6 @@
     },
     {
       "category": "Business & Technology",
-      "title": "Cell Culture Market and Top Companies Global Growth, Manufacturing Investments and Technology Shifts - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWNNOHFWbGdVcTRudUhFakhnSVA4Q0xDZ3Nfd2poa0tFV0h6YVlKU29aQ2c1X0RQY0pwT1Z3R1pfLUdDOEItYmxiOHVzMXlySjQyaU5EWTRYX1pKc1o3Q1FJbHV4ZFdrQ0lEcVRzejVSWF9vZXZUUFI0TFJKaUVIZm5CZ1lST2t3MmZsSnpYVXZ3SVNQaENNc0ZjY25LOC1ld0tWcDJJUGJ0S2RiUUdYSEdmbVl3c2NMbVE5TVVLUDAtSF9IRUxVVjVDRW1aV2U0cW1VU0tB?oc=5",
-      "source": "BioSpace",
-      "date": "2026-11-04T08:00:00+00:00"
-    },
-    {
-      "category": "Business & Technology",
       "title": "JCB Expands Manufacturing Capacity and Hydrogen Technology Investment - Machine Maker",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmlMUEM4YXBUZWJiNVdlb1gwNE9LNU10NTJKQ3cyMTU5bi1PSlAtQzJaaWRKRURsSGdGU251X1VtZE9QNnBZWjdqV2pCOFZzaDBIeFRsUlZhRFBoblJjYTNrRExHaEdBcFc0T01nQnkzYzREUGNJU2plZmstNlNNLWFGYk56ZXpGN19ZVlZGMXNncjdfd0NhckNRUUNROUxnUmgzVmJB?oc=5",
       "source": "Machine Maker",
@@ -420,6 +413,13 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQVpleFlnbHZ2eG9FS3JaR0ZxcktFa2Vqc1ppVWlVOEliSXpuUGFBZzk5S3E4UU5uZGN0Zmx2OVRYaEpqUGFDMzVaaldIcS1KdDRIeVdpUzdkYWc?oc=5",
       "source": "vision2030.ai",
       "date": "2026-02-23T02:28:31+00:00"
+    },
+    {
+      "category": "Business & Technology",
+      "title": "How AI can lift manufacturing out of its productivity and staffing squeeze - ING Think",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0xITW5wTlVseHdhUlpFM2U2NUZKY095anA0VVdKTGRmd2lpQ25IZ0NZclE2UzF6WjBlWUdRZWRMZk9HdXpGV3JiTEFkLVJLdEJyQWVfa2hpYk5iUThNUTIya1h6T3VLZzBjVjVuZ0xwNEVvVDdnUHAyZW5FcWRuVHNoa2dkeW9hWmlXT19acmZTNXFsSWVCM2FUNmZJaW1wVkpXUm0tXy16QQ?oc=5",
+      "source": "ING Think",
+      "date": "2026-03-24T07:00:00+00:00"
     },
     {
       "category": "Die Casting Industry",
