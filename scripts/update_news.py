@@ -6,48 +6,52 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
 
-# Technology news categories and search topics
-TOPICS = {
-    "Artificial Intelligence":
+OUTPUT_FILE = Path("news.json")
+
+CATEGORIES = {
+    "Artificial Intelligence": [
         "artificial intelligence OR generative AI OR AI agents",
-
-    "Cybersecurity":
-        "cybersecurity OR ransomware OR zero trust",
-
-    "Digital Transformation":
+        "AI India OR artificial intelligence India"
+    ],
+    "Cybersecurity": [
+        "cybersecurity OR ransomware OR cyber attack",
+        "cyber attack India OR CERT-In OR data breach India"
+    ],
+    "Digital Transformation": [
         "enterprise digital transformation OR ERP OR cloud computing",
-
-    "Industry 4.0":
+        "digital transformation India OR enterprise technology India"
+    ],
+    "Industry 4.0": [
         "smart manufacturing OR industrial IoT OR digital twin",
-
-    "Emerging Technology":
-        "quantum computing OR private 5G OR robotics OR edge computing"
+        "smart factory India OR manufacturing automation India"
+    ],
+    "Emerging Technology": [
+        "quantum computing OR private 5G OR edge computing",
+        "quantum technology India OR private 5G India"
+    ]
 }
 
-OUTPUT_FILE = Path("news.json")
+MAX_PER_FEED = 8
 MAX_PER_CATEGORY = 8
 
 
 def clean_text(text):
-    """Remove HTML tags and clean article descriptions."""
     text = re.sub(r"<[^>]+>", " ", text or "")
     text = html.unescape(text)
     return " ".join(text.split())
 
 
-def fetch_news(category, query):
-    """Retrieve technology headlines from Google News RSS."""
-    encoded_query = quote(query)
+def fetch_feed(query, category, region):
 
     url = (
         "https://news.google.com/rss/search?"
-        f"q={encoded_query}&hl=en-IN&gl=IN&ceid=IN:en"
+        f"q={quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
     )
 
     feed = feedparser.parse(url)
-    articles = []
+    results = []
 
-    for entry in feed.entries[:MAX_PER_CATEGORY]:
+    for entry in feed.entries[:MAX_PER_FEED]:
 
         title = clean_text(entry.get("title", ""))
         link = entry.get("link", "")
@@ -60,12 +64,6 @@ def fetch_news(category, query):
         if entry.get("source"):
             source = entry.source.get("title", source)
 
-        summary = clean_text(entry.get("summary", ""))
-
-        # Google News summaries can repeat the headline.
-        if title.lower() in summary.lower():
-            summary = ""
-
         published = entry.get("published_parsed")
 
         if published:
@@ -76,48 +74,84 @@ def fetch_news(category, query):
         else:
             date = ""
 
-        articles.append({
+        summary = clean_text(entry.get("summary", ""))
+
+        if title.lower() in summary.lower():
+            summary = ""
+
+        results.append({
             "title": title,
             "summary": summary[:250],
             "category": category,
+            "region": region,
             "source": source,
             "date": date,
             "url": link,
             "image": ""
         })
 
-    return articles
+    return results
+
+
+def normalize_title(title):
+    title = title.lower()
+    title = re.sub(r"[^a-z0-9 ]", "", title)
+    return " ".join(title.split())
 
 
 def main():
 
     all_articles = []
+    seen_titles = set()
     seen_links = set()
 
-    for category, query in TOPICS.items():
+    for category, queries in CATEGORIES.items():
 
-        print(f"Fetching {category}...")
+        category_articles = []
 
-        try:
-            results = fetch_news(category, query)
+        global_query = queries[0]
+        india_query = queries[1]
 
-            for article in results:
+        for region, query in [
+            ("India", india_query),
+            ("Global", global_query)
+        ]:
 
-                if article["url"] not in seen_links:
-                    seen_links.add(article["url"])
-                    all_articles.append(article)
+            print(f"Fetching {category} - {region}")
 
-        except Exception as error:
-            print(f"Error fetching {category}: {error}")
+            try:
+                articles = fetch_feed(query, category, region)
 
+                for article in articles:
+
+                    title_key = normalize_title(article["title"])
+
+                    if (
+                        title_key not in seen_titles
+                        and article["url"] not in seen_links
+                    ):
+
+                        seen_titles.add(title_key)
+                        seen_links.add(article["url"])
+
+                        category_articles.append(article)
+
+            except Exception as error:
+                print("Feed error:", error)
+
+        # Limit articles per category
+        category_articles = category_articles[:MAX_PER_CATEGORY]
+
+        all_articles.extend(category_articles)
+
+    # Sort newest first
     all_articles.sort(
         key=lambda article: article["date"],
         reverse=True
     )
 
-    # Preserve existing news if every feed fails.
     if not all_articles:
-        print("No articles retrieved. Existing news preserved.")
+        print("No news retrieved. Existing news preserved.")
         return
 
     output = {
