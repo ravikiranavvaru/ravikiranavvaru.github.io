@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:16:56.595821+00:00",
+  "updated_at": "2026-12-21T04:53:20.546686+00:00",
   "articles": [
     {
       "category": "Cybersecurity",
@@ -7,6 +7,13 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
       "source": "Cybersecurity Dive",
       "date": "2026-12-15T17:39:26+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
+      "source": "Cybersecurity Insiders",
+      "date": "2026-12-20T15:29:06+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -52,17 +59,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers - Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRTOTZ4LW5JR0JOaE1Tb2pWaV9LcTVPOF92dHBYNTZtSDVlMWNTV1FyVUNsYUR4Q0lJeUxHb0NoU0lkZHlQY0dkMmNGcGFaSXBlN1BTbks1cTNRNWl2WnRQakhXSWZjZFR6TGhVX29DcjNyTEpxdHJTYzc5U2dNVDd0ZFB2QXdlY2Q3SW5OQm4wNzVEazF6d1NlWHNEY3FP?oc=5",
-      "source": "Dark Reading",
-      "date": "2026-12-15T21:48:42+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Siemens Software Center Vulnerability Exploited in ClickFix Malware Attacks - SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhTa3VHTk1RM21mdzVWVjFTUU13R2lMTUVnYl9ldWNrVVlQTVl0UmR2X3Rtcmxpc2VrYzZlaGt0S0FoNDUtTTJSY1dXYXZDNGlnYlJwZmI2SURnOUZqS3hqalBMNkFEeGJvcHE1azdnbXpWTHdxZVo5LV93V2k0Q0lyaEt1WVVWbkNhNUthRkpMLVgtUnFWM1hKUlRmeHZnc0Q2UWZDdXY?oc=5",
       "source": "SecurityWeek",
       "date": "2026-10-19T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers - Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRTOTZ4LW5JR0JOaE1Tb2pWaV9LcTVPOF92dHBYNTZtSDVlMWNTV1FyVUNsYUR4Q0lJeUxHb0NoU0lkZHlQY0dkMmNGcGFaSXBlN1BTbks1cTNRNWl2WnRQakhXSWZjZFR6TGhVX29DcjNyTEpxdHJTYzc5U2dNVDd0ZFB2QXdlY2Q3SW5OQm4wNzVEazF6d1NlWHNEY3FP?oc=5",
+      "source": "Dark Reading",
+      "date": "2026-12-15T21:48:42+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -79,18 +86,11 @@
       "date": "2026-10-20T07:00:00+00:00"
     },
     {
-      "category": "Cybersecurity",
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
-      "source": "National Cyber Security Centre",
-      "date": "2026-11-03T08:00:00+00:00"
-    },
-    {
       "category": "Artificial Intelligence",
-      "title": "Artificial Intelligence for Digital Novice MSMEs pilot training - International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXhkelU2TzQ5b21YZ0g3MXBVR1hnQWVHUy12WE9raEdYcm4zSDhod3U1RnVDQkpmVXdmc09DZ0VmMTZscTBRdnhZS1lGZTJ6Rm1WMm9SMDVYNHJxTnBSYjYtMjdDNjhOckhGRVNMQlRqeVdqZW9IRktvcWc1VkhPeXlzTkVlN1pZajVsRkRvai1Kemd3WElxMURR?oc=5",
-      "source": "International Labour Organization",
-      "date": "2026-12-15T21:41:52+00:00"
+      "title": "2026 China Enterprise-level AI Data Infrastructure Report Interpretation: Data-AI Integration Drives Accelerated Formation of Hundred-Billion-Scale Foundational Infrastructure - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTcllITVl3OVZQLXJ6endqUVVwZUtGV0FjSXpzVFVKMG9LN1NnWi1NclJtel9mOFhWQms5dTRqUm9qQUxMMF9xaXp0ZTVxek1ONHRN?oc=5",
+      "source": "36Kr",
+      "date": "2026-12-21T01:43:05+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -98,6 +98,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTng2eWtLV2JhSW00QlhGaFdBZFNJODkydlVqb3RrLXY0Mmg2TDFhYmJ2UlBBMGtwYS1ZQWVtdTdlY0p6SHFJeHI5d3U1YUFqSDJ4a0Z5VEMwVzd5bU5NVHh6X3ZpWUpLTDNwR1hXbWlITFJQR3RDWEZ6NmdkRVBJcEl4RTJITlU4MnJGbG1aaW5taGhUcjdsUEFqT196RXR2QnVQRnRYR2c0QlgzeWtiNzNCQmtOQWNGRXczaU5uODBjZTFIMjVITF83bm9FM3g0Q2JvZg?oc=5",
       "source": "RT Insights",
       "date": "2026-12-16T18:04:46+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
+      "title": "Artificial Intelligence for Digital Novice MSMEs pilot training - International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXhkelU2TzQ5b21YZ0g3MXBVR1hnQWVHUy12WE9raEdYcm4zSDhod3U1RnVDQkpmVXdmc09DZ0VmMTZscTBRdnhZS1lGZTJ6Rm1WMm9SMDVYNHJxTnBSYjYtMjdDNjhOckhGRVNMQlRqeVdqZW9IRktvcWc1VkhPeXlzTkVlN1pZajVsRkRvai1Kemd3WElxMURR?oc=5",
+      "source": "International Labour Organization",
+      "date": "2026-12-15T21:41:52+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -122,13 +129,6 @@
     },
     {
       "category": "Artificial Intelligence",
-      "title": "Anthropic Gains Enterprise AI Share as Model Switching Gets Easier and Amazon Expands Controls for Businesses - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZGY5SHlHOWlsaWhfRktsTE1BOEQ0amc0RFBOSndEX2FZUW85WW5HS3k4NkJfU05mdl9oRXpZUzl6UzlaZHllRTVPM1hsTFpIWVVKZkYwRHFselY2UUloamxFajQ3ZnB2X1lXamJKUF9Xcjl0Vjl0Ty1CdUw5TkxRLW5iSWtqNnAyenlObXVVc0tCaHYxa3kzQmpZcTJGOXZEOVFpWFA4eTk3SURCVFBFWFE2T3FFWHpYZldwZEh3eFMzT3lyRS1YLXdVM05XVUhoQXNZbVB5amhWMG84Y2hMc250VHNpQU45dlhv?oc=5",
-      "source": "Kotak Neo",
-      "date": "2026-12-12T05:17:50+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
       "title": "Roundup: The race to win enterprise AI model buyers - TechTarget",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2dfakZiN0JyUjBUcEVrTHhsMjNOUVN1dEdYNmlBV3VjQThiQ3VZV1Nva0ZzYTRCTEFEdzZWODdMR1h4bUZjMG14Y1k4ZHpfNFRKM3FkNTBRaUJWTVJvTDhrVWFlVEphSFRHVnJLaVZOLVNKTVV2dTAySUhMdGhyaVR5b0Ewdkh4eFJhTlBzX3JsNFdj?oc=5",
       "source": "TechTarget",
@@ -140,13 +140,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTFDaVpWZFpnTmluSXRCVF9RdEpLMVZ6LVFrSGRoRzBSVnpSdDQ5dXltM0N4Q2lvUDBEMHpVM3RLR0FNbnlxa0tHcVNEbENHV1BfY3YtZ3dzTDgwWFpJWVNYX3RBYUVFNWtfRXFoQkFBWVJPRGRseUlaMDdVNnFBV2lfS05hTDhMNE1LUjc3MUVoLTRNZkl6NlpDQk54QQ?oc=5",
       "source": "TechCrunch",
       "date": "2026-12-14T18:46:57+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
-      "title": "Taipei Fubon Bank's Andy Chen and Kevin Tsai on Scaling Enterprise AI With Human-in-the-Loop Governance - Global Finance Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFnMlhEQVdrMFB6QmNyRFpIZy02NG9YRWdvTjIzQmVsekI1U1g4T2h5RWszNVFiUWU0WjlxRWJrcEREb1lORFRyT0hFOW1UaWk2X3Q5b3lMSFhJQjRQZTdScTBBRTZQbk5OWE5zeVBqaTc3M3h4UTgxOXFyUHV0ZHBWdVV2RDFCUl9GNFVSSHFpYWpSeUszNVhHQQ?oc=5",
-      "source": "Global Finance Magazine",
-      "date": "2026-12-14T14:06:46+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -168,6 +161,13 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWNvb3A2RElVY2U3Zk0?oc=5",
       "source": "Nasdaq",
       "date": "2026-12-11T08:00:00+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
+      "title": "Taipei Fubon Bank's Andy Chen and Kevin Tsai on Scaling Enterprise AI With Human-in-the-Loop Governance - Global Finance Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFnMlhEQVdrMFB6QmNyRFpIZy02NG9YRWdvTjIzQmVsekI1U1g4T2h5RWszNVFiUWU0WjlxRWJrcEREb1lORFRyT0hFOW1UaWk2X3Q5b3lMSFhJQjRQZTdScTBBRTZQbk5OWE5zeVBqaTc3M3h4UTgxOXFyUHV0ZHBWdVV2RDFCUl9GNFVSSHFpYWpSeUszNVhHQQ?oc=5",
+      "source": "Global Finance Magazine",
+      "date": "2026-12-14T14:06:46+00:00"
     },
     {
       "category": "Digital Technology",
@@ -199,24 +199,17 @@
     },
     {
       "category": "Digital Technology",
+      "title": "NTT DATA Adopts SAP® Cloud ERP Private and SAP® Business AI in Japan - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanhLcG5ieGZ0MWpYU010bE1ER2hQZ25Nb1U2eFlIckwyMDdVa0h5UWxxRy01SkIza1dfSXV6bTR4NnllNmlWWGwtbXoyaE0ycVRIWWdiQ191RjBudG55eUFOTW02anVlbmxfc1FXdFlldmRNZ3dXeGV1cEI4eFVQaXJweFR1U2w0cmJkcFNCZ3dfQ004cEd0VkNTM3NPOFM2dWc?oc=5",
+      "source": "SAP News Center",
+      "date": "2026-08-31T07:00:00+00:00"
+    },
+    {
+      "category": "Digital Technology",
       "title": "Cloud ERP Growth Set to Grow Worldwide as Digital Transformation Accelerates - ERP Today",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEx5YmlHWkx6WGxXLUFYYlpCRktzSVU0c2xWVGZqRklySm83S01ZNHBHVVJ5cnpvNnZnenhmTUZwRzR6UHNxOEhSNnhneHdrejBEVnlDSXhOLVBRUmhWdk5CTFItcHdRUjNOQzVIVFFMVjh4WlNmX24tR1RoUk5FcFNLR08tcWpxREJZUFJXSEFKeFdRSV83MnNlWQ?oc=5",
       "source": "ERP Today",
       "date": "2026-03-16T16:51:18+00:00"
-    },
-    {
-      "category": "Digital Technology",
-      "title": "7 Ways ERP Drives Organizational Change - Oracle NetSuite",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3VOV1d5WENyS0ZtM2phZjJNU3NhMThOZWxVZERiek5lY0wyOG0xcWZoYjJJSV9KUVJCMEItWjNOa3ZoT2lTZWdHajZFX1pkVC1pWUkwNnZldHB2SGdhcnM2OC1pUDRlNTlWWEFKZUlzQml6OFhka1Z0WU9GZTRaWXA2RDRnZm9IVEtTWldwNA?oc=5",
-      "source": "Oracle NetSuite",
-      "date": "2026-03-04T08:00:00+00:00"
-    },
-    {
-      "category": "Digital Technology",
-      "title": "SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQndtOGlHcG1IWXlnZlo4UjhYb2t3NlFJVVFjZ1NUb2h0SDkxTDVxVnJ4NzZWODB4TUxZbU9idS0zdi1WMzVuWG1mR3RMV2lmWWVoN3E3YnJwMGxVa3RjamFWTW9QX2ZLa0wwOVl0Y0pzaGVidXRPSmI5QjNTT1JrRUxGTlhZdXcyc1VRMkc3aHhoSGJfY1pDYw?oc=5",
-      "source": "SAP News Center",
-      "date": "2026-11-10T08:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -227,10 +220,10 @@
     },
     {
       "category": "Digital Technology",
-      "title": "HARTING Accelerates Cloud Transformation with RISE with SAP - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenkwMjNoY04wNVFVeWpRVV9BakN6c1VHMF9iOHp1M09ZVUhZQ0JWZ3F5eWkzWEpHU3VJeDJoNGNtQWRsTXlxTnVsakJNb0twOS05OXBONmhGdm1DM0dpeHZab0JkRVp6eVhfU2pXek55Ynp3bURtUHVLZElROURSOFdsUi1ETWFoSHdYVmxIN1pYa2M?oc=5",
+      "title": "SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQndtOGlHcG1IWXlnZlo4UjhYb2t3NlFJVVFjZ1NUb2h0SDkxTDVxVnJ4NzZWODB4TUxZbU9idS0zdi1WMzVuWG1mR3RMV2lmWWVoN3E3YnJwMGxVa3RjamFWTW9QX2ZLa0wwOVl0Y0pzaGVidXRPSmI5QjNTT1JrRUxGTlhZdXcyc1VRMkc3aHhoSGJfY1pDYw?oc=5",
       "source": "SAP News Center",
-      "date": "2026-09-02T07:00:00+00:00"
+      "date": "2026-11-10T08:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -245,6 +238,13 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXlaZjcySzY0MW1ZclQwYzRnT29hRjRiZDVENEx1Rm5hUHBtUnAxM2hrZ2hnMXdVa1lxTXFhZ1BRYklzcjRjYUZLbmtOWDJTWGtIWTRNUDdrQXY3N0JTeFM5MS1uVk14UDdoY0trTG5xMHZ1Mm5KWlpfTkZUUlcxQ21VeU91VVR2dGNvSzY3alNCWkZ6MlRqWE4yTW55RlE?oc=5",
       "source": "TechTarget",
       "date": "2026-10-23T07:00:00+00:00"
+    },
+    {
+      "category": "Digital Technology",
+      "title": "HARTING Accelerates Cloud Transformation with RISE with SAP - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenkwMjNoY04wNVFVeWpRVV9BakN6c1VHMF9iOHp1M09ZVUhZQ0JWZ3F5eWkzWEpHU3VJeDJoNGNtQWRsTXlxTnVsakJNb0twOS05OXBONmhGdm1DM0dpeHZab0JkRVp6eVhfU2pXek55Ynp3bURtUHVLZElROURSOFdsUi1ETWFoSHdYVmxIN1pYa2M?oc=5",
+      "source": "SAP News Center",
+      "date": "2026-09-02T07:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -332,10 +332,10 @@
     },
     {
       "category": "Smart Manufacturing",
-      "title": "IoT Connectivity Market Size, Share, Growth Report, 2034 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EYUg0dkFZeGl2SXBGUGtOZXFxWGpDSHpBUDk0cHZiZ3huMmQ4UWZDR1JQcGRKdVBuYVJpYUJJNXdSV3dyZFU4bFNrSkZCY2traDJFT3M0R3QxZXdfQ1E4eUU1Q2R4STIzQ1ZaRmFacFQxazZtY2xkdWhn?oc=5",
+      "title": "Industrial Automation Services Market Size, Share [2026-2034] - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2tWM1dkT2ZXVnF0enpoVGZkWmdTY3gxQVk1SDB4dmYtUjBZamNKQXhVa0R1Zk5sSGZ1TTdwaXlaLVlkNXMtcTlQNHlNeXBjSlNqem9mS2Z6cmMxWXVSeTZQYlRJTTNXZks2VFllYlFBX1U0N0JDbmNMR1NmSmNCM0tfTVRBRV9XT1p0cA?oc=5",
       "source": "Fortune Business Insights",
-      "date": "2026-11-30T08:00:00+00:00"
+      "date": "2026-11-23T08:00:00+00:00"
     },
     {
       "category": "Business & Technology",
@@ -437,17 +437,17 @@
     },
     {
       "category": "Die Casting Industry",
-      "title": "Nupur Recyclers subsidiary Tycod Auto Tech returns to profitability - Manufacturing Today India",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VE5VYnVIcGZxSzQxVl9EWUt4dXR1UVlfUk94dmtKRWx2MTloXzREaTQtMzAxc2JWMk9fUnNZbmJpWHNmb0dGVUptekdfSGw0Tl85QTd2ZU9hXzVHN2gwY1NXZGo3UkxmWDVXRVZ3bjhMd2hpRXlQT3FoZ0w?oc=5",
-      "source": "Manufacturing Today India",
-      "date": "2026-12-15T10:33:05+00:00"
-    },
-    {
-      "category": "Die Casting Industry",
       "title": "Highway Roop Acquires Chamundi Die Cast, Expanding Its Aluminium Die Casting Capabilities - foundry-planet.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOODdzUnZCMUNucTNIX3lXdGFtekVVQTFnUjN0NXNfOVBodXRtRnZhT29odVFNem4tb1dncWptVnJuaWlpSENxWkRFLUxRb1ExQUpOU01OZFFpLWJSTFhYX19Icy1HV2xhR0NXYmxkd3RzckVyTE0yMTU0ZlZ2YzFMdFRUeGlpSHJQSGc3VXdnX2F0dldTWjJYMG8tOXF4NnZxeS1CcXdnc3N4Um9YZzNPSGtVZWRHQ2oydDYyakFROA?oc=5",
       "source": "foundry-planet.com",
       "date": "2026-10-14T07:00:00+00:00"
+    },
+    {
+      "category": "Die Casting Industry",
+      "title": "Nupur Recyclers subsidiary Tycod Auto Tech returns to profitability - Manufacturing Today India",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VE5VYnVIcGZxSzQxVl9EWUt4dXR1UVlfUk94dmtKRWx2MTloXzREaTQtMzAxc2JWMk9fUnNZbmJpWHNmb0dGVUptekdfSGw0Tl85QTd2ZU9hXzVHN2gwY1NXZGo3UkxmWDVXRVZ3bjhMd2hpRXlQT3FoZ0w?oc=5",
+      "source": "Manufacturing Today India",
+      "date": "2026-12-15T10:33:05+00:00"
     },
     {
       "category": "Die Casting Industry",
