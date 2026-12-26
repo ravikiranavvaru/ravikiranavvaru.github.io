@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:20:26.519089+00:00",
+  "updated_at": "2026-12-26T08:54:51.413136+00:00",
   "articles": [
     {
       "category": "Cybersecurity",
@@ -17,17 +17,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaUZPem1UN2VHdVI0MkV0bnpzRkNaUW5CRS05MUVnZkRIdlFvSnNHT1A1UVJ4a3dFbnRsSW5NQmJtTU8wMlB6dDdWYmxmMVJOZDBKcEJueXZoaWPSAWBBVV95cUxQU1FqU2FOMEd0TFdKYXdkaXZJTXlSUFpmeGF1SUg2dTBuWUJVSXhCZ21DVnp5SlYzUU9KTXpUeE1vSFZHaDAtLS1SWUQ4Tzd2Q0poMXV4bWJNUC1fYWI3MXM?oc=5",
-      "source": "CyberSecurityNews",
-      "date": "2026-12-24T05:05:38+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) - Unit 42",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
       "source": "Unit 42",
       "date": "2026-12-11T08:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaUZPem1UN2VHdVI0MkV0bnpzRkNaUW5CRS05MUVnZkRIdlFvSnNHT1A1UVJ4a3dFbnRsSW5NQmJtTU8wMlB6dDdWYmxmMVJOZDBKcEJueXZoaWPSAWBBVV95cUxQU1FqU2FOMEd0TFdKYXdkaXZJTXlSUFpmeGF1SUg2dTBuWUJVSXhCZ21DVnp5SlYzUU9KTXpUeE1vSFZHaDAtLS1SWUQ4Tzd2Q0poMXV4bWJNUC1fYWI3MXM?oc=5",
+      "source": "CyberSecurityNews",
+      "date": "2026-12-22T10:42:20+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -45,17 +45,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
-      "source": "Cybersecurity Dive",
-      "date": "2026-10-20T07:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Siemens Software Center Vulnerability Exploited in ClickFix Malware Attacks - SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhTa3VHTk1RM21mdzVWVjFTUU13R2lMTUVnYl9ldWNrVVlQTVl0UmR2X3Rtcmxpc2VrYzZlaGt0S0FoNDUtTTJSY1dXYXZDNGlnYlJwZmI2SURnOUZqS3hqalBMNkFEeGJvcHE1azdnbXpWTHdxZVo5LV93V2k0Q0lyaEt1WVVWbkNhNUthRkpMLVgtUnFWM1hKUlRmeHZnc0Q2UWZDdXY?oc=5",
       "source": "SecurityWeek",
       "date": "2026-10-19T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
+      "source": "Cybersecurity Dive",
+      "date": "2026-10-20T07:00:00+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -87,17 +87,17 @@
     },
     {
       "category": "Artificial Intelligence",
+      "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOS2xOWE9QcXJ5QVZkcjBQb2ZCUnF5TmRvalBlZHpkZE1WbFJJUzlhQl9YbW13QXRzMm9BQ3gtT3Z0bVh1N1lVVnVSUVhzak1oRXlpVFlEdjh6TDRrelBfd09POUJqZHplZnAtWXdKZmp2TlhEalVjMGVrWWpPbm01alNVRU1MaHhIc09kLUNjVjVaWGgtdzVRUFpvT0M2dC02TFBxQ29DWDdsWEthVWpmTG50TzVpNU9SOEdhYnBFanhNa0RUVVBIRUpseFNhb3JfZ1lJWWlFWEV0dFZEczdxbGoxQUhKQi04QXdLWDVaYnplbzh2dmhqcNIB_gFBVV95cUxOcF9Pc0Ffb2xEOTkwVVpGQWpMQTBHZ3k2ejBEQUl6NG1xZENicjR5SktXUGxpVGNaYkZBb19wTVdWZlhuSFJiSXBYdE9mUkxWb3FYNl9vdkpSclc0am14VTRWTVNZallYSHZZQU9NMEkxSURlMUhHbUtPUVd0dm1KTVg3RnByNEktZzlTcEcwSkFfTlJhLTNrRE40OFVfSDRMNjN1NmNoVG0tZTFYRnpjLUFJS1pzcklKWkdNYW5UQkJra0NDQkhOamR4Q19ka3NIVm1OVUYtclRuSHpBQnptajNjUlZVVG1jS1d3dGpBTEt2ZExnckJCTjZ1aEdLQQ?oc=5",
+      "source": "ET Enterprise AI",
+      "date": "2026-12-26T06:36:28+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
       "title": "Why enterprise AI can’t scale without connecting the front and back office - CIO",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlpCNnFMbFFQOVVtQ2Excmc4blhLNFJCQmRoSHZNRnVYbkZ2UmJFTVRKcU5Sd0d5VktWS2I4b0wtWkJ2dTVuY0RRTDBIMk9JQm5GM3UzM0ZwQmtsRXRoQXFzT2dTWUlReGxyOWhBZGx3bkF4UlhDZDVkd0g5TUlWYjU0UWozakZlQzJRUl9Gb2RQVXRaV3kzWk16UjZGVTVCT2l2QUxDUmRaY3BTYk5qNVNOTy0?oc=5",
       "source": "CIO",
       "date": "2026-12-21T05:07:08+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
-      "title": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZGNpNHhCMTlVU1FKUGw5cUlndWZRSlpvMUU3U09icWlmTEtDRmFOT1JaNFlaMHdkeHFzU1RxYVpTdlpPVVhSVVFTc0c3eHIxTUdzTVNuZGVCVDlMU1FKQlB0a0ZzRnQ1VzJySkI0Q1c4LUdCYVpod3pMVkVOeFpJb3JhcU5WSGJvYW5teFNzcjJOVEd4OFlEd0MwXzk5eVZQTG1ac2dRc2VXRFdxS0VBSmd4UE8tS0loYWs5SkdnN2N6X29xVDVnLXpPSml6b0RqUkpsME92bl8zbm1CenFpWlNPRzdFZXB3MER2c3V2cjB2cndxU2N2OE05a9IBgAJBVV95cUxQaFUtNEJSNVBuRkUwMHV2bVVZaFZqdDJDNzN0MVA3NGZ6NUpaT2VwVFdSaXNYaGUxYnhNUXFBdDk5dzNmN0FSYVZNMl83Ykc1bmF1ZGxhX01TaGNpVDJSQUNrV3lxRkhLSEg0V25BY3VOamRGbDhmQm43bDYzeXlYZTE1RXE3aXl6aThwN1Z5ZlU2NXN3bVQycm84cGN5Z2VGejVRVTlkZGhmcGROdnNWRDJ6QlVqVjRrcG1JXzcyLVlIWVZBTVFDMnV6R0M3UTVtS09OZmZtbDczU3h3OE5BYUdQaGRlZzlwNW1FYXJ4VEpITXlnbXRhNVBOS0ZKRW5x?oc=5",
-      "source": "ET Enterprise AI",
-      "date": "2026-12-23T06:10:35+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -143,10 +143,10 @@
     },
     {
       "category": "Artificial Intelligence",
-      "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises - CIO",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTZySWhXRmswWnI3VFpIcGNOZ0RNeEEzVndxV1hWNE5aYXZPc0I0VDBwczdfOGhQd2laclpPdTNVS3VfOWRXSWZxdmFHWFc1MFJSR0lTSDE2STl1bk5PYU1UenVwdFlSeUtqSWJjMFIyNWk1dmZncW9Ka3F0UC1na2pUQXNySERvMXBpaEFoY1dhdEpmMzdlSktidFZVeVIwWHZ1V3E3ZFNEWkE1M1NWTGVHRmJnU09Xdl9UZg?oc=5",
-      "source": "CIO",
-      "date": "2026-12-22T09:04:25+00:00"
+      "title": "Independent AI study on Anthropic finds agents may evade human monitoring and undermine control systems - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOHpMa2pUemZtNU9FYTJTM2h4RS1FTWtVS0ZqQTh0cklaUmNjTHo1UDY0bW5nY0JqNmoxbHBWVE91TFJKc1NNOS1QaHlWTkhIbE9JOWxsRFdraXgtVEdzT2dIOGg0azJGdl9ZU2owVHJYWFpnZmNCQzF1MEFXVEN6Tl9JNmozTW5RWndCOVVTM182SXpLeWhsV0QzMkpmQ01jS3dtUV9tS0F6Sl9Ma0J3VS1WbWFCa1ZCWFIwQXlYQzFmWC1ZcFVlMnBHY0p4OFdpSnZaUGQ1NWJkZnd5MmhVbUlRazJvQm85Wk1GUmpZZ3RhTXV1dzRPMFZaOFp5aXE4NC1fZlQzNWvSAY4CQVVfeXFMUGtLd2RyV0R6cDVDX2I1UkM3UHpRdV80b1JmbS15cldxUUlISnROR2pRTG1kTUloZFRXSGFodmhXMk1NN212OXktM0Q2aXBjY1FNZWM4cTBzbXRld2tmdE95U0JvaWZocVIxX3VzU1M2a0tyc2xlTDRCS0ZLWVpxa2pmUHlRZlZ0eWRYS0hrX040ZU5OTkpnUnNRX3dFQWxDWndDYm1MYmJ3RXRITkVLSFFBUk5xVnotdDk0cE1MVHV3cmlpa1ZRLWVQdjNLdXRuTE1pMTZEN0RVWEg0TmhfYi1uaS1RRnBGMWNBcjVTaFZRMEVBWDBQOGJEd1ZLSi02ajBDWWpra0o3eUxsY1FB?oc=5",
+      "source": "ET Enterprise AI",
+      "date": "2026-12-23T07:36:07+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -318,17 +318,10 @@
     },
     {
       "category": "Smart Manufacturing",
-      "title": "Industrial Revolution 4.0, Evolution, Features, Challenges - Vajiram & Ravi",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Fb19lZC1HSTNWdTdiWXpVY01Bak14T1lpSkFCWkxQYkVVT1cyZUMybHpPd1lwdEloaDZaVHVyWm5uVlRvdW0xWVB0ZzE3RzVFS1hXSlMzd1lQRjB1QUc2Q1Y3ZF9jOWx1ZWdaTjV2bzllR044VUhibg?oc=5",
-      "source": "Vajiram & Ravi",
-      "date": "2026-01-30T08:00:00+00:00"
-    },
-    {
-      "category": "Smart Manufacturing",
-      "title": "Arrow Electronics hosts technical seminar on robotics, industrial IoT, and intelligent automation in Seoul - Bisinfotech",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZNSmthNGVYdHM4bTA3QzBWaEc4TF9PcFlLV0otMHlFR0lETjdjclRVeVZNRjB2c2ZqUGxMd3A5U19jcnBMdmJEeVFzNkVZeFBzaUpKSDI0QzFneHJKT1NwU245N29YUkhSZ0RKcHhMZkd5X0tob3d2a29uaEhhdDNMekQ3ekFLeUxwSXJLX1NJMmxOWlMtVnRqVmF4X1F6T0ZsdHFvNDQ3MDVqcnZQOGMtLXlwLVdFYm9aR2l5OTBtYzk0eWpEQ3kxU1hFQQ?oc=5",
+      "title": "Transforming Modern Industry: A Complete Guide to Industrial IoT Applications - Bisinfotech",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVZuV0pfbUdPY3VtZm4zeExVVG1jeHE4ak5wVURKSnBLX09LTXVSOUdkdjVrM2FCTURuQ3d5X2VLazlGZ2ZpZ3BURjNQSEU3c2ZlQ0stOHBpc05BWDJ2Vy1HTGtHd2h6dk1BUDk3MURUV3RFcG85T2dFYm5LeHBuWnJCejJTczVEOUkzb0JEUGEzeWllNWtMSllfaWZXalRrejRKMi1ScGg?oc=5",
       "source": "Bisinfotech",
-      "date": "2026-10-21T07:00:00+00:00"
+      "date": "2026-07-21T07:00:00+00:00"
     },
     {
       "category": "Smart Manufacturing",
@@ -336,6 +329,13 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDdBUVgtaTVYeTNaRTlQZHZhUXJtdndvU3E1TnI0RXFlWEp0d1Q2TldQeFl1QmJvSUVEX21pVWV1b1hFQUZSdnAtTjN4UmN5a2tUaVdnNzZaVXJUdHlPQkdZLXh2RUl5enVsSlE2YTVRRnFxUGFWem5oV09sRXRjakp0ZUc1TkNaSFp4RkxXYkFYbTk1LXdv?oc=5",
       "source": "MarketsandMarkets",
       "date": "2026-07-29T19:23:21+00:00"
+    },
+    {
+      "category": "Smart Manufacturing",
+      "title": "7 Best Industrial Automation and Control Systems for Enterprises in 2026 - ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2JfOTJkRVU4WVB2T2gybmluc1E4eGNwUGk2YVhiRXRnSnVYUGlYa2VqVnJHY1d1VW5RamZtNmtDTVB4dHJoYUc5eno3bTE0bElHbGVIV1NrcUlmLUhpVGRPdHpEbThaRGY0WThsZk5PNURicE9qNFdqMTlwS2dhbWpFSWNPWDR3c2pwcFI1RWlTeXdRTDlJTkNQTlNYWDNvaGlYZHBB0gGrAUFVX3lxTE1MaG5rS2pCZjVQMHBNYy1NWEFyaUZZY0Y2alAzQlVXa1drTUJrVTdlUTlQcnVubFg5eG9jMEFlY3otWGRBN1BfT2M4RG1WUGt3Q0xibVVJcVdoWUY0NEtHRW5QdWo5elgyTWluR3NiaEQ3d3l0WjNGeUUydlFRcnpVQUFwM3JuUVlzUmstcTRPS0doQk9HUGdZaTdQSjF2V2l1NVd4Q0QzZE0yTQ?oc=5",
+      "source": "ET CIO",
+      "date": "2026-04-23T07:00:00+00:00"
     },
     {
       "category": "Business & Technology",
@@ -353,31 +353,10 @@
     },
     {
       "category": "Business & Technology",
-      "title": "KPMG Global Tech Report 2026: Industrial Manufacturing - kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmV0N1pKbE5wUFFpamEtcEowdE1CalhmcHhpRWwwRnJTYkdLcnFQTEpsbUx6dTlTN25PM2FURVZOWVhHVGhVZDZWekhxcXhVbjNRNVFtVUxKZXdEaE04UXF6UEw0NW1XOHQ5MlB3T2hJMUwtOG8yVURTeFRkOFFjS2xxTHlUNXlnTzh2QzRfUHNGdkJpVkNNTmNFeTAyOE4ya2JPYQ?oc=5",
-      "source": "kpmg.com",
-      "date": "2026-05-11T11:26:45+00:00"
-    },
-    {
-      "category": "Business & Technology",
-      "title": "TSMC plans 3nm semiconductor manufacturing at second Japan factory, investment to exceed USD 23 billion - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYkEwQVloZ0JVTUdPVC1JLXM3bHR5bXN6RkpTckhZVHVSREw2T050Znd3SmxrbVJXRG4wbDhjMVR4YWZUd1NRUUJyY1hHVG9Ta0FaTHUxYmw2eHZkdGw0RGlPTC1YSGM4bU9NaXhLS3VqdHV1cHdlbDU2WTg1NEhLTFEzZFRkSzBMdGpaa01YN0FrbmpfQTNPY2RwTFFFX01uNEhZTnNVRHlnTUtNYzljQnZlUWpfdVR1RmxZSVdFUGpQNXljeEtWc3dIQndnWHlvTzcxQkVhanItdFh2U3A4QkxKUjh2RGlZSnc?oc=5",
-      "source": "ANI News",
-      "date": "2026-10-20T07:00:00+00:00"
-    },
-    {
-      "category": "Business & Technology",
-      "title": "Department of Commerce Announces Letters of Intent With 9 Companies for $2 Billion to Accelerate U.S. Leadership in Quantum Computing - NIST (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS25USHlZNExEcm85NGhWVE52dUVGTkdhbGd2RkNyTVN4RzFKbW44QWVDZmQ4ZW9Ddnlsb3d0dzBRVGpkVHdxRFhSa3FLaVlNeG9ocVNPTUlyZlNHUmQ5TnpZaDljUnFyX3RvV3pXZUdWS3ZXUUw4SmFvVlZVN1Jqa1JTa0s4TER4cFZDcVhmMHk3TXVLVTBLSHYyRWNQeXBkWmZsSmpDSkU2LXNiT3EwcnR3?oc=5",
-      "source": "NIST (.gov)",
-      "date": "2026-05-21T07:00:00+00:00"
-    },
-    {
-      "category": "Business & Technology",
-      "title": "India-based companies announce a record $20B worth of US investments - Manufacturing Dive",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmZhckR1d0plY0pIY1c1bHExOS1BaTZncHV4Vy1hRm5qMHZIYmEwWmprVGVOZmdCUHhwM3FjTGdReDJqd2o0bTR0U2g4d21ac1drOGU3aTN3ajR3TGo2UmwzMTBubHlDNEItYi04cm5wTElYT2pmUnotZ1BEWHlOdmlqVk5yMTZHNGNF?oc=5",
-      "source": "Manufacturing Dive",
-      "date": "2026-05-08T07:00:00+00:00"
+      "title": "PG Technologies investing $85 million in aerospace manufacturing operations in Ellisville - Magnolia Tribune",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW52SndkX0x4dk5nYW1NYm5rV1FJOS1NUUZrb0F4RU45MldyQkowU1dMTEFwQnpCZk1wTEpfWU1yTmlNbTY5NzZLUkFPMi1adFRCMk1aUHRCVExnb2U0WFNVdGVWeG5TUDBkY3ZmN2JDMkFnd0NXMXUxbVBnbGh1bzFQb3lmZ1pBUDdlbm03SlhWNTVGMTFKWF9WWFlpV3JuVXBwd1R5b2xNeXozTWpwNEhxVTg5U3gwdkpROWtoMi1EeU9VSWY0?oc=5",
+      "source": "Magnolia Tribune",
+      "date": "2026-12-14T08:00:00+00:00"
     },
     {
       "category": "Business & Technology",
@@ -388,24 +367,10 @@
     },
     {
       "category": "Business & Technology",
-      "title": "Exclusive | This Manufacturing CEO Once Spurned Venture Capital. Now He’s Taking $110 Million. - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRjBPWWJ1dFBET0pWbTZ1TmFvbkJMTmoyY1h6Q3hYVUZ1am5KMFN4cFJtbUdxV2pUcDMzTlpaZkRac1FtcThHa0VUYzBaa1BFRThubGJpV1BqdVcyN3d1dHNmdENBM0Jwb3U5b040bDA5NXZHQW1pSHhRclZvU0U2Nmw0dGpVRElnX2poMmI5dDRpZW0wakNSQ29lSjdBVGhfVDBSZTY5TVE0VWRnSjRDRzNTay1wRzVqc3dONGtVQWdIZnJoSVI0N1RISk5Mdw?oc=5",
-      "source": "WSJ",
-      "date": "2026-05-19T07:00:00+00:00"
-    },
-    {
-      "category": "Business & Technology",
-      "title": "Saudi Manufacturing Investment | Industrial Strategy - vision2030.ai",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQVpleFlnbHZ2eG9FS3JaR0ZxcktFa2Vqc1ppVWlVOEliSXpuUGFBZzk5S3E4UU5uZGN0Zmx2OVRYaEpqUGFDMzVaaldIcS1KdDRIeVdpUzdkYWc?oc=5",
-      "source": "vision2030.ai",
-      "date": "2026-02-23T02:28:31+00:00"
-    },
-    {
-      "category": "Business & Technology",
-      "title": "PG Technologies investing $85 million in aerospace manufacturing operations in Ellisville - Magnolia Tribune",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW52SndkX0x4dk5nYW1NYm5rV1FJOS1NUUZrb0F4RU45MldyQkowU1dMTEFwQnpCZk1wTEpfWU1yTmlNbTY5NzZLUkFPMi1adFRCMk1aUHRCVExnb2U0WFNVdGVWeG5TUDBkY3ZmN2JDMkFnd0NXMXUxbVBnbGh1bzFQb3lmZ1pBUDdlbm03SlhWNTVGMTFKWF9WWFlpV3JuVXBwd1R5b2xNeXozTWpwNEhxVTg5U3gwdkpROWtoMi1EeU9VSWY0?oc=5",
-      "source": "Magnolia Tribune",
-      "date": "2026-12-14T08:00:00+00:00"
+      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T08:00:00+00:00"
     },
     {
       "category": "Business & Technology",
@@ -416,10 +381,45 @@
     },
     {
       "category": "Business & Technology",
+      "title": "Anwar meets Chinese tech firms to discuss potential investments in Malaysia - The Edge Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Zc1QzYktUZjNpMnJOMEpSWXlGNmFXM1JNVXFoTEVTMmxFc2RPQ09IYy12N3pMTFRNODB2WFJJcU51dGZzYlJyS0ltQ0tidzFf?oc=5",
+      "source": "The Edge Malaysia",
+      "date": "2026-11-18T08:00:00+00:00"
+    },
+    {
+      "category": "Business & Technology",
+      "title": "Engineering and manufacturing company expands with $30M investment in Round Rock - Community Impact",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNXdHRzJ6YU9EMHd1UTRRdWk0Rkp6SG9RV2I0REh0czRuTmxkYi1kbWh4eHR5TnhNWWhuYXZpVG50VFpyZjRubi1GU3NXYlkydzdQaEpTbVFQZ253N1IxRFgtcjF5bmNHVEdmN0tvMzd4dG1vY0JrZkpwVUhxR2hqLTRrUkxYYnJ0dUEwZklTajVZMHRqSzdBeTR2M01HYkNhV0dZXy1QSVBuazliNWFUWUprY05NUzRDZUc5b2o2NW1RVlFManFF?oc=5",
+      "source": "Community Impact",
+      "date": "2026-11-09T08:00:00+00:00"
+    },
+    {
+      "category": "Business & Technology",
       "title": "TSMC accelerates Arizona fab expansion with additional $100bn investment - Cleanroom Technology",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFpDRWxsV1dhRENweVlTWHFaZXNVU1h1ZFJXZFl2Ym1SUk9xTFN6bnBoTXZDa0lqYXFPYkhNRkx3WEs3NkpIZk10Y1lNVXJWejNXM2oyOE1UNVJtMURld2FYN1Nhbk5MN3RvWkZaeG54WlU5cEVCSU9sdUJYcmtBdUs5NHpNNHZDcEJRVzgwRGwzVHN0ZFRwNmxpVQ?oc=5",
       "source": "Cleanroom Technology",
       "date": "2026-07-22T07:00:00+00:00"
+    },
+    {
+      "category": "Business & Technology",
+      "title": "KPMG Global Tech Report 2026: Industrial Manufacturing - kpmg.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmV0N1pKbE5wUFFpamEtcEowdE1CalhmcHhpRWwwRnJTYkdLcnFQTEpsbUx6dTlTN25PM2FURVZOWVhHVGhVZDZWekhxcXhVbjNRNVFtVUxKZXdEaE04UXF6UEw0NW1XOHQ5MlB3T2hJMUwtOG8yVURTeFRkOFFjS2xxTHlUNXlnTzh2QzRfUHNGdkJpVkNNTmNFeTAyOE4ya2JPYQ?oc=5",
+      "source": "kpmg.com",
+      "date": "2026-05-11T11:26:45+00:00"
+    },
+    {
+      "category": "Business & Technology",
+      "title": "Department of Commerce Announces Letters of Intent With 9 Companies for $2 Billion to Accelerate U.S. Leadership in Quantum Computing - National Institute of Standards and Technology (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS25USHlZNExEcm85NGhWVE52dUVGTkdhbGd2RkNyTVN4RzFKbW44QWVDZmQ4ZW9Ddnlsb3d0dzBRVGpkVHdxRFhSa3FLaVlNeG9ocVNPTUlyZlNHUmQ5TnpZaDljUnFyX3RvV3pXZUdWS3ZXUUw4SmFvVlZVN1Jqa1JTa0s4TER4cFZDcVhmMHk3TXVLVTBLSHYyRWNQeXBkWmZsSmpDSkU2LXNiT3EwcnR3?oc=5",
+      "source": "National Institute of Standards and Technology (.gov)",
+      "date": "2026-05-21T07:00:00+00:00"
+    },
+    {
+      "category": "Business & Technology",
+      "title": "India-based companies announce a record $20B worth of US investments - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmZhckR1d0plY0pIY1c1bHExOS1BaTZncHV4Vy1hRm5qMHZIYmEwWmprVGVOZmdCUHhwM3FjTGdReDJqd2o0bTR0U2g4d21ac1drOGU3aTN3ajR3TGo2UmwzMTBubHlDNEItYi04cm5wTElYT2pmUnotZ1BEWHlOdmlqVk5yMTZHNGNF?oc=5",
+      "source": "Manufacturing Dive",
+      "date": "2026-05-08T07:00:00+00:00"
     },
     {
       "category": "Die Casting Industry",
@@ -479,6 +479,13 @@
     },
     {
       "category": "Die Casting Industry",
+      "title": "A Bond for Life or Just for Now? How EVs Are Reshaping Automotive-Die-Casting Partnerships - Euroguss",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkpBM2VUOGE1V2RISUVabk5MYW1LbEpBS2NqRUVFRVdKV21fVldWT2Q4VnFlb1pKRHJjb0poTW9rbkFyMnZaQTdFa3VkekVtSXdmVmNrbWhXVUxab3EwaDg5SnkxeTRwOUhZUlpRNFBEQjRPOWFLRE1kem1DaXdyYVlQU3JTSGJ6WjlGallIYXg3cm1wU0JRZnY2a3h5SnEzVXJ3OW1ucnI?oc=5",
+      "source": "Euroguss",
+      "date": "2026-05-14T07:00:00+00:00"
+    },
+    {
+      "category": "Die Casting Industry",
       "title": "NCLT Approves CIE Automotive India Merger - Machine Maker",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUHVoMGlBVzlJeWMzVW9fWmlyZG03Y0diRWlzOUlTV2ZUc191aFNjSXlSd0N2aFkzYW1lS1dLRTVWbDJwcFZSVTdHQWhnU1h0SE05WjI5MWotc0xTUjRXTkYtYkNyUHhPVjZPVDEyaXB5eXFRbHlKM19KVkIzNjJlVw?oc=5",
       "source": "Machine Maker",
@@ -497,13 +504,6 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSndkQ0R1VTlNSndwV1FLSjNMUjRHeHVNMUxUQ0tFYThUQ2g5WUE1VnhVRE4wcVZhcFNoUEVRTnctc002LU91Y0Uzb1NQNG42VmlnM1J6ZlZTYjlnbi1XT3hCNnJ2V2JiZzYyS2p2WjdJTUNQRjhxcW1jUWRlMUdHV3RmNGc4S1NQY0swSHU5UEw0am1mX2t1dDlUclN6d2IxZ1E0YUZvTExZVTlORmNleE04WlZSN09ZTERnOW42UnB6dEdHYW1JRkVmYmNSVXc?oc=5",
       "source": "The News-Star",
       "date": "2026-11-23T08:00:00+00:00"
-    },
-    {
-      "category": "Die Casting Industry",
-      "title": "Global Aluminium Casting Market to Reach 30 Mt by 2032, with Asia Driving Expansion - AL Circle",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObDZoQnFYSl9ocVA5LUVRRmtrd3BxMWJNeGhRZjQ2ejQ1N1h0R25TSjJHdEdYUlBlUjR5RGJDQ24tVW5yeVhWUHNwbW9GNXlCdHNDTm9kVHBwT0tmSnVYNkNOQUNXVnczeHNZQ0F4SUp4Z2N4ejQxa3VrQ3ZaekxqaEdnU0tMUXZGWGJHY0xPXzJac1d6cHd1YzZqZmtZUTlmUXM4WEdGTThDSVdOSmd2M2RpNG9zN3Q2dnR4MTRQbVZFNDVqQ0ppcC1BQ2Q1OVFYQTlYcEdhSTRPU2hOWE0xOGdFRW5jbmZtbmc1TS0tMk5uMldseXc2NTNyUFhCMmJCUHIxVExHbTc?oc=5",
-      "source": "AL Circle",
-      "date": "2026-11-29T08:00:00+00:00"
     }
   ]
 }
