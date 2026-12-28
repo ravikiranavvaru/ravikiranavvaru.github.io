@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T11:16:12.502743+00:00",
+  "updated_at": "2026-12-28T11:43:22.242064+00:00",
   "articles": [
     {
       "category": "Cybersecurity",
-      "title": "Recent Cyber Attacks: Confirmed Incidents (Updated December 2026) - cyfirma",
+      "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
       "source": "cyfirma",
       "date": "2026-12-23T09:30:00+00:00"
@@ -24,17 +24,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "ESXi ransomware: why it is dangerous and how to defend against it - Securelist",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUclByMFhoZHh0OXNXdk4tQXJBTExvOTVuSlJQMm41YjFVNU5HZzEySUVBaWhNN0hnellPVGZmQUdHWE1CdWpNOWotVTMyUUJqZGcyQk94YjRhdw?oc=5",
-      "source": "Securelist",
-      "date": "2026-11-13T08:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET - Huntress",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5",
       "source": "Huntress",
       "date": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "ESXi ransomware: why it is dangerous and how to defend against it - Securelist",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUclByMFhoZHh0OXNXdk4tQXJBTExvOTVuSlJQMm41YjFVNU5HZzEySUVBaWhNN0hnellPVGZmQUdHWE1CdWpNOWotVTMyUUJqZGcyQk94YjRhdw?oc=5",
+      "source": "Securelist",
+      "date": "2026-11-13T08:00:00+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -66,24 +66,24 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Flashpoint Receives Patent for Ransomware Risk Vulnerability Scoring Model - Security Info Watch",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWV9TTlFEdVpOMldCclJpSTBUUEV0T05yeG5fRFlINFVUTy04a2ZTU25jQ3Y0UjU2T25fUnFIN1pER212WnBscjJSQVByNjdWRnQ5QXcyTUNZMWJ1ejFvM3E3X21kVVhkVmdxeVl2R2RMRjVnVk5PaE1NVXJIUVkwbjQ3ck5vUURrN1NLaFVlVWxGTVNyVmlETDZDSVhDT1NDbF9hbjBGdU9mS0FZelJabDVJY1U4MEFLdG12OVdpYWlHdXhGWU93Y1JFRVUwTFVGMEE?oc=5",
-      "source": "Security Info Watch",
-      "date": "2026-10-12T07:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
-      "source": "National Cyber Security Centre",
-      "date": "2026-11-03T08:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
       "source": "Cybersecurity Dive",
       "date": "2026-10-20T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "ENISA Threat Landscape 2026 highlights ransomware, vulnerability exploitation, AI-enabled attacks across EU organizations - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3kxMEhpejUxYmRzRWkybmtOVHM0X1gtdmRsZWdhTldsMkF6T3dmY2g0NFNtdmtPZnVQMG8xQW8yTTJiR3hFUDJKMHlrcm5ldjVpeDZoVUVyWmI2U2E0YkxKMG5ueHZEbzJnd2l2eTFCRER4RTA2TFdCb3dYSV9rb2pKbVRaVTZCdGc4SGd2aWQweXMzeERUVlFqbTFwMDNhRkpjY2xHMjBJeXptVW15QV95UHlhMjdzMmM2UmdqY3UxcjEyQkxJTXpzOGpMM1MtV2VVZGxPakJ6Z1oydExPM1d2WjZ4MExiUDk4?oc=5",
+      "source": "Industrial Cyber",
+      "date": "2026-09-23T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZW9MSWxjSU82aFpyV1QwZDZQQzNzdTIxT0Y2aUZOOE5hTGJ2REhkbVlNQzFmckFMZzlSVnRPR2d1RmVrRGNlcE1PQmVUaFJBcF9yTnZYYUFiV181OVQ1czl2Q21USjlncXRsWEszM2NmWDRpeFd1OWwxNlRFMzVkNHB3?oc=5",
+      "source": "The Hacker News",
+      "date": "2026-11-05T08:00:00+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -342,7 +342,7 @@
       "title": "2027 Manufacturing Industry Outlook - Deloitte",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
       "source": "Deloitte",
-      "date": "2026-11-17T08:00:00+00:00"
+      "date": "1970-01-01T00:00:00+00:00"
     },
     {
       "category": "Business & Technology",
@@ -465,13 +465,6 @@
     },
     {
       "category": "Die Casting Industry",
-      "title": "Highway Roop Acquires Chamundi Die Castings in India - Just Auto",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjMV9SNE9YTDRrUHhkMTV1R3d0VWhWak5pVHRkeUVvM1oyWTJLNHRQV0JLUzRFTEtBb3B4NmtRaWUtVGR1THdxTkVGRk1DWGtBRU1MbF9ZWXVfRHBSam1FeHlBdWU5X0JtOWd0T2llQQ?oc=5",
-      "source": "Just Auto",
-      "date": "2026-09-30T07:00:00+00:00"
-    },
-    {
-      "category": "Die Casting Industry",
       "title": "Highway Roop Acquires Chamundi, Adds Aluminium Die-Casting Capabilities - Autocar Professional",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY19Rc0FuZ3JHbXlpQndydHlOS3VpbHRtTk9ZQVlyVDdraEFTNWFyeHFIdi1FV0l1dnlhRjF1UTg4a1dFQXVPSFB6Rmh6Q3ZLX01UUDNYTVM5RWpsYy05V0EtRG52dm1aYXQzMlN3TnhGeVJ2aTV5VDU2VjZhUWhEUnNVMGtQNmtGeUVTTk56Rnl0R1BpZzN1NnRXX1ROZ1FJNjU0NFpzM3M1M1R60gG0AUFVX3lxTFA1Z2R4UUJOQVJENVFSQzJaVllzWTRYSVZyV3B5bTkwR0V2Z1ZkM2lTeE9INm9YcDVXa18zQVVBRzBpTzdrSjNIR1luc1psODYxVnJRZV9LSFJnSXNmVWhPUm9PWXM3Yk1iTmdRRUJrYXBRZGlWR1NnTFJiOWpydFdVZDZ6Z0dpRU0yblFPRVktYnlITnp0TEEtWjdub1Q0YXNyNzJOZWF2ZVZ5M3NzQ0tjN1BTNw?oc=5",
       "source": "Autocar Professional",
@@ -504,6 +497,13 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVc2em9XV3ItUXhzV0ZhVDZmeHNLdVprOGdldUQxZi0zXzdyRThJVWNwamlmZ1Vna2p6OXk5RmhJZk1GQTJjVDRwUktfbHE2MWc3d3NQMmhXSm5RbUN4WlpWeTZaY1B6X1FwMkY1aS0zeWM0YkNHdUJpMkt5YmR5Rnh0NDY0bC16aGNuTzJINC0wbGR1blltVkxjZEtQZXdfQUdpdmQwSFRsS2RWMnFBNHN6a0piZFM5SVFxdkIwMA?oc=5",
       "source": "Manufacturing Today India",
       "date": "2026-10-19T07:00:00+00:00"
+    },
+    {
+      "category": "Die Casting Industry",
+      "title": "Anda expands aluminium die casting capacity to meet rising EV demand - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0pWODRhc0s1eFA0UjRYZVNZd3o0ekdKV1JWOGJDalhualNwblVWODFsbDl1em9PejRuaGxFa05wd2NWRlFyaU5jTUJMYlllRzg0UFVFbW5pOHZwbUpJNXB3bmdsVlZkZEYyRk9kMWs1Z3lHdVZSR2VaM1FVZmMzeGF4aHhRY2MyaS0wMmN5TnhtTXNtVzZOOXJscGZ4eUdlUmVBSWUyUEk?oc=5",
+      "source": "AL Circle",
+      "date": "2026-07-21T07:00:00+00:00"
     }
   ]
 }
