@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:43:22.242064+00:00",
+  "updated_at": "2026-12-28T12:03:32.146374+00:00",
   "articles": [
     {
       "category": "Cybersecurity",
@@ -24,17 +24,17 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET - Huntress",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5",
-      "source": "Huntress",
-      "date": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "ESXi ransomware: why it is dangerous and how to defend against it - Securelist",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUclByMFhoZHh0OXNXdk4tQXJBTExvOTVuSlJQMm41YjFVNU5HZzEySUVBaWhNN0hnellPVGZmQUdHWE1CdWpNOWotVTMyUUJqZGcyQk94YjRhdw?oc=5",
       "source": "Securelist",
       "date": "2026-11-13T08:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET - Huntress",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5",
+      "source": "Huntress",
+      "date": "2026-12-15T08:00:00+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -66,24 +66,24 @@
     },
     {
       "category": "Cybersecurity",
+      "title": "Flashpoint Receives Patent for Ransomware Risk Vulnerability Scoring Model - Security Info Watch",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWV9TTlFEdVpOMldCclJpSTBUUEV0T05yeG5fRFlINFVUTy04a2ZTU25jQ3Y0UjU2T25fUnFIN1pER212WnBscjJSQVByNjdWRnQ5QXcyTUNZMWJ1ejFvM3E3X21kVVhkVmdxeVl2R2RMRjVnVk5PaE1NVXJIUVkwbjQ3ck5vUURrN1NLaFVlVWxGTVNyVmlETDZDSVhDT1NDbF9hbjBGdU9mS0FZelJabDVJY1U4MEFLdG12OVdpYWlHdXhGWU93Y1JFRVUwTFVGMEE?oc=5",
+      "source": "Security Info Watch",
+      "date": "2026-10-12T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
+      "source": "National Cyber Security Centre",
+      "date": "2026-11-03T08:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
       "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
       "source": "Cybersecurity Dive",
       "date": "2026-10-20T07:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
-      "title": "ENISA Threat Landscape 2026 highlights ransomware, vulnerability exploitation, AI-enabled attacks across EU organizations - Industrial Cyber",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3kxMEhpejUxYmRzRWkybmtOVHM0X1gtdmRsZWdhTldsMkF6T3dmY2g0NFNtdmtPZnVQMG8xQW8yTTJiR3hFUDJKMHlrcm5ldjVpeDZoVUVyWmI2U2E0YkxKMG5ueHZEbzJnd2l2eTFCRER4RTA2TFdCb3dYSV9rb2pKbVRaVTZCdGc4SGd2aWQweXMzeERUVlFqbTFwMDNhRkpjY2xHMjBJeXptVW15QV95UHlhMjdzMmM2UmdqY3UxcjEyQkxJTXpzOGpMM1MtV2VVZGxPakJ6Z1oydExPM1d2WjZ4MExiUDk4?oc=5",
-      "source": "Industrial Cyber",
-      "date": "2026-09-23T07:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
-      "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZW9MSWxjSU82aFpyV1QwZDZQQzNzdTIxT0Y2aUZOOE5hTGJ2REhkbVlNQzFmckFMZzlSVnRPR2d1RmVrRGNlcE1PQmVUaFJBcF9yTnZYYUFiV181OVQ1czl2Q21USjlncXRsWEszM2NmWDRpeFd1OWwxNlRFMzVkNHB3?oc=5",
-      "source": "The Hacker News",
-      "date": "2026-11-05T08:00:00+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -101,17 +101,17 @@
     },
     {
       "category": "Artificial Intelligence",
-      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5",
-      "source": "The Globe and Mail",
-      "date": "2026-12-27T13:32:29+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
       "title": "Why enterprise AI needs the flexibility to switch models - World Economic Forum",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGs2QmZETDhBRnRXdUZiWnIxSmY0SmpWRzlpS08yaDhfMEFBbmdMdEdqNEk4cXBSRlh1THpaTlZsN2N2NU11ZHlESTR5NjRPalB2VVV3OHRldDZiSm9venhlS1R4VUYtcHVwQ0x2NFRRMGlSZHN6N0N5NWFDd2lKdFpvdHdtTUFuc1FVZDFHX3p5UUZLcmcySUUwV3FId21maU9WczZQUQ?oc=5",
       "source": "World Economic Forum",
       "date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
+      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5",
+      "source": "The Globe and Mail",
+      "date": "2026-12-27T13:32:29+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -171,10 +171,10 @@
     },
     {
       "category": "Digital Technology",
-      "title": "Takeda Turns to SAP S/4HANA to Support Digital Transformation - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmxzdFh2ME9fSlRudm42Q3QxdHBta191Nk1kTzFYbEFRTEIwNDhOZ2JkNVVjeXdDNVpQTXlPY2F5MUttbGFteWFnbUhLUUpXdDlsWUg0UE92TVZzUldrNi1ISUlQNkRFaXk5cDl3US0tczYxLWVVcmx2Y2hmcEZrWE9n?oc=5",
+      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWJlN0tteDRpZkVJTFZQTVFXVVl1QW4yTlB3LVc2QS1ZRWQzV0FCdXlPOU9qTUpSNlJKdWNPMkdCTmNHb29nVEtjRXRxZmlSczVIaENVM2ZweWdJM1k1bGU4MTUwMWlvUmxEeWJGNDlSN3Vtb0pYbEllMU13MVh1MGJ3?oc=5",
       "source": "SAP News Center",
-      "date": "2026-11-20T08:00:00+00:00"
+      "date": "2026-12-04T08:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -192,10 +192,10 @@
     },
     {
       "category": "Digital Technology",
-      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWJlN0tteDRpZkVJTFZQTVFXVVl1QW4yTlB3LVc2QS1ZRWQzV0FCdXlPOU9qTUpSNlJKdWNPMkdCTmNHb29nVEtjRXRxZmlSczVIaENVM2ZweWdJM1k1bGU4MTUwMWlvUmxEeWJGNDlSN3Vtb0pYbEllMU13MVh1MGJ3?oc=5",
+      "title": "NTT DATA Adopts SAP® Cloud ERP Private and SAP® Business AI in Japan - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanhLcG5ieGZ0MWpYU010bE1ER2hQZ25Nb1U2eFlIckwyMDdVa0h5UWxxRy01SkIza1dfSXV6bTR4NnllNmlWWGwtbXoyaE0ycVRIWWdiQ191RjBudG55eUFOTW02anVlbmxfc1FXdFlldmRNZ3dXeGV1cEI4eFVQaXJweFR1U2w0cmJkcFNCZ3dfQ004cEd0VkNTM3NPOFM2dWc?oc=5",
       "source": "SAP News Center",
-      "date": "2026-12-04T08:00:00+00:00"
+      "date": "2026-08-31T07:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -206,17 +206,17 @@
     },
     {
       "category": "Digital Technology",
-      "title": "NTT DATA Adopts SAP® Cloud ERP Private and SAP® Business AI in Japan - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanhLcG5ieGZ0MWpYU010bE1ER2hQZ25Nb1U2eFlIckwyMDdVa0h5UWxxRy01SkIza1dfSXV6bTR4NnllNmlWWGwtbXoyaE0ycVRIWWdiQ191RjBudG55eUFOTW02anVlbmxfc1FXdFlldmRNZ3dXeGV1cEI4eFVQaXJweFR1U2w0cmJkcFNCZ3dfQ004cEd0VkNTM3NPOFM2dWc?oc=5",
+      "title": "SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQndtOGlHcG1IWXlnZlo4UjhYb2t3NlFJVVFjZ1NUb2h0SDkxTDVxVnJ4NzZWODB4TUxZbU9idS0zdi1WMzVuWG1mR3RMV2lmWWVoN3E3YnJwMGxVa3RjamFWTW9QX2ZLa0wwOVl0Y0pzaGVidXRPSmI5QjNTT1JrRUxGTlhZdXcyc1VRMkc3aHhoSGJfY1pDYw?oc=5",
       "source": "SAP News Center",
-      "date": "2026-08-31T07:00:00+00:00"
+      "date": "2026-11-10T08:00:00+00:00"
     },
     {
       "category": "Digital Technology",
-      "title": "Modernize your ERP, transform your future - kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVl8zYnBxX2hZZnRSQ0RUeEtTRUFnX2loaHF1eXpjVHpxcXlNU3hWTUxHZGR5c3lITjg5Sk01UDk5cXNMLWhQME13YTc5b0s4UUFPdExJVXJfNGZUbTZBQ0hlakNXVnA1eUNZQlFtTHk2dm9RRFZNUDZXODZ0VzZPMnRwTHNIaFYxeXh5M1JjSjF2T3QxUHVMdVVzQXBHMmZQbWVuUw?oc=5",
+      "title": "2024 Gartner® Magic Quadrant™ for Cloud ERP Services - kpmg.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNFhqZTNqWEZfYVE2c05JLUlqaDFxRjg5UXphZXR5ZlNURXF3X3RyYTlTbFB1WkMzYzdlNUVFa0M2Vkp5Nzg4cUVGYkJ3SURnQ3NBSTA2Tk5WYXhmWUFrVGk4OG9nMFpoU1FjUmZvbHZ4V0xlU2h6cV94ZUptOVNTV2NaQXN0LXh1djB3WC1nc1diUWJQMVdnc0JVMUQtQTI5R0haY3RiTExxWWw5cGl5MUtjdzRUelJOODRvMUwyUEcycGNqUDB2NUVEMA?oc=5",
       "source": "kpmg.com",
-      "date": "2026-07-14T20:04:56+00:00"
+      "date": "2026-05-28T20:04:51+00:00"
     },
     {
       "category": "Digital Technology",
@@ -227,10 +227,17 @@
     },
     {
       "category": "Digital Technology",
-      "title": "2024 Gartner® Magic Quadrant™ for Cloud ERP Services - kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNFhqZTNqWEZfYVE2c05JLUlqaDFxRjg5UXphZXR5ZlNURXF3X3RyYTlTbFB1WkMzYzdlNUVFa0M2Vkp5Nzg4cUVGYkJ3SURnQ3NBSTA2Tk5WYXhmWUFrVGk4OG9nMFpoU1FjUmZvbHZ4V0xlU2h6cV94ZUptOVNTV2NaQXN0LXh1djB3WC1nc1diUWJQMVdnc0JVMUQtQTI5R0haY3RiTExxWWw5cGl5MUtjdzRUelJOODRvMUwyUEcycGNqUDB2NUVEMA?oc=5",
+      "title": "Modernize your ERP, transform your future - kpmg.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVl8zYnBxX2hZZnRSQ0RUeEtTRUFnX2loaHF1eXpjVHpxcXlNU3hWTUxHZGR5c3lITjg5Sk01UDk5cXNMLWhQME13YTc5b0s4UUFPdExJVXJfNGZUbTZBQ0hlakNXVnA1eUNZQlFtTHk2dm9RRFZNUDZXODZ0VzZPMnRwTHNIaFYxeXh5M1JjSjF2T3QxUHVMdVVzQXBHMmZQbWVuUw?oc=5",
       "source": "kpmg.com",
-      "date": "2026-05-28T20:04:51+00:00"
+      "date": "2026-07-14T20:04:56+00:00"
+    },
+    {
+      "category": "Digital Technology",
+      "title": "PT Bumi Resources Minerals Tbk. Accelerates Business Transformation with SAP GROW - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXdpakg0elBWb1RCQ3hVODZqczFXSDZGQzVJOWJyVE9XTDU2LVBSZ1FTOEVlVVV6LThOZkVldlBZcXZHNTdCSzFrVk9veWJHckdVamNDQURjOExQQ042RkpIYjEwcFMyODBJand5R0JHbmRkMmMyZ0k0RDNobEVDcURTb2NRZm9qLTZYanEwTmJRSnhIajh1dWxPWm9JQjliUVByYk1DWjN2QnZ0S3l1Y3pzVVE?oc=5",
+      "source": "SAP News Center",
+      "date": "2026-08-06T07:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -245,13 +252,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakctMnVwQ1hYWHY5SUNiam9lMDVJTVJyY3VldC1ZVURtTjFNQWYtNVoydTRLMERMa2NsX0IzaXlEc2w0aVNONzNjQmkzZmFKT2lnTHZkVUdJb3NQYlRUWHlORmhpX0x5a0hWcEpDanlFX1F2aC13UmdEaWtVWmRWaQ?oc=5",
       "source": "SAP News Center",
       "date": "2026-07-10T07:00:00+00:00"
-    },
-    {
-      "category": "Digital Technology",
-      "title": "SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQndtOGlHcG1IWXlnZlo4UjhYb2t3NlFJVVFjZ1NUb2h0SDkxTDVxVnJ4NzZWODB4TUxZbU9idS0zdi1WMzVuWG1mR3RMV2lmWWVoN3E3YnJwMGxVa3RjamFWTW9QX2ZLa0wwOVl0Y0pzaGVidXRPSmI5QjNTT1JrRUxGTlhZdXcyc1VRMkc3aHhoSGJfY1pDYw?oc=5",
-      "source": "SAP News Center",
-      "date": "2026-11-10T08:00:00+00:00"
     },
     {
       "category": "Smart Manufacturing",
@@ -342,7 +342,7 @@
       "title": "2027 Manufacturing Industry Outlook - Deloitte",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
       "source": "Deloitte",
-      "date": "1970-01-01T00:00:00+00:00"
+      "date": "2026-11-17T08:00:00+00:00"
     },
     {
       "category": "Business & Technology",
