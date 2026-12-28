@@ -18,13 +18,13 @@ API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 
 PRIMARY_MODEL = os.getenv(
     "GEMINI_MODEL",
-    "gemini-3.8-flash"
-)
+    "gemini-2.5-flash"
+).strip()
 
 FALLBACK_MODEL = os.getenv(
     "GEMINI_FALLBACK_MODEL",
-    "gemini-3.7-flash"
-)
+    "gemini-2.5-flash-lite"
+).strip()
 
 NEWS_FILE = Path("news.json")
 OUTPUT_FILE = Path("ai_analysis.json")
@@ -32,7 +32,9 @@ OUTPUT_FILE = Path("ai_analysis.json")
 MAX_ATTEMPTS = 3
 REQUEST_TIMEOUT = 90
 
-RETRYABLE_CODES = {429, 500, 502, 503, 504}
+RETRYABLE_CODES = {
+    429, 500, 502, 503, 504
+}
 
 
 # ==========================================
@@ -80,6 +82,11 @@ def load_news():
         raise ValueError(
             "No valid news articles available"
         )
+
+    print(
+        f"Loaded {len(valid_articles)} articles",
+        flush=True
+    )
 
     return valid_articles
 
@@ -198,17 +205,24 @@ def call_gemini(model, prompt):
         }
     }
 
-    request = urllib.request.Request(
-        endpoint,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "x-goog-api-key": API_KEY
-        },
-        method="POST"
-    )
+    request_data = json.dumps(
+        payload
+    ).encode("utf-8")
 
-    for attempt in range(1, MAX_ATTEMPTS + 1):
+    for attempt in range(
+        1,
+        MAX_ATTEMPTS + 1
+    ):
+
+        request = urllib.request.Request(
+            endpoint,
+            data=request_data,
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": API_KEY
+            },
+            method="POST"
+        )
 
         try:
 
@@ -286,7 +300,12 @@ def call_gemini(model, prompt):
         except (
             urllib.error.URLError,
             TimeoutError
-        ):
+        ) as error:
+
+            print(
+                f"Connection error: {error}",
+                flush=True
+            )
 
             if attempt == MAX_ATTEMPTS:
                 raise
@@ -379,4 +398,70 @@ def save_analysis(data, model):
     temporary_file.replace(OUTPUT_FILE)
 
     print(
-        f
+        f"AI analysis saved successfully using {model}",
+        flush=True
+    )
+
+
+# ==========================================
+# MAIN EXECUTION
+# ==========================================
+
+def main():
+
+    if not API_KEY:
+        raise RuntimeError(
+            "GEMINI_API_KEY is missing"
+        )
+
+    articles = load_news()
+
+    news_data = prepare_news(articles)
+
+    prompt = build_prompt(news_data)
+
+    models = list(dict.fromkeys([
+        PRIMARY_MODEL,
+        FALLBACK_MODEL
+    ]))
+
+    for model in models:
+
+        try:
+
+            response = call_gemini(
+                model,
+                prompt
+            )
+
+            analysis = validate_analysis(
+                response
+            )
+
+            save_analysis(
+                analysis,
+                model
+            )
+
+            print(
+                "AI analysis completed successfully",
+                flush=True
+            )
+
+            return
+
+        except Exception as error:
+
+            print(
+                f"Model {model} failed: "
+                f"{type(error).__name__}: {error}",
+                flush=True
+            )
+
+    raise RuntimeError(
+        "AI analysis failed for all configured models"
+    )
+
+
+if __name__ == "__main__":
+    main()
