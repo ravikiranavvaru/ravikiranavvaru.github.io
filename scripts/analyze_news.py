@@ -132,8 +132,8 @@ def select_articles(articles):
 
         for category in list(groups.keys()):
 
-            if not groups[category\]:
-                continue
+            if not groups[category]:
+    continue
 
             item = groups[category].pop(0)
 
