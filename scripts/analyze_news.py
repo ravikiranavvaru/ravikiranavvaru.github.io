@@ -110,6 +110,7 @@ def load_news():
 # SELECT A BALANCED SET OF ARTICLES
 # ==========================================
 
+
 def select_articles(articles):
 
     groups = defaultdict(list)
@@ -133,7 +134,7 @@ def select_articles(articles):
         for category in list(groups.keys()):
 
             if not groups[category]:
-            continue
+                continue
 
             item = groups[category].pop(0)
 
@@ -160,6 +161,97 @@ def select_articles(articles):
 
     return selected
 
+
+def call_gemini(model, prompt):
+
+    endpoint = f"{API_BASE}/models/{model}:generateContent"
+
+    payload = {
+        "contents": [
+            {"role": "user", "parts": [{"text": prompt}]}
+        ],
+        "generationConfig": {
+            "temperature": 0.2,
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 4096,
+        },
+    }
+
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+
+        try:
+
+            print(
+                f"Calling {model}: attempt "
+                f"{attempt}/{MAX_ATTEMPTS}",
+                flush=True,
+            )
+
+            result = api_request(endpoint, payload)
+
+            candidates = result.get("candidates", [])
+
+            if not candidates:
+                raise ValueError("Gemini returned no candidates")
+
+            parts = candidates[0].get("content", {}).get("parts", [])
+
+            text = "".join(
+                part.get("text", "")
+                for part in parts
+                if isinstance(part, dict) and not part.get("thought")
+            )
+
+            if not text.strip():
+                raise ValueError("Gemini returned empty content")
+
+            return parse_json_text(text)
+
+        except urllib.error.HTTPError as error:
+
+            print(
+                f"{model}: HTTP {error.code} {error_detail(error)}",
+                flush=True,
+            )
+
+            if error.code not in RETRYABLE_CODES:
+                raise
+
+            if attempt == MAX_ATTEMPTS:
+                raise
+
+        except (urllib.error.URLError, TimeoutError, OSError) as error:
+
+            print(
+                f"{model}: connection problem: {error}",
+                flush=True,
+            )
+
+            if attempt == MAX_ATTEMPTS:
+                raise
+
+        except ValueError as error:
+
+            print(f"{model}: {error}", flush=True)
+
+            if attempt == MAX_ATTEMPTS:
+                raise
+
+        delay = min(
+            90,
+            10 * (2 ** (attempt - 1)) + random.uniform(0, 5)
+        )
+
+        print(
+            f"Waiting {delay:.0f} seconds before retry",
+            flush=True,
+        )
+
+        time.sleep(delay)
+
+    raise RuntimeError(f"All attempts failed for {model}")
+
+ 
 
 # ==========================================
 # FIND MODELS THAT YOUR KEY CAN USE
@@ -347,8 +439,8 @@ def call_gemini(model, prompt):
 
             candidates = result.get("candidates", [])
 
-            if not candidates:
-         ni returned no candidates")
+             if not candidates:                
+                 raise ValueError("Gemini returned no candidates")
 
             parts = candidates[0].get("content", {}).get("parts", [])
 
