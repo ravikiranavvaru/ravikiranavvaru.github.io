@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T09:42:00.752533+00:00",
+  "updated_at": "2026-12-31T09:43:20.575988+00:00",
   "articles": [
-    {
-      "category": "Cybersecurity",
-      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability - Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-      "source": "Cybersecurity Dive",
-      "date": "2026-12-15T08:00:00+00:00"
-    },
     {
       "category": "Cybersecurity",
       "title": "Recent Cyber Attacks: Confirmed Incidents (Till Dec 2026) - cyfirma",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
       "source": "cyfirma",
       "date": "2026-12-23T09:30:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability - Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
+      "source": "Cybersecurity Dive",
+      "date": "2026-12-15T08:00:00+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -52,17 +52,24 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
-      "source": "National Cyber Security Centre",
-      "date": "2026-11-03T08:00:00+00:00"
-    },
-    {
-      "category": "Cybersecurity",
       "title": "Ransomware groups expand targeting of Palo Alto Networks vulnerability - Cybersecurity Dive",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXlLMW9kbnlTcFVMbGQwQW0wTFhuOGZkOHBFbUNKLV8xTW1nZ0dxbDBMaGpMM2luVWU5eFZzVUprdXhqeGxnR2pad2F0QUw3Um1Wckszamx6TTVicl9hU3ZEZ25NeFp5ODF1TlFrdHJSbC1LVlNyTG9YTF9UTW1BN1JjNldXcHZMMjZzWVVvV3JXNWpLUVo5RDNDRGstRWstT1E?oc=5",
       "source": "Cybersecurity Dive",
       "date": "2026-10-20T07:00:00+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Attackers Are Mixing NemesIIS Vulnerability With ARTEX, Ransomware - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEd5dFZaRzNmV0IteFdTbHZsZkQzUmVXYkh2a3d0R2JYMHlGd1dqc2VHTU9iN1VmNTMxLTZvdWplWmdPVmw1RDc3YjZ0UUVxbkhvNzBlQTdmN0FaNlJyOFFXejEtU1hmVWtHRXJSNlZlaHpma1hZczl1cWJoNlQ1aXhremRIZHBvQW9qd1VzQUgzZm9nU2wtWlB4aHFWT3hvOXpydi0zUQ?oc=5",
+      "source": "Security Boulevard",
+      "date": "2026-12-14T23:29:10+00:00"
+    },
+    {
+      "category": "Cybersecurity",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years - National Cyber Security Centre",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV24yNXJ1SVVXeXI4VUJvQ1hUYmhiXzBueTc4cERpTmV5V0w2U3UzNG5qS1VVMVphVWRHU2xoVVNJUVZjUDY3dWtKWVU4ZTYyN25KTTVNa2hRYUNkODFCTnVXR1M5Mm55bXNjallpaWtSM2c0VVdKYk1sTERQUEc3bmN1MWMyRGV4eGgtazdGSExtMVJBY1JvXzVoUjhWLUtrNmNlZmcybnNZTlAzcEE?oc=5",
+      "source": "National Cyber Security Centre",
+      "date": "2026-11-03T08:00:00+00:00"
     },
     {
       "category": "Cybersecurity",
@@ -79,18 +86,18 @@
       "date": "2026-09-23T07:00:00+00:00"
     },
     {
-      "category": "Cybersecurity",
-      "title": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites - SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFcyTFE0b2NfSjg4N3E4eG9VQ1IwWXBraEQ4TjY5YU9iVE96OVZNcGdtWGJJX1JBTmF1TWtXbkM3VGhndHBkU1Vpc0ktRXhpODJ6eHdaSEtDMjJtcy1hRV9fSkZGZDg1ZEdQSGJ3dzZJUjdIb2ZURDNUem4wcFQ1V2FfOUFMdXpjSXJfbHMwRmJrNjVJeXVkbVQ1Z1ZhQUN20gGmAUFVX3lxTE5Vbml2MW9wVkJGaDAtbFROb2hPUWNvM3lYQUZuY0NfeUVEMUFkalE3enhWR1FwUDFxVlBJU0VmNWhNVFBOaExkdEJEVDNTcGh4TmxXMW44NjZzWFFjUUFBSy10NEJET1RQdjhTNXNLZGpwTmNKaWtmLUMyTTJIdnZOSjlmTXRFTlJESWdaVmpZTTYtM0N1N2w5Wm82cnFBOTVKUnRyUnc?oc=5",
-      "source": "SecurityWeek",
-      "date": "2026-11-17T08:00:00+00:00"
+      "category": "Artificial Intelligence",
+      "title": "India's artificial intelligence bet isn't on big models, say experts - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHk4RGllZ3ZlVndVNTh3RkQ1MWJpVk5fZWtscll1aHU4V3Jjb0FwUS1PZmhmWWJzdGM4N1BKeHBYTjhkYUlCLWZ2ZkdWX2lTV0xKMGI1cEd3VUtYdzVkbzFnVjM3VENjTTZRN0dvN0R3UTZHM1p4alpJSnpNWjBiX3ZZMlh0eW14QXJadW5XNWZOaFI3SFhvWDJSMDVpT2tVVnRjQXVVc2pOSlIxRGtkb3M5YkZkMTZWSERvdV9CZlBDeV9xOUVkV1FRZ0V4UTJlVlBfY3ZHR2dhZ9IB3wFBVV95cUxNTTB3YTBHSm9lYUhaSDVuaW05clRkZENzamc4UnRaYVJicXBaLTFOcU5tc1pNQWJYSlVhRXk2Zl9RUElLZlJOd185MEVPbXB6S1hqVDgwR1Mwb1MzZFo4UFAtMG83QzA5T0RYTm95M2tVRy1FZy12ZThxbllOd1NjbTk1SU9ZdnRmalJZZUo2cGZhVi1rSERqa2x2M0hvRUxtR01JM3ZJM0wtSmowOHk0aUFmem1jYXd4alJTY0E3VlFVQmxhaWhtdFBMWHZUeEJKc2wxX2tydjlUcWhKY0Uw?oc=5",
+      "source": "Business Standard",
+      "date": "2026-12-30T14:55:14+00:00"
     },
     {
       "category": "Artificial Intelligence",
-      "title": "Enterprise IT spending in 2027 to focus on modernisation, AI integration - Tech Observer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQktaUFNFY2NoSlUzRXhFeDJzMFVNNnN3Y2RBYnR1MmhRYkxoR0Q1dVFpY0VlUE53emtJX3MzakYzUjFkSnZRejNUMFMwamlqZm44YjRUMXJhZjlhd21FWW1QNmtXLS1MUU5DYTBtWXNuMWVxVE1Gd2U1OEtvMURrY2M4Smkzb1ZMQ3loS3JDUERERFZ1bnB0TnRZSHBrenR4a1lVTWdNbk5qSnM?oc=5",
-      "source": "Tech Observer Magazine",
-      "date": "2026-12-30T06:54:02+00:00"
+      "title": "Global AI Leaders Alliance names 2026 enterprise AI leaders - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFZDZFJDVGt0QnIzN1pwbzJZcldvUlViY3lYazh4b0ZfczktaFpzS2picThtSXBhTnl1eE9RdmJPaUJIZ1cxZkFGam5zc0UyWEhLSlhXSUNRa2x2UF81MzRFWHpaaTI5TnVQRV8yZFJzRWxDT3pLRUh5VWkyLXprQkd2MXBBVndwRjVJU3B4VGtTZDM5TTdUQTI0TTRmb2t3SnFjWVItMnA?oc=5",
+      "source": "The American Bazaar",
+      "date": "2026-12-30T23:45:53+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -101,10 +108,31 @@
     },
     {
       "category": "Artificial Intelligence",
+      "title": "Meta AI chief apologises for using dehumanising slur - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVmVwQ1JzM1NfOEs2LWczS1N0SzJ0Q0lTR3VlalBhZ1F0N1llV3FZZGxHbHJ1QkYxdzhPOEg4RzZQSG9WMUNkLXdoLVQ1N0JLVWFqSVUxQ2VLejFXcXpqTGgwS0xSMHhlb2JuTzVGMmRRalNEVmZyNDVEUURpWG4zcDIybXE5X3A5cHFEb3ppd3hvVWFmTGg1SnZVenZ4ckFXbDlQQ0RPblMwVDBKYjBqaW52dU5ZM1FSM1ZhbnNEWVgtUzIz0gHKAUFVX3lxTFBrUWNkX183ek9uaHBCeDhENXpSMW9SbDVfQmZYNzR3RHJSRkx5ZF9yNGNia05QN09zUDdLTmV3aGJ0SnJWc0Fuc3J5Qms3b0QzanZ1RE5WTWI5a2kwMDhUWGdHQk9wV0cyaHlGQWJEY2libVBxbEszenhRY0gxd0hhb21mX0NiOGVTYml6dmM2V01UZnMtaDNwLXZfR3d4TmlQNnVwODNWcm5maVJYQkdvZ3JXQlVRQWZ4cnhrOXhLaFJXVXBzei1hcGc?oc=5",
+      "source": "ET Enterprise AI",
+      "date": "2026-12-30T11:51:37+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
+      "title": "Enterprise IT spending in 2027 to focus on modernisation, AI integration - Tech Observer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQktaUFNFY2NoSlUzRXhFeDJzMFVNNnN3Y2RBYnR1MmhRYkxoR0Q1dVFpY0VlUE53emtJX3MzakYzUjFkSnZRejNUMFMwamlqZm44YjRUMXJhZjlhd21FWW1QNmtXLS1MUU5DYTBtWXNuMWVxVE1Gd2U1OEtvMURrY2M4Smkzb1ZMQ3loS3JDUERERFZ1bnB0TnRZSHBrenR4a1lVTWdNbk5qSnM?oc=5",
+      "source": "Tech Observer Magazine",
+      "date": "2026-12-30T06:54:02+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
       "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5Db0Y3cnprSGZQMFNycG1TVmxJMkF4R1Njb3R2b09uUzF4M1FrM2c3dDJLUG1DU0ZTWjdJUXlkTDhuOEd1V2MzRFFuQ0xNdmRaUFFtZDJ4NW0wYWxIdVcyV19UenA0MFMyQjJaT3BheTNPWHlvd2V6QmJPTDJEREczbkRHSHRVVk4waUhIdEFocWVSOS1lMXlyTTZPSWozZUtuRUZWeXY?oc=5",
       "source": "Nasdaq",
       "date": "2026-12-27T13:22:00+00:00"
+    },
+    {
+      "category": "Artificial Intelligence",
+      "title": "Zeta Global vs. AppLovin: Which AI Ad Tech Stock is the Better Buy? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT21vYU5rWGRzWDF4Y3hqenp6WjR4ZDZXbW1tVkNtTjRXWkowZ3g2TFNCNWRfcDFuenNFb2xTRWhEbC1ua21UUm5MQXdRZl9xT1NkdFFDUUZoQTlvS0o0Ukd0bHA4Tm9XUF83eDFJWEI4Nk9mZy1aMEsxS1hhYzFON1ZwZFI4Zm93TkRqcXd1eXNMdF9ZemRTb0ZzQmMyWmpwaDhOWDlQVnBxMnJTRW5HNDNkQ0VjQWxzeUNacg?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-30T17:23:00+00:00"
     },
     {
       "category": "Artificial Intelligence",
@@ -136,38 +164,10 @@
     },
     {
       "category": "Artificial Intelligence",
-      "title": "UAE-Based RADX Closes 2026 With AI Milestones and a Global Expansion Strategy Targeting 52 Countries - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRml5QWt1dEhFdWg5ZWFNY0VkNnR2MU1jTDFwWEtteFUtY1dOeHlySmJMd2dkTkZCVVdUWHYxUlVwZU5CWkwtXzVXUUNMdWNXS212Z2FQSXdOZU5qTXNLT015NjI3T3JuMmZaMmxTRHVXTkl6WTctdWY0U1ZPZTVINzFFemNVVzFoQ01IM2pOZm9UTWNpdTZxV3hBa1R3VXpnSll4MGxnN0NzRDlZUWtaS2wtWmYxYjZJODdMUm5SNktYU3dIaU13dzlhSGZRNk1MdlhXaXcyU3JkclE5WU5wU0lJNml3bnBIaWtJdg?oc=5",
-      "source": "The Detroit News",
-      "date": "2026-12-29T19:27:03+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
-      "title": "14 Artificial Intelligence Companies to Know in Dubai - Built In",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5",
-      "source": "Built In",
-      "date": "2026-12-29T19:16:09+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
-      "title": "Enterprise AI ROI in 2027: Five Customer Case Studies Reveal Hidden Costs, Rework and Automation Challenges - InfotechLead",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNW9fd1g0WjdoSzlkMGhYZ3o1MUs1RElmV0xqNXVKRWxSemkyd0V6aUJKZVloMzNLZG0zZkVaU1EtWVN5aUhNU05zdmFhcnlaeDFTSC10eElZVUR5WVFVNzU2dmk3dXBhWFNFY1Q1c3UzcDZMTzJ5N2p3aWFob1FYNkJNTl9uYmlGZ05YNnhhOWtIb0YwN0Z6N256UVQ1LU9wc2tKWlkyUEtzYzlZdldDTVhnMUxOcG9R0gHAAUFVX3lxTE8ta0tPQm0zS0dHMHREY182UGlxTkpMUF9WdjNzbjU4YnZCMFkxQWw2bkdRZ01HMFNobU9CUmh2clkxUkJmTzQwLUxBVGw5a2lvSEN3Y09pZmExb2tXOUNzVGl5TEJzVmRWMkpKcXBOLU91LUI4NU10UWFlcXZYSzBibWMwdUdCTkdSaXRqN21SN0JNNkFSaVZKQnpIVzQxOFNBb1lQVFB2a3BUR3ZkQ2dsUnlHeDVzMThjbkYyMUg1WA?oc=5",
-      "source": "InfotechLead",
-      "date": "2026-12-28T12:17:49+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
       "title": "The most expensive job in enterprise AI is about to be automated - InfoWorld",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
       "source": "InfoWorld",
       "date": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "category": "Artificial Intelligence",
-      "title": "Enterprises face a reckoning in their AI costs as budgets come under strain - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1ItNjNqM2ZXUkw2a0hDN0xScEhJMUVDV2lzQk1Ba1lKa1l3RTNfN0tocHN6VDRjZkItS3JZYXh4bW0wN0YzdnM2LTR0eUlsVTFCaWc5LWF5Q2hnQmtJSFNoTGFmblRobkVBUmlKWVJFUjRxaG5nOE8zcXg2RkpPcXJqUHNOM3NzYk42eS13S09obXhnREEtUlZON1dnQnBUUzFUNzhxXy1aaDF3aEhucWVxYzdsTHc5ZkMyMENlNTdkRkxoeHh2RFhvVFZ1REpMRDhWYzNMeGhfVmY2T2JmUF9fN05waEZDVzJiQ3huRTgxOF9Pb0ZV0gH8AUFVX3lxTE9fazVYZTB6QmIyd2FlNms4MzFSWmZQWnRZVVZ6OGZyQ2Z2MHNHOVF4NE9DSHE4WDJsZWtUWnRfU0c5TkpuWkFsYXhkcnZLdDJ3RzVOVUxhb2E3Rk1zMDNaTklUWDFYeDNhcEFTUTZvbDdzaDA0Z2FxSVhlRjZRMDBFd2podk5pQWJBTW5LYnBvdHZUN05veXlFWGVKZUlhRFVHcWZISjYwOXExR2FIcDc0OG9JcU94V0g1VGlYQ1RkRldZZEo0b3FmUDZvSWE0MlJoaWxvdnhhb3hTRlJpWWRYbDV0Rm5EM3hhVk1sQXN1cEk4VG9OY1NSSGsyUQ?oc=5",
-      "source": "Business Standard",
-      "date": "2026-11-08T08:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -213,10 +213,10 @@
     },
     {
       "category": "Digital Technology",
-      "title": "Asia Pacific customers accelerate journey to the Autonomous Enterprise in Q2 - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWdZQktHazRYOHZDMHZwUkp4SkkwTHVtQjNFaUdScEgxem9jMGZtUzRMTF9sTVpncldMejZOUGE2aU5iTkdnXzQtdFk5ZVFWR014b2RuUmM2OFNtdmxNQ3dCcU1RMndmaVNzU1B2ZjZyUHp2RFl2dWhQU1ZYOEU4SjhGUWxySWlrdGIyLUlldUlDSGFWNHp5QXBSaUJlcVVRdEg2S2hDSFphenNZeVdV?oc=5",
+      "title": "Luxury on Cloud Nine: Redefining Excellence at Swarovski with SAP Cloud ERP - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakctMnVwQ1hYWHY5SUNiam9lMDVJTVJyY3VldC1ZVURtTjFNQWYtNVoydTRLMERMa2NsX0IzaXlEc2w0aVNONzNjQmkzZmFKT2lnTHZkVUdJb3NQYlRUWHlORmhpX0x5a0hWcEpDanlFX1F2aC13UmdEaWtVWmRWaQ?oc=5",
       "source": "SAP News Center",
-      "date": "2026-07-27T07:00:00+00:00"
+      "date": "2026-07-10T07:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -227,10 +227,10 @@
     },
     {
       "category": "Digital Technology",
-      "title": "Luxury on Cloud Nine: Redefining Excellence at Swarovski with SAP Cloud ERP - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakctMnVwQ1hYWHY5SUNiam9lMDVJTVJyY3VldC1ZVURtTjFNQWYtNVoydTRLMERMa2NsX0IzaXlEc2w0aVNONzNjQmkzZmFKT2lnTHZkVUdJb3NQYlRUWHlORmhpX0x5a0hWcEpDanlFX1F2aC13UmdEaWtVWmRWaQ?oc=5",
+      "title": "HARTING Accelerates Cloud Transformation with RISE with SAP - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenkwMjNoY04wNVFVeWpRVV9BakN6c1VHMF9iOHp1M09ZVUhZQ0JWZ3F5eWkzWEpHU3VJeDJoNGNtQWRsTXlxTnVsakJNb0twOS05OXBONmhGdm1DM0dpeHZab0JkRVp6eVhfU2pXek55Ynp3bURtUHVLZElROURSOFdsUi1ETWFoSHdYVmxIN1pYa2M?oc=5",
       "source": "SAP News Center",
-      "date": "2026-07-10T07:00:00+00:00"
+      "date": "2026-09-02T07:00:00+00:00"
     },
     {
       "category": "Digital Technology",
@@ -241,17 +241,17 @@
     },
     {
       "category": "Digital Technology",
-      "title": "HARTING Accelerates Cloud Transformation with RISE with SAP - SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenkwMjNoY04wNVFVeWpRVV9BakN6c1VHMF9iOHp1M09ZVUhZQ0JWZ3F5eWkzWEpHU3VJeDJoNGNtQWRsTXlxTnVsakJNb0twOS05OXBONmhGdm1DM0dpeHZab0JkRVp6eVhfU2pXek55Ynp3bURtUHVLZElROURSOFdsUi1ETWFoSHdYVmxIN1pYa2M?oc=5",
-      "source": "SAP News Center",
-      "date": "2026-09-02T07:00:00+00:00"
-    },
-    {
-      "category": "Digital Technology",
       "title": "SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI - SAP News Center",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQndtOGlHcG1IWXlnZlo4UjhYb2t3NlFJVVFjZ1NUb2h0SDkxTDVxVnJ4NzZWODB4TUxZbU9idS0zdi1WMzVuWG1mR3RMV2lmWWVoN3E3YnJwMGxVa3RjamFWTW9QX2ZLa0wwOVl0Y0pzaGVidXRPSmI5QjNTT1JrRUxGTlhZdXcyc1VRMkc3aHhoSGJfY1pDYw?oc=5",
       "source": "SAP News Center",
       "date": "2026-11-10T08:00:00+00:00"
+    },
+    {
+      "category": "Digital Technology",
+      "title": "Asia Pacific customers accelerate journey to the Autonomous Enterprise in Q2 - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWdZQktHazRYOHZDMHZwUkp4SkkwTHVtQjNFaUdScEgxem9jMGZtUzRMTF9sTVpncldMejZOUGE2aU5iTkdnXzQtdFk5ZVFWR014b2RuUmM2OFNtdmxNQ3dCcU1RMndmaVNzU1B2ZjZyUHp2RFl2dWhQU1ZYOEU4SjhGUWxySWlrdGIyLUlldUlDSGFWNHp5QXBSaUJlcVVRdEg2S2hDSFphenNZeVdV?oc=5",
+      "source": "SAP News Center",
+      "date": "2026-07-27T07:00:00+00:00"
     },
     {
       "category": "Smart Manufacturing",
@@ -388,13 +388,6 @@
     },
     {
       "category": "Business & Technology",
-      "title": "Continuous investment in people, technology, and customization is fueling Lockers Manufacturing’s long-term success - Manufacturing Today",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPazUyYTZlZUNGSS1zeGhkVVhGY0pYM0prTGl3ZlI5ZVRDclZuTkpMWU9QV3N4cGtPTktjM2MwSU9zMkJ6NVBzTkI4Yld6QlFTVURwa1V3YUJuQkxBRF9sUF9zcnZKODMxUHlhTWkwTVBYbFVBVDlpYXRaNXY2eHYtUHB1bjVTd1FpZ2llY3hLS1ZudUsyZW56T3ROelVZR3ZIMjNZSVYwM0NxRzlLZlQzRGM3ZmJFNUVYM21nMHFoblFUMlFQWVlIZTNjcFhOVGpHQkYwQmtiZHlCN3IzYVo5OGd4Z2E?oc=5",
-      "source": "Manufacturing Today",
-      "date": "2026-08-13T07:00:00+00:00"
-    },
-    {
-      "category": "Business & Technology",
       "title": "Exclusive | This Manufacturing CEO Once Spurned Venture Capital. Now He’s Taking $110 Million. - WSJ",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRjBPWWJ1dFBET0pWbTZ1TmFvbkJMTmoyY1h6Q3hYVUZ1am5KMFN4cFJtbUdxV2pUcDMzTlpaZkRac1FtcThHa0VUYzBaa1BFRThubGJpV1BqdVcyN3d1dHNmdENBM0Jwb3U5b040bDA5NXZHQW1pSHhRclZvU0U2Nmw0dGpVRElnX2poMmI5dDRpZW0wakNSQ29lSjdBVGhfVDBSZTY5TVE0VWRnSjRDRzNTay1wRzVqc3dONGtVQWdIZnJoSVI0N1RISk5Mdw?oc=5",
       "source": "WSJ",
@@ -422,6 +415,13 @@
       "date": "2026-12-04T08:00:00+00:00"
     },
     {
+      "category": "Business & Technology",
+      "title": "Supercar maker McLaren to create 1,000 UK jobs in £450m tech investment - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGdYM0ZHUWlEVUlNcmlrTWdLZzI1QllKOW1PWENna2p3Z1lMU191eHBLejRrRUNaT3ZwM1hKV1haTDdyRVl0NXM0X2lxQVhhcEZJa1YycF9FZUFWeUg5QS1hcFNWN2hkamlpeEtoSEhZMElmYlpncVE1R2NIaWl0OE55NkJKMmtydkZsc0xaeTA4Zm9uNDMzQWVxMVNCanhVSFBna2NSOFVGaGR0ZlY0?oc=5",
+      "source": "The Guardian",
+      "date": "2026-09-09T07:00:00+00:00"
+    },
+    {
       "category": "Die Casting Industry",
       "title": "Seiwa Holdings buys Aoki Science for automotive aluminium EV gigacasting - AL Circle",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEJkU1laT2tyMEVCSU5sekVvRTF2Sm9MNTI4ZFRoNEpXaG1KRElMUHd1bFBLenE0cEdlZmlBZFBTa01FRUVRUkV6b1BWeXBBMXNGelphaG16RkxfNVhQbzc1NTJSci1rMUt2TjFmYTE5cUpCT3V2TlVVWTVMUGNKNUFaaUNhWEg1OEtLWEZ4a1Q0SFAyZXdoNHlsOGxidnVTdUQwOVlYR25tU0ZTWmc?oc=5",
@@ -440,7 +440,7 @@
       "title": "Nupur Recyclers Turns Around Tycod Auto Tech, Targets Rs 200 Cr Revenue By FY28 - BW Auto World",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXpPZ3kzcWc1ZEl6LVZabG9NX3BwbW9uaUZEWnhnUUx1WjctX0c3MndQUURZeW5LQy1Ka1hlMWk0RkNYcG1yQ3A1TDkxNjdXdlZscklMb3JmR3otYmF6VGZaWmduZG9US3FoUjZxcjdtY0VqX2psNkl4eEJFYWUzd0hfcEtBZ3RXUkZkTnRRbV80S0Y1VVpkZU1TWTNwSWhyUXhoMVdfZnhKOGJBMEdPQVM0alU1czUz?oc=5",
       "source": "BW Auto World",
-      "date": "2026-12-16T12:17:46+00:00"
+      "date": "2026-12-16T08:00:00+00:00"
     },
     {
       "category": "Die Casting Industry",
@@ -451,17 +451,17 @@
     },
     {
       "category": "Die Casting Industry",
-      "title": "Challenges for automotive HPDC components made from aluminium - Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFItMXZ3dlhIM3hBZTk1dGN4UGZ0Y2FoS0ZuT3lwUzBvZDRPSTlxa2djbkpiRklYVHBFWUJUYnJvd3NtVldTWFRJMXdIcXNoa3hIamEtRXVYWUtCYmxYeUlvUDBUaXpQeW1VcTc5R0MwOEhYSVdQUTBlNEc1YUV4U1dOY21Sd2Y1VG1pbkY1QWo?oc=5",
-      "source": "Frontiers",
-      "date": "2026-03-14T04:04:38+00:00"
-    },
-    {
-      "category": "Die Casting Industry",
       "title": "Carlyle-backed Highway Roop acquires Chamundi Die Cast to diversify auto components platform - Livemint",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3ZYMUhPR1k0LXYtMzJkWGY3QVNUSjlCdjdNVkhBakQxcVZYNndFNHRkQW5qYzlrOGwwU2JKMDZKcmI4aFBYVWxvU0ZKWVl3YndhUUMwc2pOeHJvd1lIVlRRTWJrMHFFVkh2TURzYzZGUjk1VlBxSnJVbUIxOVE1c05RWDNZY1dzNGNaU2wwWGF0Mnk4VExtVGI3VFNLeVk3LThKMktsUmhSQVEwby0xYnRFd0wzT2_SAbwBQVVfeXFMUEs3d2ZKems1X0s4X01FTkYyUFRpVVh0Y250elN0d2owSTRQZFhlWjF6UnozX04waGYtdHk3Q3l5U2xodW1mcXhQbDhTZDlnQUZIbHNNNlJVTlI4bjl5NlMtaXpuZTBWRTlJYmtqWG1Db2x1ak5CdnRDdWFCOElnMHBJeEpKYTdNd2NGSk9ReExpaW1YRjk4TkFUVU91N2hxMFp4cGVwWDNabEVabjlKOUJyeEtsaUpKY1B4WjM?oc=5",
       "source": "Livemint",
       "date": "2026-09-29T07:00:00+00:00"
+    },
+    {
+      "category": "Die Casting Industry",
+      "title": "Challenges for automotive HPDC components made from aluminium - Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFItMXZ3dlhIM3hBZTk1dGN4UGZ0Y2FoS0ZuT3lwUzBvZDRPSTlxa2djbkpiRklYVHBFWUJUYnJvd3NtVldTWFRJMXdIcXNoa3hIamEtRXVYWUtCYmxYeUlvUDBUaXpQeW1VcTc5R0MwOEhYSVdQUTBlNEc1YUV4U1dOY21Sd2Y1VG1pbkY1QWo?oc=5",
+      "source": "Frontiers",
+      "date": "2026-03-14T04:04:38+00:00"
     },
     {
       "category": "Die Casting Industry",
@@ -476,6 +476,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0pWODRhc0s1eFA0UjRYZVNZd3o0ekdKV1JWOGJDalhualNwblVWODFsbDl1em9PejRuaGxFa05wd2NWRlFyaU5jTUJMYlllRzg0UFVFbW5pOHZwbUpJNXB3bmdsVlZkZEYyRk9kMWs1Z3lHdVZSR2VaM1FVZmMzeGF4aHhRY2MyaS0wMmN5TnhtTXNtVzZOOXJscGZ4eUdlUmVBSWUyUEk?oc=5",
       "source": "AL Circle",
       "date": "2026-07-21T07:00:00+00:00"
+    },
+    {
+      "category": "Die Casting Industry",
+      "title": "Carlyle-backed Highway Roop acquires Chamundi Die Cast to expand precision manufacturing capabilities - ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVGdielRxNWxIMm9JYUJZcFIyUmhNb3BDbDZ0UkRKYVBIa1l5T0RId3VoRXJKdUZJYks5VkJOSW1Yb1B5Vm1ZNkNOWm9PWTdCTmNuNkpXcG8yelZvdjBvX1JMbnJIdGxuX0VMcnpEUnpETlNKZURGRnUtRGJHTHFnRHktTnphUEpzcnFqbWczTU40NU5LM3pJNGtEV1A0aVBESTFwbzBrY1RrN0preE5IemFhcGRUVUdySHB4Y1dXSV9EeDNiNkVxcXZ5NHdTb0QtU3ZaWGpVSVJBdnJmX3pxTDlnbnJUUWVSdUR1NVZHRHVGX2NYRFlDWVVYNnZxSjViYVI0UGg2NNIBjAJBVV95cUxONDloWXMwekNvRVZGQWpobmRWM0dJWjY2dVlfU3RVekhOSHV6ejBOY013bkVBYkNxNHlicDdmX2l0cVF3V2pGREJkQWt6NEdfN0JYYVFWTkFZd1p3RXY2OXNQR091cWFZT1ZJUWtXVzRCbnFMeWZhTWpmbXN1SVZfR3NSZVFtcUhWT1N4aEVFbERGb1ZUQzZqQm5iZ2hsUmpTNjE2R3Q1bHh4Q0JxcnZWWTNqd1VvRGpySm9qSHZqYlBOWUE3YWpubkgyMDVUWFJ5eFlEejNWb256cjBKSU1rYWhzeG5jdlJkUU9KdVBrUTJEVjFMd0tjOHpwdm5KZy1VeGwza2lDMi1vOWVE?oc=5",
+      "source": "ET Manufacturing",
+      "date": "2026-09-30T07:00:00+00:00"
     },
     {
       "category": "Die Casting Industry",
@@ -497,13 +504,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkpBM2VUOGE1V2RISUVabk5MYW1LbEpBS2NqRUVFRVdKV21fVldWT2Q4VnFlb1pKRHJjb0poTW9rbkFyMnZaQTdFa3VkekVtSXdmVmNrbWhXVUxab3EwaDg5SnkxeTRwOUhZUlpRNFBEQjRPOWFLRE1kem1DaXdyYVlQU3JTSGJ6WjlGallIYXg3cm1wU0JRZnY2a3h5SnEzVXJ3OW1ucnI?oc=5",
       "source": "Euroguss",
       "date": "2026-05-14T07:00:00+00:00"
-    },
-    {
-      "category": "Die Casting Industry",
-      "title": "Bühler and Hyundai Mark 20 Years of Die-Casting Collaboration - Autopunditz",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEFDY19oWHlCd0sxT25tWC1UR3BqMlZYOUpKREpSOHk4MGl1RG96c0NoTXpSZU1kUUFzZTZ3TnBHWmZBZWhvc2E2aU9ESkljYW9OeG5aWERnODA1M1g3UkZlMWFaTmFOS1g3V1VNOWtJRml1MjBoeFJ5dTJQV2hkazJPWlJPYWRpbkE?oc=5",
-      "source": "Autopunditz",
-      "date": "2026-09-21T07:00:00+00:00"
     }
   ]
 }
